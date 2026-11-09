@@ -43,3 +43,24 @@ def test_design():
             assert design(n,f,2).shape == (n,2)
         assert design(n,"cubic_spline",2) is None
 
+
+def test_preprocessing_profile():
+    import math
+    from oeis_fp.smoke import preprocessing_profile
+    for raw in ([0, 0], [-3, 5], [1, 16], [16, 65536]):
+        d, reason, blockers, y = preprocess(raw)
+        p = preprocessing_profile(raw, list(map(str, raw)), y, d, reason, blockers, 7)
+        assert p["compression"]["log_depth"] == d
+        assert p["compression"]["blocking_indices"] == [7+i for i in blockers]
+        assert p["raw_scale"]["minimum"] == str(min(raw))
+        assert p["raw_scale"]["maximum"] == str(max(raw))
+        assert p["amplitude_scaling"] == {"operation": "identity", "offset": 0, "multiplier": 1}
+        assert p["coordinates"]["original_last_index"] == 8
+        if raw == [0, 0]:
+            assert p["span_reduction_log10"] is None
+            assert p["error_normalization"]["energy_denominator"] == 0
+        elif d == 0:
+            assert p["span_reduction_log10"] == 0
+        else:
+            assert math.isclose(10**p["span_reduction_log10"],
+                                (max(raw)-min(raw)) / (max(y)-min(y)))

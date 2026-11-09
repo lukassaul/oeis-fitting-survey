@@ -55,7 +55,7 @@ def main():
     spec=importlib.util.spec_from_file_location('starter_tests',ROOT/'tests/test_smoke.py')
     module=importlib.util.module_from_spec(spec)
     spec.loader.exec_module(module)
-    for name in ('test_depth','test_uncapped_depth','test_log_blockers','test_period','test_design'):
+    for name in ('test_depth','test_uncapped_depth','test_log_blockers','test_preprocessing_profile','test_period','test_design'):
         getattr(module,name)()
 
     stats=collections.Counter()
@@ -144,7 +144,7 @@ def main():
             transitions.append(t)
         summary.append(row)
 
-    report={'status':'initial_smoke_pass_not_corpus_ready','protocol':'0.3.0-dev','counts':dict(stats),'starter_tests_passed':5,'reference_max_relative_residual':max(r['relative_residual'] for r in reference),'conditioning_warnings_above_1e8':warnings,'offline_replay':'exact match excluding runtime, two repeats','environment':{'python':sys.version,'numpy':np.__version__,'scipy':scipy.__version__,'platform':platform.platform()},'implementation_sha256':hashlib.sha256((ROOT/'src/oeis_fp/smoke.py').read_bytes()).hexdigest(),'sequences':summary,'pilot_amendment':'S17 replaced infeasible 128-term 2**(2**n) with 2**(1000*(n+1)); largest integer 128001 bits.','limitations':['Growth labels remain unresolved/not_yet_calibrated.','Post-transform classification, runs/jumps and concentration diagnostics not implemented.','Full OEIS metadata and related-family grouping not yet ingested.','Only native-window transitions computed; no controlled-coordinate experiment.','No held-out evaluation or extrapolation.','No perturbation calibration yet.','Observed histogram counts describe only these three accessions, not corpus frequencies.']}
+    report={'status':'initial_smoke_pass_not_corpus_ready','protocol':'0.4.0-dev','counts':dict(stats),'starter_tests_passed':6,'reference_max_relative_residual':max(r['relative_residual'] for r in reference),'conditioning_warnings_above_1e8':warnings,'offline_replay':'exact match excluding runtime, two repeats','environment':{'python':sys.version,'numpy':np.__version__,'scipy':scipy.__version__,'platform':platform.platform()},'implementation_sha256':hashlib.sha256((ROOT/'src/oeis_fp/smoke.py').read_bytes()).hexdigest(),'sequences':summary,'pilot_amendment':'S17 replaced infeasible 128-term 2**(2**n) with 2**(1000*(n+1)); largest integer 128001 bits.','limitations':['Growth labels remain unresolved/not_yet_calibrated.','Post-transform classification, runs/jumps and concentration diagnostics not implemented.','Full OEIS metadata and related-family grouping not yet ingested.','Only native-window transitions computed; no controlled-coordinate experiment.','No held-out evaluation or extrapolation.','No perturbation calibration yet.','Observed histogram counts describe only these three accessions, not corpus frequencies.']}
     for filename,data in [('validation.json',report),('occupancy.json',occupancy),('transitions.json',transitions)]:
         (ROOT/'results'/filename).write_text(json.dumps(data,indent=2,allow_nan=False)+'\n')
     print(json.dumps({'status':report['status'],'counts':report['counts'],'reference_max_relative_residual':report['reference_max_relative_residual'],'conditioning_warnings':len(warnings),'transitions':len(transitions),'offline_replay':report['offline_replay']},indent=2))

@@ -8,7 +8,7 @@ No schedules, analytic-continuation survey settings, or public-posting settings 
 
 ## Checks executed
 
-- Five starter tests passed, including uncapped log depth through five iterations and term-preserving blocker checks.
+- Six starter tests passed, including uncapped log depth through five iterations, term-preserving blocker checks and preprocessing scale records.
 - 283 basis-generated reconstruction tests passed. Maximum relative residual: 7.03e-15.
 - DCT, Walsh and Haar discrete orthogonality, Walsh sequency ordering, spline partition of unity and real coefficient counts checked.
 - 18 synthetic integer tracks across four windows: 72 windows and 5,094 supported fits, without solver failures. The 198 unsupported spline budgets remain explicit.
@@ -41,6 +41,20 @@ Chebyshev reconstruction with two real coefficients, energy-normalized error (lo
 | A000003 | 0.620420 | 0.331559 | 0.280884 | 0.235613 |
 
 Thus fitting errors change differently across windows even when the recorded direction and log depth stay the same. Each window uses its native coordinate map. These values are descriptive; they are neither extrapolation results nor evidence of mathematical importance or a distributional gap.
+
+## Pre-fit characteristics (protocol 0.4.0-dev)
+
+Each available sequence/window now retains a `preprocessing` record before fitting:
+
+- Log depth, transform convention, stopping reason and original blocking indices; additive shift and number of dropped terms are both zero.
+- Exact raw minimum and maximum, log10 of maximum absolute magnitude and raw span. Zero magnitudes/spans have null logarithms.
+- Transformed minimum, maximum, mean, population standard deviation, span, L2 norm and RMS.
+- Log10 of raw span divided by transformed span, describing range reduction rather than a storage compression ratio. It is null when either span is zero.
+- Applied amplitude offset and multiplier, currently 0 and 1 (identity).
+- Original index bounds and family-specific coordinate maps, including Fourier and DCT conventions.
+- Energy and range error-normalization denominators, with null normalized errors for zero denominators.
+
+These characteristics are stored independently for every window so changes in preprocessing can be examined alongside error curves. Existing fit results are unchanged. No error-curve summary metric has yet been frozen.
 
 ## Best tested fitting family per window
 

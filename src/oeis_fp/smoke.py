@@ -52,6 +52,50 @@ def preprocess(values):
         depth += 1
 
 
+def preprocessing_profile(raw, raw_text, y, depth, reason, blockers, start_index):
+    """Describe compression and actual fitting scales without fitting a model.
+
+    Raw extrema stay exact strings. Log10 scale measures avoid casting huge
+    integers to floats; ratios involving a zero span are explicitly undefined.
+    """
+    low, high = min(raw), max(raw)
+    raw_span = high - low
+    max_abs = max(abs(v) for v in raw)
+    raw_span_log10 = math.log10(raw_span) if raw_span else None
+    span = float(np.ptp(y))
+    span_log10 = math.log10(span) if span > 0 else None
+    return {
+        "compression": {"transform": "iterated_natural_log", "log_depth": depth,
+            "stop_reason": reason,
+            "blocking_indices": [start_index + i for i in blockers],
+            "dropped_terms": 0, "additive_shift": 0},
+        "raw_scale": {"minimum": raw_text[raw.index(low)],
+            "maximum": raw_text[raw.index(high)],
+            "max_abs_log10": math.log10(max_abs) if max_abs else None,
+            "span_log10": raw_span_log10, "constant": raw_span == 0},
+        "transformed_scale": {"minimum": float(np.min(y)),
+            "maximum": float(np.max(y)), "mean": float(np.mean(y)),
+            "standard_deviation": float(np.std(y)), "span": span,
+            "l2_norm": float(np.linalg.norm(y)),
+            "rms": float(np.linalg.norm(y) / np.sqrt(len(y)))},
+        "span_reduction_log10": (raw_span_log10 - span_log10
+            if raw_span_log10 is not None and span_log10 is not None else None),
+        "amplitude_scaling": {"operation": "identity", "offset": 0, "multiplier": 1},
+        "coordinates": {"original_first_index": start_index,
+            "original_last_index": start_index + len(raw) - 1,
+            "sample_spacing": 1, "local_index": "i = original_index - first_index",
+            "polynomial_hermite_spline": {"formula": "u = 2*i/(N-1) - 1",
+                "offset": -1, "multiplier": 2 / (len(raw) - 1)},
+            "real_fourier": {"formula": "q = i/N", "offset": 0,
+                "multiplier": 1 / len(raw)},
+            "dct2": {"formula": "q = (i+0.5)/N", "offset": 0.5 / len(raw),
+                "multiplier": 1 / len(raw)},
+            "walsh_haar": "discrete sample index i; basis normalized by N"},
+        "error_normalization": {"energy_denominator": float(np.linalg.norm(y)),
+            "range_denominator": span, "zero_denominator_policy": "null"},
+    }
+
+
 def classify(values):
     diffs = [b-a for a,b in zip(values,values[1:])]
     if not diffs or all(d == 0 for d in diffs): direction="constant"
@@ -129,7 +173,7 @@ def fit(y, n, family, k):
 
 
 def run(sources=None):
-    output={"protocol":"0.3.0-dev","evaluation_type":"reconstruction","records":[]}
+    output={"protocol":"0.4.0-dev","evaluation_type":"reconstruction","records":[]}
     for seq in IDS:
         source=fetch(seq) if sources is None else sources[seq]
         record={"source":source,"windows":[]}
@@ -139,12 +183,14 @@ def run(sources=None):
                 continue
             raw=list(map(int,source["terms"][:n]))
             depth,reason,blockers,y=preprocess(raw)
+            profile = preprocessing_profile(raw, source["terms"][:n], y, depth, reason, blockers, source["first_index"])
             fits={}
             for family in ("chebyshev","real_fourier","dct2","walsh","haar","hermite","cubic_spline"):
                 fits[family]=[fit(y,n,family,k) for k in range(1,min(16,n//4)+1)]
             record["windows"].append({"N":n,"available":True,"start_index":source["first_index"],
                 "raw_terms":source["terms"][:n],"classification":classify(raw),"log_depth":depth,
                 "stop_reason":reason,"blocking_indices":[source["first_index"]+i for i in blockers],
+                "preprocessing":profile,
                 "transformed_classification_status":"pending_calibration","fits":fits})
         output["records"].append(record)
     return output

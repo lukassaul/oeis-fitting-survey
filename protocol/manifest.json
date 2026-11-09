@@ -1,5 +1,5 @@
 {
-  "version": "0.3.0-dev",
+  "version": "0.4.0-dev",
   "windows": [
     8,
     32,
@@ -20,5 +20,14 @@
   "evaluation": "reconstruction",
   "extrapolation": false,
   "public_posting": false,
-  "scheduled_jobs": false
+  "scheduled_jobs": false,
+  "pre_fit_characteristics": [
+    "compression depth, stop reason, blockers, shift and dropped terms",
+    "exact raw extrema, log10 maximum absolute magnitude and span",
+    "transformed minimum, maximum, mean, standard deviation, span, L2 norm and RMS",
+    "log10(raw span / transformed span); null for zero spans",
+    "actual amplitude scaling offset and multiplier (currently identity)",
+    "family-specific coordinate maps and source index bounds",
+    "error normalization denominators; zero denominators produce null"
+  ]
 }

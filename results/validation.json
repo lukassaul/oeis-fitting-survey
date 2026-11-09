@@ -1,6 +1,6 @@
 {
   "status": "initial_smoke_pass_not_corpus_ready",
-  "protocol": "0.3.0-dev",
+  "protocol": "0.4.0-dev",
   "counts": {
     "reference_fits": 283,
     "unsupported_reference_budgets": 11,
@@ -10,7 +10,7 @@
     "oeis_ok": 849,
     "oeis_unsupported": 33
   },
-  "starter_tests_passed": 5,
+  "starter_tests_passed": 6,
   "reference_max_relative_residual": 7.029225535553089e-15,
   "conditioning_warnings_above_1e8": [
     {
@@ -57,7 +57,7 @@
     "scipy": "1.17.0",
     "platform": "Linux-6.18.57-x86_64-with-glibc2.39"
   },
-  "implementation_sha256": "40bc64dfd1a3c78c8f775264438e9cf7e1904e080203ffdc6888368e1aa830c9",
+  "implementation_sha256": "c06a70e1ac97a6d64002764fde61047347f44306a80d8735bc9141363ec136dc",
   "sequences": [
     {
       "sequence_id": "A000001",
