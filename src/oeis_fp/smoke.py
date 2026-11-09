@@ -41,11 +41,15 @@ def preprocess(values):
     blockers = [i for i,v in enumerate(values) if v <= 0]
     if blockers:
         return 0, "nonpositive_original", blockers, np.array(values,dtype=float)
-    first = np.array([math.log(v) for v in values], dtype=float)
-    blockers = [i for i,v in enumerate(values) if v < 3] # exact test ln(v)>1 for integers
-    if blockers:
-        return 1, "first_log_not_above_one", blockers, first
-    return 2, "depth_cap", [], np.log(first)
+    # math.log handles arbitrary-size Python integers without a float cast.
+    current = np.array([math.log(v) for v in values], dtype=float)
+    depth = 1
+    while True:
+        blockers = np.flatnonzero(current <= 1).tolist()
+        if blockers:
+            return depth, "transformed_not_above_one", blockers, current
+        current = np.log(current)
+        depth += 1
 
 
 def classify(values):
@@ -125,7 +129,7 @@ def fit(y, n, family, k):
 
 
 def run(sources=None):
-    output={"protocol":"0.2.0-dev","evaluation_type":"reconstruction","records":[]}
+    output={"protocol":"0.3.0-dev","evaluation_type":"reconstruction","records":[]}
     for seq in IDS:
         source=fetch(seq) if sources is None else sources[seq]
         record={"source":source,"windows":[]}

@@ -8,7 +8,7 @@ No schedules, analytic-continuation survey settings, or public-posting settings 
 
 ## Checks executed
 
-- Three existing starter tests passed.
+- Five starter tests passed, including uncapped log depth through five iterations and term-preserving blocker checks.
 - 283 basis-generated reconstruction tests passed. Maximum relative residual: 7.03e-15.
 - DCT, Walsh and Haar discrete orthogonality, Walsh sequency ordering, spline partition of unity and real coefficient counts checked.
 - 18 synthetic integer tracks across four windows: 72 windows and 5,094 supported fits, without solver failures. The 198 unsupported spline budgets remain explicit.
@@ -26,6 +26,8 @@ No schedules, analytic-continuation survey settings, or public-posting settings 
 
 First b-file indices are preserved; complete OEIS offset metadata is still pending ingestion. No term was dropped to permit an additional logarithm.
 
+Protocol 0.3.0-dev removes the two-log cap. Apply the first natural log when all original terms are positive; thereafter continue while every transformed term exceeds 1. Stop as soon as any transformed term is at most 1, retaining that window intact and recording the depth and blocking indices. The S17 synthetic track now reaches depth 4. The three OEIS smoke sequences retain their original depths and numerical fits.
+
 All three have mixed monotonic direction and no qualifying exact period in each tested window. These limited categorical results do not imply stability of the fitting profiles.
 
 ## Example of cross-window behavior
@@ -39,6 +41,27 @@ Chebyshev reconstruction with two real coefficients, energy-normalized error (lo
 | A000003 | 0.620420 | 0.331559 | 0.280884 | 0.235613 |
 
 Thus fitting errors change differently across windows even when the recorded direction and log depth stay the same. Each window uses its native coordinate map. These values are descriptive; they are neither extrapolation results nor evidence of mathematical importance or a distributional gap.
+
+## Best tested fitting family per window
+
+Rank by energy-normalized reconstruction error at the largest tested common budget, k=min(16, floor(N/4)). Lower is better. Ties use relative tolerance 1e-10 and absolute tolerance 1e-12. At these dyadic budgets Walsh and Haar span the same piecewise-constant space, so their ties are expected.
+
+| Accession | N | k | Best family | Error |
+|---|---:|---:|---|---:|
+| A000001 | 8 | 2 | Hermite | 0.312309 |
+| A000001 | 32 | 8 | Walsh / Haar | 0.651645 |
+| A000001 | 64 | 16 | Real Fourier | 0.791080 |
+| A000001 | 128 | 16 | Real Fourier | 0.905741 |
+| A000002 | 8 | 2 | Real Fourier | 0.684653 |
+| A000002 | 32 | 8 | DCT-II | 0.691752 |
+| A000002 | 64 | 16 | Chebyshev | 0.658078 |
+| A000002 | 128 | 16 | Walsh / Haar | 0.698771 |
+| A000003 | 8 | 2 | Walsh / Haar | 0.500000 |
+| A000003 | 32 | 8 | Walsh / Haar | 0.280998 |
+| A000003 | 64 | 16 | Walsh / Haar | 0.227901 |
+| A000003 | 128 | 16 | Walsh / Haar | 0.199592 |
+
+These are best tested reconstructions within the specified families and budgets. They do not establish predictive models or mathematical importance. Errors refer to the preprocessed target (raw at depth 0; logarithmic at depth 1 here).
 
 ## Numerical findings and pilot correction
 

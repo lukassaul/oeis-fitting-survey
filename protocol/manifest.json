@@ -1,9 +1,22 @@
 {
-  "version": "0.2.0-dev",
-  "windows": [8, 32, 64, 128],
+  "version": "0.3.0-dev",
+  "windows": [
+    8,
+    32,
+    64,
+    128
+  ],
   "max_budget": "min(16, floor(N/4))",
-  "basis_families": ["chebyshev", "real_fourier", "dct2", "walsh", "haar", "hermite", "cubic_spline"],
-  "preprocessing": "0 to 2 natural logs; first if all raw positive; second only if all first logs > 1",
+  "basis_families": [
+    "chebyshev",
+    "real_fourier",
+    "dct2",
+    "walsh",
+    "haar",
+    "hermite",
+    "cubic_spline"
+  ],
+  "preprocessing": "Uncapped iterated natural logs; first if all raw terms are positive, then repeat while every current transformed term is > 1; preserve every term and record depth, stop reason and blocking indices per window",
   "evaluation": "reconstruction",
   "extrapolation": false,
   "public_posting": false,
