@@ -1,20 +1,29 @@
 # OEIS fitting-profile survey
 
-Private research scaffold, protocol v0.2.0-dev. Independent of the analytic-continuation survey. No scheduled jobs or publication automation.
+Private computational survey of OEIS reconstruction profiles, independent of the analytic-continuation survey. The computational pilot passed under frozen protocol `1.0.0-pilot`; see [the pilot report](reports/pilot-completion.md) and [machine-readable validation](results/pilot/validation.json).
 
-## Setup
+## Reproduce the pilot offline
 
 ```bash
-python -m venv .venv
-. .venv/bin/activate
 pip install -e .
-python -m oeis_fp.smoke --output results/first-three.json
+PYTHONPATH=src python scripts/validate_smoke.py
+PYTHONPATH=src python scripts/finish_pilot.py
 ```
 
-The smoke command fetches OEIS b-files for A000001, A000002, A000003, preserves exact terms and offsets, and computes the first classification and fixed-basis reconstruction diagnostics for windows 8, 32, 64, 128 where available. Missing coverage is recorded. This is an initial implementation, not the fully calibrated corpus pipeline.
+The pilot uses captured source records for A000001, A000002 and A000003 plus 18 deterministic synthetic tracks. Windows are 8, 32, 64 and 128 terms. It records compression/scaling characteristics, family fits at every supported coefficient budget, fixed-budget and expanding-budget error curves, controlled-depth/coordinate comparisons, perturbation sensitivity and occupancy histograms. No network access is needed for replay.
 
-## Research constraints
+Optional figures: install Matplotlib and run `python scripts/plot_pilot.py`.
 
-- No analytic continuation, program synthesis, minimum-program searches, or publication.
-- Do not change any external survey schedules.
-- The 18-track synthetic calibration and numerical reference vectors must pass before corpus-scale analysis.
+To explicitly refresh the three live source snapshots:
+
+```bash
+PYTHONPATH=src python -m oeis_fp.smoke --output results/first-three.json
+```
+
+Refreshing snapshots changes the data provenance; rerun both validators afterwards. `protocol/manifest.json` specifies the original smoke protocol; `protocol/pilot.json` freezes the completed computational pilot.
+
+## Next stage and constraints
+
+Ready for a bounded 100-sequence engineering survey. Full OEIS metadata, related-family grouping and selection/null-model checks remain necessary before interpreting population deficits or gaps. Growth taxonomy remains unresolved. Reconstruction/compression scores are not measures of mathematical importance.
+
+No analytic continuation, program synthesis, minimum-program searches, extrapolation or publication automation. No jobs are scheduled by this repository, and no external survey schedules are changed.

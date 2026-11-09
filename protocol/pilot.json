@@ -1,0 +1,86 @@
+{
+  "version": "1.0.0-pilot",
+  "scope": "offline_reconstruction_computational_pilot",
+  "windows": [
+    8,
+    32,
+    64,
+    128
+  ],
+  "families": [
+    "chebyshev",
+    "real_fourier",
+    "dct2",
+    "walsh",
+    "haar",
+    "hermite",
+    "cubic_spline"
+  ],
+  "budgets": "1..min(16,floor(N/4)); fixed curves retain unavailable windows; expanding curve explicit",
+  "preprocessing_protocol": "0.4.0-dev",
+  "comparison_modes": [
+    "native",
+    "fixed_depth",
+    "fixed_depth_and_coordinates"
+  ],
+  "common_depth": "depth of largest available window",
+  "common_coordinates": "prefix of largest-window design matrix",
+  "amplitude_scaling": "identity",
+  "rank_relative_cutoff": "max(matrix.shape)*float64.eps",
+  "error_evaluation": "orthonormal_SVD_projection",
+  "best_family_eligibility": {
+    "full_rank_required": true,
+    "condition_number_limit": 100000000.0
+  },
+  "error_metrics": [
+    "RMS",
+    "energy_normalized",
+    "centered_energy_normalized"
+  ],
+  "zero_denominator": "null",
+  "curve_summaries": [
+    "coverage",
+    "arithmetic_mean",
+    "trapezoidal_mean_over_log2_N",
+    "endpoint_change",
+    "endpoint_log_log_slope",
+    "largest_adjacent_increase",
+    "disjoint_winner_set_switches"
+  ],
+  "log_error_summary_floor": 1e-12,
+  "tie_tolerance": {
+    "relative": 1e-10,
+    "absolute": 1e-12
+  },
+  "error_histogram_edges": [
+    0,
+    1e-12,
+    1e-08,
+    1e-06,
+    0.0001,
+    0.01,
+    0.1,
+    0.25,
+    0.5,
+    0.75,
+    1,
+    null
+  ],
+  "histogram_missingness": "undefined_count_and_full_denominator; never drop missing cases",
+  "perturbations": {
+    "relative_target_RMS_levels": [
+      1e-10,
+      1e-06
+    ],
+    "directions_per_window": 1,
+    "seed": "20261108+N",
+    "budgets": "2 and min(16,floor(N/4)); deduplicated",
+    "error_change_bound": "3*epsilon+1e-10"
+  },
+  "synthetic_tracks": 18,
+  "S17": "2**(1000*(n+1)), n=0..127; max 128001 bits",
+  "metadata_policy": "retain b-file provenance and original index; complete OEIS metadata and family grouping deferred to population stage",
+  "scheduled_jobs": false,
+  "extrapolation": false,
+  "public_posting": false
+}

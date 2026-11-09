@@ -1,6 +1,8 @@
 # Initial smoke test — 2026-11-08 (America/New_York)
 
-Status: initial implementation test passed; **not corpus-ready**.
+Historical smoke-test report. The completed computational pilot and current readiness assessment are in [pilot-completion.md](pilot-completion.md).
+
+Status at this initial stage: initial implementation test passed; **not corpus-ready**.
 
 This test ran against live OEIS b-files for A000001, A000002 and A000003, and then replayed the captured indexed integer terms twice without network access. Source URLs, retrieval timestamps, b-file checksums, first indices and exact integer strings are retained in `results/first-three.json`. All four windows were available for every sequence.
 

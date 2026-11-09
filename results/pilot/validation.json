@@ -1,0 +1,67 @@
+{
+  "protocol": "1.0.0-pilot",
+  "status": "computational_pilot_passed",
+  "next_stage": "bounded_100_sequence_engineering_survey",
+  "unit_tests_passed": 11,
+  "oeis_counts": {
+    "windows": 12,
+    "native_ok": 849,
+    "native_unsupported": 33,
+    "fixed_depth_ok": 849,
+    "fixed_depth_unsupported": 33,
+    "fixed_depth_and_coordinates_ok": 849,
+    "fixed_depth_and_coordinates_ineligible": 255,
+    "fixed_depth_and_coordinates_unsupported": 33,
+    "native_ineligible": 18,
+    "fixed_depth_ineligible": 18,
+    "perturbation_cases": 42,
+    "winner_overlap": 42
+  },
+  "synthetic_counts": {
+    "windows": 72,
+    "native_ok": 5094,
+    "native_unsupported": 198,
+    "fixed_depth_ok": 5094,
+    "fixed_depth_unsupported": 198,
+    "fixed_depth_and_coordinates_ok": 5094,
+    "fixed_depth_and_coordinates_ineligible": 1530,
+    "fixed_depth_and_coordinates_unsupported": 198,
+    "native_ineligible": 108,
+    "fixed_depth_ineligible": 108,
+    "perturbation_cases": 252,
+    "winner_overlap": 226,
+    "winner_undefined": 26
+  },
+  "max_perturbation_energy_error_change": 9.995456297496023e-07,
+  "perturbation_bound": "3*relative_rms_epsilon + 1e-10",
+  "offline_replay": "exact",
+  "input_sha256": "615338e0cdc1ff270f46e7d2daa46eef62dc24f8e66171061c3ef753ba36e8f1",
+  "input_hash_definition": "canonical sorted compact JSON of captured smoke output excluding runtime_ns",
+  "implementation_sha256": {
+    "src/oeis_fp/pilot.py": "e174b3f023e3ce5fe304296925e370cef58f7ae6439dd1e9851c4d957a34c655",
+    "src/oeis_fp/smoke.py": "c06a70e1ac97a6d64002764fde61047347f44306a80d8735bc9141363ec136dc",
+    "scripts/finish_pilot.py": "f887ec1b849820d5a7f5489cbefab2ab113349e8d8d2d030d3a59be1280394de",
+    "tests/test_pilot.py": "bd9d3750884715271916287c08138bdb303f5dade3588e9e965d57a48139406f",
+    "protocol/pilot.json": "8b88c5372c936d5be0a589d6eb5a3f69ce6526bb7710c6dfb3ac69d2346ece2d"
+  },
+  "elapsed_seconds": 9.401432433000082,
+  "acceptance": {
+    "fixed_budget_curves": true,
+    "expanding_budget_curves": true,
+    "compression_scaling_records": true,
+    "controlled_depth_and_coordinates": true,
+    "ties_and_conditioning_flags": true,
+    "perturbation_bound": true,
+    "histogram_denominator_audit": true,
+    "missing_and_unrepresentable_tests": true
+  },
+  "limitations": [
+    "Three accessions cannot establish population gaps.",
+    "Errors describe reconstruction, not prediction or mathematical importance.",
+    "Growth taxonomy remains unresolved; finite-window direction, runs, jumps and concentration are recorded.",
+    "Complete OEIS metadata and related-family grouping are required before population gap inference.",
+    "Perturbations test numerical target-space sensitivity, not integer-data or log-depth robustness.",
+    "Fixed-coordinate wavelet restrictions can lose rank; ineligible fits are excluded from best-family envelopes.",
+    "No held-out evaluation, extrapolation, public posting or scheduled jobs."
+  ]
+}
