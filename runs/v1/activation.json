@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "automation_id": "Automation_6ce796827388819188b600d8a0b63baf",
+  "title": "OEIS Fitting Batches",
+  "is_enabled": true,
+  "schedule": "BEGIN:VEVENT\nDTSTART;TZID=America/New_York:20261110T080000\nRRULE:FREQ=DAILY\nEND:VEVENT",
+  "timing_mode": "flexible_schedule",
+  "timezone": "America/New_York",
+  "created_at": "2026-11-09T05:41:04.196183+00:00",
+  "first_run_date": "2026-11-10",
+  "frozen_code_ref": "882ead000f160756bb0a0d280e8a9d348e0b7fa9",
+  "plan_sha256": "1d67b2d441089ea5dc9c1de1823db05f0100c86c00063303fff9d4b13b2a9d3a",
+  "original_analytic_continuation_schedule": "unchanged",
+  "execution_note": "Scheduled numeric batches resume from the latest committed checkpoint; no production entries processed during setup."
+}
