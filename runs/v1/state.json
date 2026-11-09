@@ -1,0 +1,170 @@
+{
+  "schema_version": 1,
+  "run_id": "oeis-fitting-v1",
+  "plan_sha256": "1d67b2d441089ea5dc9c1de1823db05f0100c86c00063303fff9d4b13b2a9d3a",
+  "cursor": 0,
+  "emitted_records": 0,
+  "retry_queue": {},
+  "checkpoint": 0,
+  "daily": {
+    "date": null,
+    "attempted": 0
+  },
+  "aggregates": {
+    "denominator_excluding_withdrawn": 0,
+    "withdrawn": 0,
+    "available_windows": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "winner_masks": [
+      [
+        {},
+        {},
+        {},
+        {}
+      ],
+      [
+        {},
+        {},
+        {},
+        {}
+      ]
+    ],
+    "error_counts": [
+      [
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      [
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ]
+    ],
+    "undefined_errors": [
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "log_depths": [
+      {},
+      {},
+      {},
+      {}
+    ],
+    "source_statuses": {}
+  },
+  "shards": [],
+  "status": "scheduled_not_started"
+}

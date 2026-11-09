@@ -1,0 +1,52 @@
+{
+  "upstream_commit": "e62b819dcc59845376a2aa4a858040aab4da5066",
+  "archive_sha256": "d7ddc6060e34f9fe9375a1b77ab8794559e5df4f8bb255c57faa067caa55b532",
+  "archive_url": "https://codeload.github.com/oeis/oeisdata/tar.gz/e62b819dcc59845376a2aa4a858040aab4da5066",
+  "run_id": "oeis-fitting-v1",
+  "schema_version": 1,
+  "frozen_at_utc": "2026-11-09T05:33:52.107513+00:00",
+  "upstream_export_time": "2026-11-08T03:00:09-05:00",
+  "first_run_date": "2026-11-10",
+  "timezone": "America/New_York",
+  "frame_count": 401133,
+  "withdrawn_entries": 1969,
+  "fit_candidates": 399164,
+  "frame_file": "runs/v1/frame.u32.gz",
+  "frame_sha256": "4fbb3f0af98789011b724f3e46857b4ce2bfa0ac8a6b41d395ab547ac4746d79",
+  "frame_gzip_sha256": "ef9b7bbef4f65af13ee3c70599b665c90ff33b4db8cf4155dabb315afd1fe9cb",
+  "protocol_sha256": "7ad370010f105d3ef6b947620faa21a9bcf2a0df210a0c5d391a5c13c4242ef6",
+  "implementation_sha256": {
+    "compact.py": "9639685ba64c6f2a32189fa1151a8b2c24364c057c5100e3d698ceded1c8a591",
+    "pilot.py": "e174b3f023e3ce5fe304296925e370cef58f7ae6439dd1e9851c4d957a34c655",
+    "smoke.py": "c06a70e1ac97a6d64002764fde61047347f44306a80d8735bc9141363ec136dc",
+    "corpus.py": "0a282fd28f218228c7fc80d89f210822826af0c818d5833d344f5cb74bda760a",
+    "batch.py": "1b1026e8dc2e7032a6b7092701b5e23bf1ee98654fd4d33c0c571a213cf0089c"
+  },
+  "daily_targets": [
+    1100,
+    10000,
+    20000
+  ],
+  "first_chunk": 100,
+  "checkpoint_size": 1000,
+  "task_runtime_budget_seconds": 2400,
+  "source_limits": {
+    "max_bfile_bytes": 8388608,
+    "http_timeout_seconds": 30,
+    "parallel_downloads": 4,
+    "lfs_batch_size": 20
+  },
+  "retry_limit": 3,
+  "retry_share_per_chunk": 100,
+  "frame_policy": "All positive accession IDs in the pinned export; withdrawn entries retained as status records and excluded from fit histograms.",
+  "source_policy": "Use pinned main-entry terms with offsets; if fewer than 128, acquire pinned LFS b-file, verify full object SHA256 and size, require compatible prefix and offset. Never substitute live pages.",
+  "resource_policy": "Objects exceeding 8 MiB use available pinned main terms and explicit source_resource_limit audit status. Missing windows are not mathematical gaps.",
+  "failure_policy": "Transient source errors remain in retry queue; after 3 actual attempts retain available pinned main terms with explicit source_failed status; no fabricated terms.",
+  "storage": "308-byte records, shared manifests/histograms; temporary source cache is rebuildable from the immutable export.",
+  "reporting": "Short actual-progress report after each run; expanded coverage/histogram review every 7 days; no significance or mathematical-importance claims.",
+  "no_changes_to": [
+    "analytic-continuation survey",
+    "other existing schedules"
+  ],
+  "license_attribution": "OEIS Foundation Inc., oeis/oeisdata; CC BY-SA 4.0; no public posting authorized."
+}

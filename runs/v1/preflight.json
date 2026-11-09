@@ -1,0 +1,21 @@
+{
+  "status": "passed",
+  "pinned_source_resolution": {
+    "1": "bfile_verified",
+    "2": "bfile_verified",
+    "3": "bfile_verified",
+    "4": "bfile_verified",
+    "5": "bfile_verified"
+  },
+  "first_five_records_match": true,
+  "elapsed_seconds": 12.217618379999976,
+  "unit_tests_passed": 23,
+  "frozen_source_preflight": "first five pinned records reproduce previous compact catalog",
+  "frame_count": 401133,
+  "fit_candidates": 399164,
+  "withdrawn_entries": 1969,
+  "production_records_processed": 0,
+  "first_run_date": "2026-11-10",
+  "protocol_sha256": "7ad370010f105d3ef6b947620faa21a9bcf2a0df210a0c5d391a5c13c4242ef6",
+  "plan_sha256": "1d67b2d441089ea5dc9c1de1823db05f0100c86c00063303fff9d4b13b2a9d3a"
+}

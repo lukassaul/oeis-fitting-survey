@@ -2,6 +2,10 @@
 
 Private computational survey of OEIS reconstruction profiles, independent of the analytic-continuation survey. The computational pilot passed under frozen protocol `1.0.0-pilot`; see [the pilot report](reports/pilot-completion.md) and [machine-readable validation](results/pilot/validation.json).
 
+## Frozen full-corpus run
+
+[Run v1](runs/v1/README.md) pins the official source snapshot, accession frame, numerical protocol and implementation hashes. It covers 401,133 records, including 1,969 withdrawn status records, and is scheduled to begin November 10, 2026. The daily targets ramp from 100 + 1,000 to 10,000 and then 20,000, with durable checkpoints and a resource cap. Actual activation is recorded in `runs/v1/activation.json`; the analytic-continuation survey remains independent.
+
 ## Compact production output
 
 The default production record is **308 bytes per sequence**: tied winners, both selected budgets' seven-family error vectors, winner margins, direction/growth codes, preprocessing and quality flags. That is about **123 MB for 400,000 sequences**, plus one shared manifest and rare scaling exceptions. See [the compact format](reports/compact-storage.md).
@@ -34,9 +38,9 @@ Refreshing snapshots changes the data provenance; rerun both validators afterwar
 
 ## Next stage and constraints
 
-Ready for a bounded 100-sequence engineering survey. Full OEIS metadata, related-family grouping and selection/null-model checks remain necessary before interpreting population deficits or gaps. Growth taxonomy remains unresolved. Reconstruction/compression scores are not measures of mathematical importance.
+The frozen run begins with the bounded 100-sequence engineering gate before scaling up. Full OEIS metadata, related-family grouping and selection/null-model checks remain necessary before interpreting population deficits or gaps. Growth taxonomy remains unresolved. Reconstruction/compression scores are not measures of mathematical importance.
 
-No analytic continuation, program synthesis, minimum-program searches, extrapolation or publication automation. No jobs are scheduled by this repository, and no external survey schedules are changed.
+No analytic continuation, program synthesis, minimum-program searches, extrapolation or publication automation. Daily execution is controlled by the separate fitting-survey automation; existing external survey schedules remain unchanged.
 
 ## Five-sequence compact regression test
 

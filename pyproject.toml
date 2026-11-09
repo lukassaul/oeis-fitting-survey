@@ -3,7 +3,7 @@ requires = ["setuptools>=68"]
 build-backend = "setuptools.build_meta"
 [project]
 name = "oeis-fitting-survey"
-version = "0.5.0.dev0"
+version = "0.6.0.dev0"
 requires-python = ">=3.10"
 dependencies = ["numpy>=1.26", "scipy>=1.11"]
 [tool.setuptools.packages.find]
