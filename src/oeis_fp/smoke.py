@@ -124,10 +124,10 @@ def fit(y, n, family, k):
         return {"status":"solver_failure","error":str(exc),"budget_k":k}
 
 
-def run():
+def run(sources=None):
     output={"protocol":"0.2.0-dev","evaluation_type":"reconstruction","records":[]}
     for seq in IDS:
-        source=fetch(seq)
+        source=fetch(seq) if sources is None else sources[seq]
         record={"source":source,"windows":[]}
         for n in WINDOWS:
             if len(source["terms"])<n:
@@ -149,14 +149,20 @@ def run():
 def main():
     parser=argparse.ArgumentParser()
     parser.add_argument("--output",default="results/first-three.json")
+    parser.add_argument("--input", help="Replay source records from an earlier result JSON without network access")
     args=parser.parse_args()
     from pathlib import Path
     p=Path(args.output)
     p.parent.mkdir(parents=True,exist_ok=True)
-    result=run()
+    sources = None
+    if args.input:
+        previous = json.loads(Path(args.input).read_text())
+        sources = {r["source"]["sequence_id"]: r["source"] for r in previous["records"]}
+    result=run(sources)
     p.write_text(json.dumps(result,indent=2,allow_nan=False)+"\n")
     for rec in result["records"]:
         print(rec["source"]["sequence_id"],[(w["N"],w["available"],w.get("log_depth")) for w in rec["windows"]])
     print("Saved",p)
 
 if __name__=="__main__": main()
+
