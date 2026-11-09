@@ -37,3 +37,13 @@ Refreshing snapshots changes the data provenance; rerun both validators afterwar
 Ready for a bounded 100-sequence engineering survey. Full OEIS metadata, related-family grouping and selection/null-model checks remain necessary before interpreting population deficits or gaps. Growth taxonomy remains unresolved. Reconstruction/compression scores are not measures of mathematical importance.
 
 No analytic continuation, program synthesis, minimum-program searches, extrapolation or publication automation. No jobs are scheduled by this repository, and no external survey schedules are changed.
+
+## Five-sequence compact regression test
+
+[Results for A000001–A000005](reports/first-five-compact-test.md): all 20 windows available, 18 unit tests passed, and five compact records occupy 1,620 bytes including the header. The shared calibration snapshot contains only 128 terms per accession.
+
+```bash
+PYTHONPATH=src python scripts/test_first_five.py
+```
+
+This replays the captured source prefixes offline. Add `--refresh` only to fetch fresh b-files. A000004 is explicitly flagged as a zero-energy constant, with undefined relative-error ranking.

@@ -1,0 +1,33 @@
+{
+  "status": "passed",
+  "unit_tests_passed": 18,
+  "sequence_ids": [
+    "A000001",
+    "A000002",
+    "A000003",
+    "A000004",
+    "A000005"
+  ],
+  "windows_per_sequence": [
+    8,
+    32,
+    64,
+    128
+  ],
+  "available_windows": 20,
+  "direct_vs_detailed_record_equivalence": 5,
+  "offline_replay": "byte-identical",
+  "unchanged_previous_source_prefixes": {
+    "A000001": true,
+    "A000002": true,
+    "A000003": true
+  },
+  "zero_sequence_handling": "A000004 is constant zero; energy-normalized errors and winners undefined, explicitly flagged",
+  "record_bytes": 308,
+  "catalog_bytes_including_header": 1620,
+  "shared_manifest_bytes": 6201,
+  "sparse_exceptions": 0,
+  "catalog_sha256": "a02b0057712abb7d624bf522f8f3e739535e2750d973a5de2ee9e3abe2e18c0b",
+  "protocol_sha256": "7ad370010f105d3ef6b947620faa21a9bcf2a0df210a0c5d391a5c13c4242ef6",
+  "source_snapshot_sha256": "435af8d05d6526b8f4b0d3de077e9ef525c9c32ce2c7dc867f231ca3481ea580"
+}
