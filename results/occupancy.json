@@ -1,0 +1,54 @@
+{
+  "8": {
+    "denominator": 3,
+    "log_depth": {
+      "0": 1,
+      "1": 2
+    },
+    "direction": {
+      "mixed": 3
+    },
+    "growth_status": {
+      "not_yet_calibrated": 3
+    }
+  },
+  "32": {
+    "denominator": 3,
+    "log_depth": {
+      "0": 1,
+      "1": 2
+    },
+    "direction": {
+      "mixed": 3
+    },
+    "growth_status": {
+      "not_yet_calibrated": 3
+    }
+  },
+  "64": {
+    "denominator": 3,
+    "log_depth": {
+      "0": 1,
+      "1": 2
+    },
+    "direction": {
+      "mixed": 3
+    },
+    "growth_status": {
+      "not_yet_calibrated": 3
+    }
+  },
+  "128": {
+    "denominator": 3,
+    "log_depth": {
+      "0": 1,
+      "1": 2
+    },
+    "direction": {
+      "mixed": 3
+    },
+    "growth_status": {
+      "not_yet_calibrated": 3
+    }
+  }
+}
