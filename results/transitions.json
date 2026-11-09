@@ -1,0 +1,4622 @@
+[
+  {
+    "sequence_id": "A000001",
+    "from_N": 8,
+    "to_N": 32,
+    "coverage": "complete",
+    "log_depth_from": 0,
+    "log_depth_to": 0,
+    "direction_from": "mixed",
+    "direction_to": "mixed",
+    "evaluation_type": "native_window_reconstruction",
+    "error_changes": [
+      {
+        "family": "chebyshev",
+        "k": 1,
+        "energy_error_from": 0.4702699715629802,
+        "energy_error_to": 0.7542741052411389,
+        "log_error_ratio": 0.47244889937173573,
+        "same_log_depth": true
+      },
+      {
+        "family": "chebyshev",
+        "k": 2,
+        "energy_error_from": 0.37917396241421136,
+        "energy_error_to": 0.7297502832612478,
+        "log_error_ratio": 0.6547072943923218,
+        "same_log_depth": true
+      },
+      {
+        "family": "real_fourier",
+        "k": 1,
+        "energy_error_from": 0.4702699715629802,
+        "energy_error_to": 0.7542741052411389,
+        "log_error_ratio": 0.47244889937173573,
+        "same_log_depth": true
+      },
+      {
+        "family": "real_fourier",
+        "k": 2,
+        "energy_error_from": 0.379777262656375,
+        "energy_error_to": 0.7349078091784852,
+        "log_error_ratio": 0.6601601316941837,
+        "same_log_depth": true
+      },
+      {
+        "family": "dct2",
+        "k": 1,
+        "energy_error_from": 0.4702699715629801,
+        "energy_error_to": 0.7542741052411388,
+        "log_error_ratio": 0.4724488993717358,
+        "same_log_depth": true
+      },
+      {
+        "family": "dct2",
+        "k": 2,
+        "energy_error_from": 0.37903128521507284,
+        "energy_error_to": 0.7277086977150252,
+        "log_error_ratio": 0.6522820792005257,
+        "same_log_depth": true
+      },
+      {
+        "family": "walsh",
+        "k": 1,
+        "energy_error_from": 0.4702699715629801,
+        "energy_error_to": 0.7542741052411388,
+        "log_error_ratio": 0.4724488993717358,
+        "same_log_depth": true
+      },
+      {
+        "family": "walsh",
+        "k": 2,
+        "energy_error_from": 0.36689969285267143,
+        "energy_error_to": 0.7076000050488521,
+        "log_error_ratio": 0.6567904752017284,
+        "same_log_depth": true
+      },
+      {
+        "family": "haar",
+        "k": 1,
+        "energy_error_from": 0.4702699715629801,
+        "energy_error_to": 0.7542741052411388,
+        "log_error_ratio": 0.4724488993717358,
+        "same_log_depth": true
+      },
+      {
+        "family": "haar",
+        "k": 2,
+        "energy_error_from": 0.36689969285267143,
+        "energy_error_to": 0.7076000050488521,
+        "log_error_ratio": 0.6567904752017284,
+        "same_log_depth": true
+      },
+      {
+        "family": "hermite",
+        "k": 1,
+        "energy_error_from": 0.4176592143165741,
+        "energy_error_to": 0.7385687356596224,
+        "log_error_ratio": 0.5700483490803726,
+        "same_log_depth": true
+      },
+      {
+        "family": "hermite",
+        "k": 2,
+        "energy_error_from": 0.3123093262364484,
+        "energy_error_to": 0.7111538696053037,
+        "log_error_ratio": 0.822894692424179,
+        "same_log_depth": true
+      }
+    ]
+  },
+  {
+    "sequence_id": "A000001",
+    "from_N": 32,
+    "to_N": 64,
+    "coverage": "complete",
+    "log_depth_from": 0,
+    "log_depth_to": 0,
+    "direction_from": "mixed",
+    "direction_to": "mixed",
+    "evaluation_type": "native_window_reconstruction",
+    "error_changes": [
+      {
+        "family": "chebyshev",
+        "k": 1,
+        "energy_error_from": 0.7542741052411389,
+        "energy_error_to": 0.8801282342461364,
+        "log_error_ratio": 0.15431178084250172,
+        "same_log_depth": true
+      },
+      {
+        "family": "chebyshev",
+        "k": 2,
+        "energy_error_from": 0.7297502832612478,
+        "energy_error_to": 0.8685202190465976,
+        "log_error_ratio": 0.17408846793609153,
+        "same_log_depth": true
+      },
+      {
+        "family": "chebyshev",
+        "k": 3,
+        "energy_error_from": 0.7093697305161998,
+        "energy_error_to": 0.8590592607990136,
+        "log_error_ratio": 0.19146103543429363,
+        "same_log_depth": true
+      },
+      {
+        "family": "chebyshev",
+        "k": 4,
+        "energy_error_from": 0.705284728968157,
+        "energy_error_to": 0.8575669137321537,
+        "log_error_ratio": 0.19549761734732748,
+        "same_log_depth": true
+      },
+      {
+        "family": "chebyshev",
+        "k": 5,
+        "energy_error_from": 0.7034120204891817,
+        "energy_error_to": 0.8574194912545677,
+        "log_error_ratio": 0.19798447786563408,
+        "same_log_depth": true
+      },
+      {
+        "family": "chebyshev",
+        "k": 6,
+        "energy_error_from": 0.703181098282061,
+        "energy_error_to": 0.8573131247008688,
+        "log_error_ratio": 0.19818875847825523,
+        "same_log_depth": true
+      },
+      {
+        "family": "chebyshev",
+        "k": 7,
+        "energy_error_from": 0.7026950719136043,
+        "energy_error_to": 0.8571058899181464,
+        "log_error_ratio": 0.1986384246954299,
+        "same_log_depth": true
+      },
+      {
+        "family": "chebyshev",
+        "k": 8,
+        "energy_error_from": 0.7021356138022599,
+        "energy_error_to": 0.8561453665989096,
+        "log_error_ratio": 0.19831361509388015,
+        "same_log_depth": true
+      },
+      {
+        "family": "real_fourier",
+        "k": 1,
+        "energy_error_from": 0.7542741052411389,
+        "energy_error_to": 0.8801282342461364,
+        "log_error_ratio": 0.15431178084250172,
+        "same_log_depth": true
+      },
+      {
+        "family": "real_fourier",
+        "k": 2,
+        "energy_error_from": 0.7349078091784852,
+        "energy_error_to": 0.871077170549837,
+        "log_error_ratio": 0.16998551121342773,
+        "same_log_depth": true
+      },
+      {
+        "family": "real_fourier",
+        "k": 3,
+        "energy_error_from": 0.7129277578254034,
+        "energy_error_to": 0.8605619770853957,
+        "log_error_ratio": 0.18820554370367257,
+        "same_log_depth": true
+      },
+      {
+        "family": "real_fourier",
+        "k": 4,
+        "energy_error_from": 0.7095597353080231,
+        "energy_error_to": 0.8601111480393608,
+        "log_error_ratio": 0.1924169362188811,
+        "same_log_depth": true
+      },
+      {
+        "family": "real_fourier",
+        "k": 5,
+        "energy_error_from": 0.7074029646706489,
+        "energy_error_to": 0.8581564919643797,
+        "log_error_ratio": 0.19318600672135464,
+        "same_log_depth": true
+      },
+      {
+        "family": "real_fourier",
+        "k": 6,
+        "energy_error_from": 0.6916286797420105,
+        "energy_error_to": 0.8506113193568294,
+        "log_error_ratio": 0.20690606859429056,
+        "same_log_depth": true
+      },
+      {
+        "family": "real_fourier",
+        "k": 7,
+        "energy_error_from": 0.6913207076512919,
+        "energy_error_to": 0.8500841898707457,
+        "log_error_ratio": 0.2067315543311861,
+        "same_log_depth": true
+      },
+      {
+        "family": "real_fourier",
+        "k": 8,
+        "energy_error_from": 0.6728978370405462,
+        "energy_error_to": 0.8405021578468689,
+        "log_error_ratio": 0.22240600437809566,
+        "same_log_depth": true
+      },
+      {
+        "family": "dct2",
+        "k": 1,
+        "energy_error_from": 0.7542741052411388,
+        "energy_error_to": 0.8801282342461364,
+        "log_error_ratio": 0.15431178084250188,
+        "same_log_depth": true
+      },
+      {
+        "family": "dct2",
+        "k": 2,
+        "energy_error_from": 0.7277086977150252,
+        "energy_error_to": 0.8676870626430294,
+        "log_error_ratio": 0.17593029512817288,
+        "same_log_depth": true
+      },
+      {
+        "family": "dct2",
+        "k": 3,
+        "energy_error_from": 0.7117595172649783,
+        "energy_error_to": 0.8594707999087497,
+        "log_error_ratio": 0.18857675319033404,
+        "same_log_depth": true
+      },
+      {
+        "family": "dct2",
+        "k": 4,
+        "energy_error_from": 0.7107374829816007,
+        "energy_error_to": 0.8592111861402032,
+        "log_error_ratio": 0.18971160354472902,
+        "same_log_depth": true
+      },
+      {
+        "family": "dct2",
+        "k": 5,
+        "energy_error_from": 0.7084399333830564,
+        "energy_error_to": 0.8589285286326436,
+        "log_error_ratio": 0.19262043997878356,
+        "same_log_depth": true
+      },
+      {
+        "family": "dct2",
+        "k": 6,
+        "energy_error_from": 0.7070885428928944,
+        "energy_error_to": 0.857490168148684,
+        "log_error_ratio": 0.19285381773125823,
+        "same_log_depth": true
+      },
+      {
+        "family": "dct2",
+        "k": 7,
+        "energy_error_from": 0.6913941988691087,
+        "energy_error_to": 0.8495103439159838,
+        "log_error_ratio": 0.20594998047313426,
+        "same_log_depth": true
+      },
+      {
+        "family": "dct2",
+        "k": 8,
+        "energy_error_from": 0.6886557354528093,
+        "energy_error_to": 0.8494927547074346,
+        "log_error_ratio": 0.20989792431092755,
+        "same_log_depth": true
+      },
+      {
+        "family": "walsh",
+        "k": 1,
+        "energy_error_from": 0.7542741052411388,
+        "energy_error_to": 0.8801282342461364,
+        "log_error_ratio": 0.15431178084250188,
+        "same_log_depth": true
+      },
+      {
+        "family": "walsh",
+        "k": 2,
+        "energy_error_from": 0.7076000050488521,
+        "energy_error_to": 0.8575833192986754,
+        "log_error_ratio": 0.1922393702619252,
+        "same_log_depth": true
+      },
+      {
+        "family": "walsh",
+        "k": 3,
+        "energy_error_from": 0.7058722137449249,
+        "energy_error_to": 0.8570136805314146,
+        "log_error_ratio": 0.1940196610014947,
+        "same_log_depth": true
+      },
+      {
+        "family": "walsh",
+        "k": 4,
+        "energy_error_from": 0.6998803725531724,
+        "energy_error_to": 0.8533763766680785,
+        "log_error_ratio": 0.19829126485492976,
+        "same_log_depth": true
+      },
+      {
+        "family": "walsh",
+        "k": 5,
+        "energy_error_from": 0.6981334764049013,
+        "energy_error_to": 0.853271261796835,
+        "log_error_ratio": 0.2006671946560255,
+        "same_log_depth": true
+      },
+      {
+        "family": "walsh",
+        "k": 6,
+        "energy_error_from": 0.6980977799469256,
+        "energy_error_to": 0.8532388163201481,
+        "log_error_ratio": 0.20068030171098603,
+        "same_log_depth": true
+      },
+      {
+        "family": "walsh",
+        "k": 7,
+        "energy_error_from": 0.671570382245532,
+        "energy_error_to": 0.8398951729164219,
+        "log_error_ratio": 0.2236582659614249,
+        "same_log_depth": true
+      },
+      {
+        "family": "walsh",
+        "k": 8,
+        "energy_error_from": 0.6516449557277021,
+        "energy_error_to": 0.8324457829632824,
+        "log_error_ratio": 0.24486822698671207,
+        "same_log_depth": true
+      },
+      {
+        "family": "haar",
+        "k": 1,
+        "energy_error_from": 0.7542741052411388,
+        "energy_error_to": 0.8801282342461364,
+        "log_error_ratio": 0.15431178084250188,
+        "same_log_depth": true
+      },
+      {
+        "family": "haar",
+        "k": 2,
+        "energy_error_from": 0.7076000050488521,
+        "energy_error_to": 0.8575833192986754,
+        "log_error_ratio": 0.1922393702619252,
+        "same_log_depth": true
+      },
+      {
+        "family": "haar",
+        "k": 3,
+        "energy_error_from": 0.7005209954539339,
+        "energy_error_to": 0.8540405071248459,
+        "log_error_ratio": 0.19815428746930944,
+        "same_log_depth": true
+      },
+      {
+        "family": "haar",
+        "k": 4,
+        "energy_error_from": 0.6998803725531724,
+        "energy_error_to": 0.8533763766680785,
+        "log_error_ratio": 0.19829126485492976,
+        "same_log_depth": true
+      },
+      {
+        "family": "haar",
+        "k": 5,
+        "energy_error_from": 0.6985973643751899,
+        "energy_error_to": 0.8528571649038615,
+        "log_error_ratio": 0.1995175235398908,
+        "same_log_depth": true
+      },
+      {
+        "family": "haar",
+        "k": 6,
+        "energy_error_from": 0.6984546624302069,
+        "energy_error_to": 0.852810420339947,
+        "log_error_ratio": 0.19966700276256796,
+        "same_log_depth": true
+      },
+      {
+        "family": "haar",
+        "k": 7,
+        "energy_error_from": 0.680967039182478,
+        "energy_error_to": 0.843152054051276,
+        "log_error_ratio": 0.2136334099116875,
+        "same_log_depth": true
+      },
+      {
+        "family": "haar",
+        "k": 8,
+        "energy_error_from": 0.6516449557277021,
+        "energy_error_to": 0.8324457829632824,
+        "log_error_ratio": 0.24486822698671207,
+        "same_log_depth": true
+      },
+      {
+        "family": "hermite",
+        "k": 1,
+        "energy_error_from": 0.7385687356596224,
+        "energy_error_to": 0.8728148464081474,
+        "log_error_ratio": 0.16700927213433303,
+        "same_log_depth": true
+      },
+      {
+        "family": "hermite",
+        "k": 2,
+        "energy_error_from": 0.7111538696053037,
+        "energy_error_to": 0.8601925554646864,
+        "log_error_ratio": 0.19026744655211345,
+        "same_log_depth": true
+      },
+      {
+        "family": "hermite",
+        "k": 3,
+        "energy_error_from": 0.7082905941579235,
+        "energy_error_to": 0.8584308416693197,
+        "log_error_ratio": 0.1922516667117374,
+        "same_log_depth": true
+      },
+      {
+        "family": "hermite",
+        "k": 4,
+        "energy_error_from": 0.7068446201892344,
+        "energy_error_to": 0.8579676564018405,
+        "log_error_ratio": 0.1937555339572216,
+        "same_log_depth": true
+      },
+      {
+        "family": "hermite",
+        "k": 5,
+        "energy_error_from": 0.7040576422663476,
+        "energy_error_to": 0.8576106277193566,
+        "log_error_ratio": 0.19728995161094254,
+        "same_log_depth": true
+      },
+      {
+        "family": "hermite",
+        "k": 6,
+        "energy_error_from": 0.7034408899835016,
+        "energy_error_to": 0.8572781248546394,
+        "log_error_ratio": 0.19777854877677975,
+        "same_log_depth": true
+      },
+      {
+        "family": "hermite",
+        "k": 7,
+        "energy_error_from": 0.7021414660910203,
+        "energy_error_to": 0.8567290932038882,
+        "log_error_ratio": 0.19898685563855564,
+        "same_log_depth": true
+      },
+      {
+        "family": "hermite",
+        "k": 8,
+        "energy_error_from": 0.7017525289706787,
+        "energy_error_to": 0.8557931478607217,
+        "log_error_ratio": 0.19844787820309215,
+        "same_log_depth": true
+      },
+      {
+        "family": "cubic_spline",
+        "k": 4,
+        "energy_error_from": 0.7052847289681569,
+        "energy_error_to": 0.8575669137321537,
+        "log_error_ratio": 0.19549761734732765,
+        "same_log_depth": true
+      },
+      {
+        "family": "cubic_spline",
+        "k": 5,
+        "energy_error_from": 0.7039823560066921,
+        "energy_error_to": 0.857522238035777,
+        "log_error_ratio": 0.19729381891976622,
+        "same_log_depth": true
+      },
+      {
+        "family": "cubic_spline",
+        "k": 6,
+        "energy_error_from": 0.703928805786124,
+        "energy_error_to": 0.8574685857899988,
+        "log_error_ratio": 0.19730732082226157,
+        "same_log_depth": true
+      },
+      {
+        "family": "cubic_spline",
+        "k": 7,
+        "energy_error_from": 0.7020181502762192,
+        "energy_error_to": 0.8566926715007578,
+        "log_error_ratio": 0.19911998581198392,
+        "same_log_depth": true
+      },
+      {
+        "family": "cubic_spline",
+        "k": 8,
+        "energy_error_from": 0.6997714184643994,
+        "energy_error_to": 0.8564274678386631,
+        "log_error_ratio": 0.20201589314497986,
+        "same_log_depth": true
+      }
+    ]
+  },
+  {
+    "sequence_id": "A000001",
+    "from_N": 64,
+    "to_N": 128,
+    "coverage": "complete",
+    "log_depth_from": 0,
+    "log_depth_to": 0,
+    "direction_from": "mixed",
+    "direction_to": "mixed",
+    "evaluation_type": "native_window_reconstruction",
+    "error_changes": [
+      {
+        "family": "chebyshev",
+        "k": 1,
+        "energy_error_from": 0.8801282342461364,
+        "energy_error_to": 0.9556402589299778,
+        "log_error_ratio": 0.08231392645280794,
+        "same_log_depth": true
+      },
+      {
+        "family": "chebyshev",
+        "k": 2,
+        "energy_error_from": 0.8685202190465976,
+        "energy_error_to": 0.9513613868710489,
+        "log_error_ratio": 0.09110313175372982,
+        "same_log_depth": true
+      },
+      {
+        "family": "chebyshev",
+        "k": 3,
+        "energy_error_from": 0.8590592607990136,
+        "energy_error_to": 0.9460234872514814,
+        "log_error_ratio": 0.09642948897580297,
+        "same_log_depth": true
+      },
+      {
+        "family": "chebyshev",
+        "k": 4,
+        "energy_error_from": 0.8575669137321537,
+        "energy_error_to": 0.9451030048639646,
+        "log_error_ratio": 0.09719471190721327,
+        "same_log_depth": true
+      },
+      {
+        "family": "chebyshev",
+        "k": 5,
+        "energy_error_from": 0.8574194912545677,
+        "energy_error_to": 0.9450402199556031,
+        "log_error_ratio": 0.0973002005050485,
+        "same_log_depth": true
+      },
+      {
+        "family": "chebyshev",
+        "k": 6,
+        "energy_error_from": 0.8573131247008688,
+        "energy_error_to": 0.9450365452035446,
+        "log_error_ratio": 0.09742037400723269,
+        "same_log_depth": true
+      },
+      {
+        "family": "chebyshev",
+        "k": 7,
+        "energy_error_from": 0.8571058899181464,
+        "energy_error_to": 0.9448551658289598,
+        "log_error_ratio": 0.09747018227861527,
+        "same_log_depth": true
+      },
+      {
+        "family": "chebyshev",
+        "k": 8,
+        "energy_error_from": 0.8561453665989096,
+        "energy_error_to": 0.9445561381640251,
+        "log_error_ratio": 0.09827493957099745,
+        "same_log_depth": true
+      },
+      {
+        "family": "chebyshev",
+        "k": 9,
+        "energy_error_from": 0.8536418620229516,
+        "energy_error_to": 0.9431868885412031,
+        "log_error_ratio": 0.09975270757115826,
+        "same_log_depth": true
+      },
+      {
+        "family": "chebyshev",
+        "k": 10,
+        "energy_error_from": 0.8534275257756856,
+        "energy_error_to": 0.9428257810223157,
+        "log_error_ratio": 0.09962089137164237,
+        "same_log_depth": true
+      },
+      {
+        "family": "chebyshev",
+        "k": 11,
+        "energy_error_from": 0.8465198880852354,
+        "energy_error_to": 0.9379372255506836,
+        "log_error_ratio": 0.10254932726022957,
+        "same_log_depth": true
+      },
+      {
+        "family": "chebyshev",
+        "k": 12,
+        "energy_error_from": 0.8462542076265773,
+        "energy_error_to": 0.9379118554791153,
+        "log_error_ratio": 0.1028361775874277,
+        "same_log_depth": true
+      },
+      {
+        "family": "chebyshev",
+        "k": 13,
+        "energy_error_from": 0.838783105242665,
+        "energy_error_to": 0.9326531720165886,
+        "log_error_ratio": 0.1060812403191824,
+        "same_log_depth": true
+      },
+      {
+        "family": "chebyshev",
+        "k": 14,
+        "energy_error_from": 0.835317279404081,
+        "energy_error_to": 0.9317063998632116,
+        "log_error_ratio": 0.10920611543712691,
+        "same_log_depth": true
+      },
+      {
+        "family": "chebyshev",
+        "k": 15,
+        "energy_error_from": 0.8338794254833992,
+        "energy_error_to": 0.9298649645816301,
+        "log_error_ratio": 0.10895055808421968,
+        "same_log_depth": true
+      },
+      {
+        "family": "chebyshev",
+        "k": 16,
+        "energy_error_from": 0.8325629521078858,
+        "energy_error_to": 0.9286728709991843,
+        "log_error_ratio": 0.10924770940966698,
+        "same_log_depth": true
+      },
+      {
+        "family": "real_fourier",
+        "k": 1,
+        "energy_error_from": 0.8801282342461364,
+        "energy_error_to": 0.9556402589299778,
+        "log_error_ratio": 0.08231392645280794,
+        "same_log_depth": true
+      },
+      {
+        "family": "real_fourier",
+        "k": 2,
+        "energy_error_from": 0.871077170549837,
+        "energy_error_to": 0.9501156334108711,
+        "log_error_ratio": 0.0868531236970809,
+        "same_log_depth": true
+      },
+      {
+        "family": "real_fourier",
+        "k": 3,
+        "energy_error_from": 0.8605619770853957,
+        "energy_error_to": 0.9454668407192455,
+        "log_error_ratio": 0.09409317929181879,
+        "same_log_depth": true
+      },
+      {
+        "family": "real_fourier",
+        "k": 4,
+        "energy_error_from": 0.8601111480393608,
+        "energy_error_to": 0.9454644119633036,
+        "log_error_ratio": 0.09461462520428753,
+        "same_log_depth": true
+      },
+      {
+        "family": "real_fourier",
+        "k": 5,
+        "energy_error_from": 0.8581564919643797,
+        "energy_error_to": 0.9450974967870309,
+        "log_error_ratio": 0.09650161895164872,
+        "same_log_depth": true
+      },
+      {
+        "family": "real_fourier",
+        "k": 6,
+        "energy_error_from": 0.8506113193568294,
+        "energy_error_to": 0.9411064617639402,
+        "log_error_ratio": 0.10110097979538421,
+        "same_log_depth": true
+      },
+      {
+        "family": "real_fourier",
+        "k": 7,
+        "energy_error_from": 0.8500841898707457,
+        "energy_error_to": 0.9407764710176152,
+        "log_error_ratio": 0.10137017579771479,
+        "same_log_depth": true
+      },
+      {
+        "family": "real_fourier",
+        "k": 8,
+        "energy_error_from": 0.8405021578468689,
+        "energy_error_to": 0.9333122860880398,
+        "log_error_ratio": 0.10474033643844131,
+        "same_log_depth": true
+      },
+      {
+        "family": "real_fourier",
+        "k": 9,
+        "energy_error_from": 0.8404672112714028,
+        "energy_error_to": 0.9333113441121265,
+        "log_error_ratio": 0.10478090622995015,
+        "same_log_depth": true
+      },
+      {
+        "family": "real_fourier",
+        "k": 10,
+        "energy_error_from": 0.8370251206452581,
+        "energy_error_to": 0.9309787499075716,
+        "log_error_ratio": 0.10638236924040054,
+        "same_log_depth": true
+      },
+      {
+        "family": "real_fourier",
+        "k": 11,
+        "energy_error_from": 0.8336519435170006,
+        "energy_error_to": 0.9291876856807045,
+        "log_error_ratio": 0.108494766866561,
+        "same_log_depth": true
+      },
+      {
+        "family": "real_fourier",
+        "k": 12,
+        "energy_error_from": 0.8332201690853027,
+        "energy_error_to": 0.929176235827265,
+        "log_error_ratio": 0.10900050982612643,
+        "same_log_depth": true
+      },
+      {
+        "family": "real_fourier",
+        "k": 13,
+        "energy_error_from": 0.8332154704708149,
+        "energy_error_to": 0.9291739201465238,
+        "log_error_ratio": 0.10900365675528914,
+        "same_log_depth": true
+      },
+      {
+        "family": "real_fourier",
+        "k": 14,
+        "energy_error_from": 0.8286261084643234,
+        "energy_error_to": 0.925272941587199,
+        "log_error_ratio": 0.11031972769746928,
+        "same_log_depth": true
+      },
+      {
+        "family": "real_fourier",
+        "k": 15,
+        "energy_error_from": 0.826738087954637,
+        "energy_error_to": 0.9239929645175624,
+        "log_error_ratio": 0.11121651397595857,
+        "same_log_depth": true
+      },
+      {
+        "family": "real_fourier",
+        "k": 16,
+        "energy_error_from": 0.7910800973649744,
+        "energy_error_to": 0.905741260497172,
+        "log_error_ratio": 0.1353544572834095,
+        "same_log_depth": true
+      },
+      {
+        "family": "dct2",
+        "k": 1,
+        "energy_error_from": 0.8801282342461364,
+        "energy_error_to": 0.9556402589299778,
+        "log_error_ratio": 0.08231392645280794,
+        "same_log_depth": true
+      },
+      {
+        "family": "dct2",
+        "k": 2,
+        "energy_error_from": 0.8676870626430294,
+        "energy_error_to": 0.9509366007723354,
+        "log_error_ratio": 0.09161627172263935,
+        "same_log_depth": true
+      },
+      {
+        "family": "dct2",
+        "k": 3,
+        "energy_error_from": 0.8594707999087497,
+        "energy_error_to": 0.9456349695005026,
+        "log_error_ratio": 0.09553977635092632,
+        "same_log_depth": true
+      },
+      {
+        "family": "dct2",
+        "k": 4,
+        "energy_error_from": 0.8592111861402032,
+        "energy_error_to": 0.9452565364025753,
+        "log_error_ratio": 0.09544161482533847,
+        "same_log_depth": true
+      },
+      {
+        "family": "dct2",
+        "k": 5,
+        "energy_error_from": 0.8589285286326436,
+        "energy_error_to": 0.9452503031383322,
+        "log_error_ratio": 0.09576404793353324,
+        "same_log_depth": true
+      },
+      {
+        "family": "dct2",
+        "k": 6,
+        "energy_error_from": 0.857490168148684,
+        "energy_error_to": 0.944780710287438,
+        "log_error_ratio": 0.09694313470094248,
+        "same_log_depth": true
+      },
+      {
+        "family": "dct2",
+        "k": 7,
+        "energy_error_from": 0.8495103439159838,
+        "energy_error_to": 0.9406395753401791,
+        "log_error_ratio": 0.10189992568204305,
+        "same_log_depth": true
+      },
+      {
+        "family": "dct2",
+        "k": 8,
+        "energy_error_from": 0.8494927547074346,
+        "energy_error_to": 0.9405681520298659,
+        "log_error_ratio": 0.10184469754566525,
+        "same_log_depth": true
+      },
+      {
+        "family": "dct2",
+        "k": 9,
+        "energy_error_from": 0.8404917067249962,
+        "energy_error_to": 0.9331579090656531,
+        "log_error_ratio": 0.10458734953018167,
+        "same_log_depth": true
+      },
+      {
+        "family": "dct2",
+        "k": 10,
+        "energy_error_from": 0.8370074777352335,
+        "energy_error_to": 0.9319118110730573,
+        "log_error_ratio": 0.10740518247398534,
+        "same_log_depth": true
+      },
+      {
+        "family": "dct2",
+        "k": 11,
+        "energy_error_from": 0.8351674312246559,
+        "energy_error_to": 0.9300812305800852,
+        "log_error_ratio": 0.10763970585590822,
+        "same_log_depth": true
+      },
+      {
+        "family": "dct2",
+        "k": 12,
+        "energy_error_from": 0.8335941087318739,
+        "energy_error_to": 0.9292117950610703,
+        "log_error_ratio": 0.10859009088253473,
+        "same_log_depth": true
+      },
+      {
+        "family": "dct2",
+        "k": 13,
+        "energy_error_from": 0.8331732751193419,
+        "energy_error_to": 0.9292020368540413,
+        "log_error_ratio": 0.10908455906150731,
+        "same_log_depth": true
+      },
+      {
+        "family": "dct2",
+        "k": 14,
+        "energy_error_from": 0.8325582040816281,
+        "energy_error_to": 0.9287157750265072,
+        "log_error_ratio": 0.10929961055241892,
+        "same_log_depth": true
+      },
+      {
+        "family": "dct2",
+        "k": 15,
+        "energy_error_from": 0.8264018302940512,
+        "energy_error_to": 0.9241358266058733,
+        "log_error_ratio": 0.11177792674686374,
+        "same_log_depth": true
+      },
+      {
+        "family": "dct2",
+        "k": 16,
+        "energy_error_from": 0.8262677451397172,
+        "energy_error_to": 0.9240223357329821,
+        "log_error_ratio": 0.11181737656566436,
+        "same_log_depth": true
+      },
+      {
+        "family": "walsh",
+        "k": 1,
+        "energy_error_from": 0.8801282342461364,
+        "energy_error_to": 0.9556402589299778,
+        "log_error_ratio": 0.08231392645280794,
+        "same_log_depth": true
+      },
+      {
+        "family": "walsh",
+        "k": 2,
+        "energy_error_from": 0.8575833192986754,
+        "energy_error_to": 0.9443691979140711,
+        "log_error_ratio": 0.09639884948854312,
+        "same_log_depth": true
+      },
+      {
+        "family": "walsh",
+        "k": 3,
+        "energy_error_from": 0.8570136805314146,
+        "energy_error_to": 0.9438713117974559,
+        "log_error_ratio": 0.09653595285342226,
+        "same_log_depth": true
+      },
+      {
+        "family": "walsh",
+        "k": 4,
+        "energy_error_from": 0.8533763766680785,
+        "energy_error_to": 0.943357948991919,
+        "log_error_ratio": 0.10024510702516773,
+        "same_log_depth": true
+      },
+      {
+        "family": "walsh",
+        "k": 5,
+        "energy_error_from": 0.853271261796835,
+        "energy_error_to": 0.9433506279211317,
+        "log_error_ratio": 0.10036052920843949,
+        "same_log_depth": true
+      },
+      {
+        "family": "walsh",
+        "k": 6,
+        "energy_error_from": 0.8532388163201481,
+        "energy_error_to": 0.9432544191960329,
+        "log_error_ratio": 0.10029656336133141,
+        "same_log_depth": true
+      },
+      {
+        "family": "walsh",
+        "k": 7,
+        "energy_error_from": 0.8398951729164219,
+        "energy_error_to": 0.9367517134230792,
+        "log_error_ratio": 0.10914117688389496,
+        "same_log_depth": true
+      },
+      {
+        "family": "walsh",
+        "k": 8,
+        "energy_error_from": 0.8324457829632824,
+        "energy_error_to": 0.9328007295178276,
+        "log_error_ratio": 0.11382350350485868,
+        "same_log_depth": true
+      },
+      {
+        "family": "walsh",
+        "k": 9,
+        "energy_error_from": 0.8284119682173567,
+        "energy_error_to": 0.9291693361684785,
+        "log_error_ratio": 0.11478042329613197,
+        "same_log_depth": true
+      },
+      {
+        "family": "walsh",
+        "k": 10,
+        "energy_error_from": 0.8220231174789051,
+        "energy_error_to": 0.9251426987290063,
+        "log_error_ratio": 0.11817947639604692,
+        "same_log_depth": true
+      },
+      {
+        "family": "walsh",
+        "k": 11,
+        "energy_error_from": 0.8217199576943106,
+        "energy_error_to": 0.9251005894485697,
+        "log_error_ratio": 0.1185028240098869,
+        "same_log_depth": true
+      },
+      {
+        "family": "walsh",
+        "k": 12,
+        "energy_error_from": 0.8213304016242037,
+        "energy_error_to": 0.925033397264483,
+        "log_error_ratio": 0.11890437548356285,
+        "same_log_depth": true
+      },
+      {
+        "family": "walsh",
+        "k": 13,
+        "energy_error_from": 0.8211025133011088,
+        "energy_error_to": 0.9250332806071416,
+        "log_error_ratio": 0.11918175029461119,
+        "same_log_depth": true
+      },
+      {
+        "family": "walsh",
+        "k": 14,
+        "energy_error_from": 0.8188323132323735,
+        "energy_error_to": 0.9238659705984217,
+        "log_error_ratio": 0.12068769051372172,
+        "same_log_depth": true
+      },
+      {
+        "family": "walsh",
+        "k": 15,
+        "energy_error_from": 0.8137845567153542,
+        "energy_error_to": 0.9198596414767203,
+        "log_error_ratio": 0.12252543616103831,
+        "same_log_depth": true
+      },
+      {
+        "family": "walsh",
+        "k": 16,
+        "energy_error_from": 0.7980530880813462,
+        "energy_error_to": 0.9118947675442615,
+        "log_error_ratio": 0.1333494752974237,
+        "same_log_depth": true
+      },
+      {
+        "family": "haar",
+        "k": 1,
+        "energy_error_from": 0.8801282342461364,
+        "energy_error_to": 0.9556402589299778,
+        "log_error_ratio": 0.08231392645280794,
+        "same_log_depth": true
+      },
+      {
+        "family": "haar",
+        "k": 2,
+        "energy_error_from": 0.8575833192986754,
+        "energy_error_to": 0.9443691979140711,
+        "log_error_ratio": 0.09639884948854312,
+        "same_log_depth": true
+      },
+      {
+        "family": "haar",
+        "k": 3,
+        "energy_error_from": 0.8540405071248459,
+        "energy_error_to": 0.9433580061875609,
+        "log_error_ratio": 0.09946723170208834,
+        "same_log_depth": true
+      },
+      {
+        "family": "haar",
+        "k": 4,
+        "energy_error_from": 0.8533763766680785,
+        "energy_error_to": 0.943357948991919,
+        "log_error_ratio": 0.10024510702516773,
+        "same_log_depth": true
+      },
+      {
+        "family": "haar",
+        "k": 5,
+        "energy_error_from": 0.8528571649038615,
+        "energy_error_to": 0.943201334319326,
+        "log_error_ratio": 0.10068768071313991,
+        "same_log_depth": true
+      },
+      {
+        "family": "haar",
+        "k": 6,
+        "energy_error_from": 0.852810420339947,
+        "energy_error_to": 0.9431720448325268,
+        "log_error_ratio": 0.10071143783190631,
+        "same_log_depth": true
+      },
+      {
+        "family": "haar",
+        "k": 7,
+        "energy_error_from": 0.843152054051276,
+        "energy_error_to": 0.9371000074453266,
+        "log_error_ratio": 0.1056426937980984,
+        "same_log_depth": true
+      },
+      {
+        "family": "haar",
+        "k": 8,
+        "energy_error_from": 0.8324457829632824,
+        "energy_error_to": 0.9328007295178276,
+        "log_error_ratio": 0.11382350350485868,
+        "same_log_depth": true
+      },
+      {
+        "family": "haar",
+        "k": 9,
+        "energy_error_from": 0.832349998617433,
+        "energy_error_to": 0.9327775920426962,
+        "log_error_ratio": 0.11391376927602531,
+        "same_log_depth": true
+      },
+      {
+        "family": "haar",
+        "k": 10,
+        "energy_error_from": 0.8323393552319241,
+        "energy_error_to": 0.9327755096417834,
+        "log_error_ratio": 0.1139243240336277,
+        "same_log_depth": true
+      },
+      {
+        "family": "haar",
+        "k": 11,
+        "energy_error_from": 0.8310504994715207,
+        "energy_error_to": 0.932347593311004,
+        "log_error_ratio": 0.11501513682228048,
+        "same_log_depth": true
+      },
+      {
+        "family": "haar",
+        "k": 12,
+        "energy_error_from": 0.8289585142122038,
+        "energy_error_to": 0.931878719640811,
+        "log_error_ratio": 0.1170325663640441,
+        "same_log_depth": true
+      },
+      {
+        "family": "haar",
+        "k": 13,
+        "energy_error_from": 0.8149906627058137,
+        "energy_error_to": 0.9210097676383825,
+        "log_error_ratio": 0.12229398529707526,
+        "same_log_depth": true
+      },
+      {
+        "family": "haar",
+        "k": 14,
+        "energy_error_from": 0.8131515541616064,
+        "energy_error_to": 0.9202746029499732,
+        "log_error_ratio": 0.12375460131583,
+        "same_log_depth": true
+      },
+      {
+        "family": "haar",
+        "k": 15,
+        "energy_error_from": 0.7980974897331502,
+        "energy_error_to": 0.9119480181521585,
+        "log_error_ratio": 0.13335223323636886,
+        "same_log_depth": true
+      },
+      {
+        "family": "haar",
+        "k": 16,
+        "energy_error_from": 0.7980530880813462,
+        "energy_error_to": 0.9118947675442615,
+        "log_error_ratio": 0.1333494752974237,
+        "same_log_depth": true
+      },
+      {
+        "family": "hermite",
+        "k": 1,
+        "energy_error_from": 0.8728148464081474,
+        "energy_error_to": 0.9520480407814256,
+        "log_error_ratio": 0.08689205205783077,
+        "same_log_depth": true
+      },
+      {
+        "family": "hermite",
+        "k": 2,
+        "energy_error_from": 0.8601925554646864,
+        "energy_error_to": 0.9472835596609912,
+        "log_error_ratio": 0.09644221189786963,
+        "same_log_depth": true
+      },
+      {
+        "family": "hermite",
+        "k": 3,
+        "energy_error_from": 0.8584308416693197,
+        "energy_error_to": 0.9454776584666525,
+        "log_error_ratio": 0.09658413856504401,
+        "same_log_depth": true
+      },
+      {
+        "family": "hermite",
+        "k": 4,
+        "energy_error_from": 0.8579676564018405,
+        "energy_error_to": 0.9450329068367858,
+        "log_error_ratio": 0.09665334666089812,
+        "same_log_depth": true
+      },
+      {
+        "family": "hermite",
+        "k": 5,
+        "energy_error_from": 0.8576106277193566,
+        "energy_error_to": 0.9450271620575,
+        "log_error_ratio": 0.09706348736227222,
+        "same_log_depth": true
+      },
+      {
+        "family": "hermite",
+        "k": 6,
+        "energy_error_from": 0.8572781248546394,
+        "energy_error_to": 0.9450130319958567,
+        "log_error_ratio": 0.09743631883622565,
+        "same_log_depth": true
+      },
+      {
+        "family": "hermite",
+        "k": 7,
+        "energy_error_from": 0.8567290932038882,
+        "energy_error_to": 0.9446885737648637,
+        "log_error_ratio": 0.09773356359772901,
+        "same_log_depth": true
+      },
+      {
+        "family": "hermite",
+        "k": 8,
+        "energy_error_from": 0.8557931478607217,
+        "energy_error_to": 0.9443132095993598,
+        "log_error_ratio": 0.09842920370092603,
+        "same_log_depth": true
+      },
+      {
+        "family": "hermite",
+        "k": 9,
+        "energy_error_from": 0.8523828424824599,
+        "energy_error_to": 0.9423664490765866,
+        "log_error_ratio": 0.10035843914900314,
+        "same_log_depth": true
+      },
+      {
+        "family": "hermite",
+        "k": 10,
+        "energy_error_from": 0.8523173611090731,
+        "energy_error_to": 0.9421219518144908,
+        "log_error_ratio": 0.10017577968506935,
+        "same_log_depth": true
+      },
+      {
+        "family": "hermite",
+        "k": 11,
+        "energy_error_from": 0.8448055699866333,
+        "energy_error_to": 0.9366924620676894,
+        "log_error_ratio": 0.10324850666356594,
+        "same_log_depth": true
+      },
+      {
+        "family": "hermite",
+        "k": 12,
+        "energy_error_from": 0.8441716048144037,
+        "energy_error_to": 0.9365642130589986,
+        "log_error_ratio": 0.10386228943293008,
+        "same_log_depth": true
+      },
+      {
+        "family": "hermite",
+        "k": 13,
+        "energy_error_from": 0.8378016299787995,
+        "energy_error_to": 0.931903021229687,
+        "log_error_ratio": 0.10644740073949163,
+        "same_log_depth": true
+      },
+      {
+        "family": "hermite",
+        "k": 14,
+        "energy_error_from": 0.834143639497238,
+        "energy_error_to": 0.930755087111417,
+        "log_error_ratio": 0.1095905612004957,
+        "same_log_depth": true
+      },
+      {
+        "family": "hermite",
+        "k": 15,
+        "energy_error_from": 0.8334119051529261,
+        "energy_error_to": 0.9296056988923767,
+        "log_error_ratio": 0.10923251262985455,
+        "same_log_depth": true
+      },
+      {
+        "family": "hermite",
+        "k": 16,
+        "energy_error_from": 0.832413219235585,
+        "energy_error_to": 0.9286341978473484,
+        "log_error_ratio": 0.10938592696289934,
+        "same_log_depth": true
+      },
+      {
+        "family": "cubic_spline",
+        "k": 4,
+        "energy_error_from": 0.8575669137321537,
+        "energy_error_to": 0.9451030048639646,
+        "log_error_ratio": 0.09719471190721327,
+        "same_log_depth": true
+      },
+      {
+        "family": "cubic_spline",
+        "k": 5,
+        "energy_error_from": 0.857522238035777,
+        "energy_error_to": 0.944947751136715,
+        "log_error_ratio": 0.0970825238895423,
+        "same_log_depth": true
+      },
+      {
+        "family": "cubic_spline",
+        "k": 6,
+        "energy_error_from": 0.8574685857899988,
+        "energy_error_to": 0.9447366878084108,
+        "log_error_ratio": 0.09692170770559938,
+        "same_log_depth": true
+      },
+      {
+        "family": "cubic_spline",
+        "k": 7,
+        "energy_error_from": 0.8566926715007578,
+        "energy_error_to": 0.9444910716033484,
+        "log_error_ratio": 0.09756698925860346,
+        "same_log_depth": true
+      },
+      {
+        "family": "cubic_spline",
+        "k": 8,
+        "energy_error_from": 0.8564274678386631,
+        "energy_error_to": 0.9441783625864396,
+        "log_error_ratio": 0.09754546190569793,
+        "same_log_depth": true
+      },
+      {
+        "family": "cubic_spline",
+        "k": 9,
+        "energy_error_from": 0.8400948482240748,
+        "energy_error_to": 0.9332211356726263,
+        "log_error_ratio": 0.1051273884743806,
+        "same_log_depth": true
+      },
+      {
+        "family": "cubic_spline",
+        "k": 10,
+        "energy_error_from": 0.8391910659490264,
+        "energy_error_to": 0.9327371726345136,
+        "log_error_ratio": 0.10568504869421592,
+        "same_log_depth": true
+      },
+      {
+        "family": "cubic_spline",
+        "k": 11,
+        "energy_error_from": 0.8379319084104457,
+        "energy_error_to": 0.9310566337563588,
+        "log_error_ratio": 0.10538326422876676,
+        "same_log_depth": true
+      },
+      {
+        "family": "cubic_spline",
+        "k": 12,
+        "energy_error_from": 0.8292982056077685,
+        "energy_error_to": 0.9265638578062713,
+        "log_error_ratio": 0.11090315933674344,
+        "same_log_depth": true
+      },
+      {
+        "family": "cubic_spline",
+        "k": 13,
+        "energy_error_from": 0.825461748688608,
+        "energy_error_to": 0.9216555935039931,
+        "log_error_ratio": 0.11022868579100029,
+        "same_log_depth": true
+      },
+      {
+        "family": "cubic_spline",
+        "k": 14,
+        "energy_error_from": 0.821178450570378,
+        "energy_error_to": 0.9192408565567985,
+        "log_error_ratio": 0.11280773008774576,
+        "same_log_depth": true
+      },
+      {
+        "family": "cubic_spline",
+        "k": 15,
+        "energy_error_from": 0.8085533219893374,
+        "energy_error_to": 0.9117107655688477,
+        "log_error_ratio": 0.12007616816545968,
+        "same_log_depth": true
+      },
+      {
+        "family": "cubic_spline",
+        "k": 16,
+        "energy_error_from": 0.8057614159798369,
+        "energy_error_to": 0.9107156676961172,
+        "log_error_ratio": 0.1224430497039479,
+        "same_log_depth": true
+      }
+    ]
+  },
+  {
+    "sequence_id": "A000001",
+    "from_N": 8,
+    "to_N": 128,
+    "coverage": "complete",
+    "log_depth_from": 0,
+    "log_depth_to": 0,
+    "direction_from": "mixed",
+    "direction_to": "mixed",
+    "evaluation_type": "native_window_reconstruction",
+    "error_changes": [
+      {
+        "family": "chebyshev",
+        "k": 1,
+        "energy_error_from": 0.4702699715629802,
+        "energy_error_to": 0.9556402589299778,
+        "log_error_ratio": 0.7090746066670454,
+        "same_log_depth": true
+      },
+      {
+        "family": "chebyshev",
+        "k": 2,
+        "energy_error_from": 0.37917396241421136,
+        "energy_error_to": 0.9513613868710489,
+        "log_error_ratio": 0.9198988940821431,
+        "same_log_depth": true
+      },
+      {
+        "family": "real_fourier",
+        "k": 1,
+        "energy_error_from": 0.4702699715629802,
+        "energy_error_to": 0.9556402589299778,
+        "log_error_ratio": 0.7090746066670454,
+        "same_log_depth": true
+      },
+      {
+        "family": "real_fourier",
+        "k": 2,
+        "energy_error_from": 0.379777262656375,
+        "energy_error_to": 0.9501156334108711,
+        "log_error_ratio": 0.9169987666046924,
+        "same_log_depth": true
+      },
+      {
+        "family": "dct2",
+        "k": 1,
+        "energy_error_from": 0.4702699715629801,
+        "energy_error_to": 0.9556402589299778,
+        "log_error_ratio": 0.7090746066670456,
+        "same_log_depth": true
+      },
+      {
+        "family": "dct2",
+        "k": 2,
+        "energy_error_from": 0.37903128521507284,
+        "energy_error_to": 0.9509366007723354,
+        "log_error_ratio": 0.919828646051338,
+        "same_log_depth": true
+      },
+      {
+        "family": "walsh",
+        "k": 1,
+        "energy_error_from": 0.4702699715629801,
+        "energy_error_to": 0.9556402589299778,
+        "log_error_ratio": 0.7090746066670456,
+        "same_log_depth": true
+      },
+      {
+        "family": "walsh",
+        "k": 2,
+        "energy_error_from": 0.36689969285267143,
+        "energy_error_to": 0.9443691979140711,
+        "log_error_ratio": 0.9454286949521967,
+        "same_log_depth": true
+      },
+      {
+        "family": "haar",
+        "k": 1,
+        "energy_error_from": 0.4702699715629801,
+        "energy_error_to": 0.9556402589299778,
+        "log_error_ratio": 0.7090746066670456,
+        "same_log_depth": true
+      },
+      {
+        "family": "haar",
+        "k": 2,
+        "energy_error_from": 0.36689969285267143,
+        "energy_error_to": 0.9443691979140711,
+        "log_error_ratio": 0.9454286949521967,
+        "same_log_depth": true
+      },
+      {
+        "family": "hermite",
+        "k": 1,
+        "energy_error_from": 0.4176592143165741,
+        "energy_error_to": 0.9520480407814256,
+        "log_error_ratio": 0.8239496732725364,
+        "same_log_depth": true
+      },
+      {
+        "family": "hermite",
+        "k": 2,
+        "energy_error_from": 0.3123093262364484,
+        "energy_error_to": 0.9472835596609912,
+        "log_error_ratio": 1.109604350874162,
+        "same_log_depth": true
+      }
+    ]
+  },
+  {
+    "sequence_id": "A000002",
+    "from_N": 8,
+    "to_N": 32,
+    "coverage": "complete",
+    "log_depth_from": 1,
+    "log_depth_to": 1,
+    "direction_from": "mixed",
+    "direction_to": "mixed",
+    "evaluation_type": "native_window_reconstruction",
+    "error_changes": [
+      {
+        "family": "chebyshev",
+        "k": 1,
+        "energy_error_from": 0.7071067811865475,
+        "energy_error_to": 0.7288689868556626,
+        "log_error_ratio": 0.030312310908217566,
+        "same_log_depth": true
+      },
+      {
+        "family": "chebyshev",
+        "k": 2,
+        "energy_error_from": 0.7028852104345481,
+        "energy_error_to": 0.7242905316194245,
+        "log_error_ratio": 0.029999005480069396,
+        "same_log_depth": true
+      },
+      {
+        "family": "real_fourier",
+        "k": 1,
+        "energy_error_from": 0.7071067811865475,
+        "energy_error_to": 0.7288689868556626,
+        "log_error_ratio": 0.030312310908217566,
+        "same_log_depth": true
+      },
+      {
+        "family": "real_fourier",
+        "k": 2,
+        "energy_error_from": 0.6846531968814576,
+        "energy_error_to": 0.7278240078935939,
+        "log_error_ratio": 0.061146843438785015,
+        "same_log_depth": true
+      },
+      {
+        "family": "dct2",
+        "k": 1,
+        "energy_error_from": 0.7071067811865475,
+        "energy_error_to": 0.7288689868556627,
+        "log_error_ratio": 0.030312310908217732,
+        "same_log_depth": true
+      },
+      {
+        "family": "dct2",
+        "k": 2,
+        "energy_error_from": 0.7061207771718149,
+        "energy_error_to": 0.7247548256863093,
+        "log_error_ratio": 0.026047130851312328,
+        "same_log_depth": true
+      },
+      {
+        "family": "walsh",
+        "k": 1,
+        "energy_error_from": 0.7071067811865475,
+        "energy_error_to": 0.7288689868556627,
+        "log_error_ratio": 0.030312310908217732,
+        "same_log_depth": true
+      },
+      {
+        "family": "walsh",
+        "k": 2,
+        "energy_error_from": 0.7071067811865475,
+        "energy_error_to": 0.7274384280931733,
+        "log_error_ratio": 0.02834767183827286,
+        "same_log_depth": true
+      },
+      {
+        "family": "haar",
+        "k": 1,
+        "energy_error_from": 0.7071067811865475,
+        "energy_error_to": 0.7288689868556627,
+        "log_error_ratio": 0.030312310908217732,
+        "same_log_depth": true
+      },
+      {
+        "family": "haar",
+        "k": 2,
+        "energy_error_from": 0.7071067811865475,
+        "energy_error_to": 0.7274384280931733,
+        "log_error_ratio": 0.02834767183827286,
+        "same_log_depth": true
+      },
+      {
+        "family": "hermite",
+        "k": 1,
+        "energy_error_from": 0.733429465407064,
+        "energy_error_to": 0.7264026258223956,
+        "log_error_ratio": -0.009626989154154941,
+        "same_log_depth": true
+      },
+      {
+        "family": "hermite",
+        "k": 2,
+        "energy_error_from": 0.7331460090783928,
+        "energy_error_to": 0.7223454975115716,
+        "log_error_ratio": -0.014841323037563636,
+        "same_log_depth": true
+      }
+    ]
+  },
+  {
+    "sequence_id": "A000002",
+    "from_N": 32,
+    "to_N": 64,
+    "coverage": "complete",
+    "log_depth_from": 1,
+    "log_depth_to": 1,
+    "direction_from": "mixed",
+    "direction_to": "mixed",
+    "evaluation_type": "native_window_reconstruction",
+    "error_changes": [
+      {
+        "family": "chebyshev",
+        "k": 1,
+        "energy_error_from": 0.7288689868556626,
+        "energy_error_to": 0.7071067811865476,
+        "log_error_ratio": -0.0303123109082174,
+        "same_log_depth": true
+      },
+      {
+        "family": "chebyshev",
+        "k": 2,
+        "energy_error_from": 0.7242905316194245,
+        "energy_error_to": 0.707081486449655,
+        "log_error_ratio": -0.024046682756520554,
+        "same_log_depth": true
+      },
+      {
+        "family": "chebyshev",
+        "k": 3,
+        "energy_error_from": 0.7202779417561559,
+        "energy_error_to": 0.706963961612478,
+        "log_error_ratio": -0.018657476813124574,
+        "same_log_depth": true
+      },
+      {
+        "family": "chebyshev",
+        "k": 4,
+        "energy_error_from": 0.7195788601392796,
+        "energy_error_to": 0.7069467528329167,
+        "log_error_ratio": -0.017710775585346283,
+        "same_log_depth": true
+      },
+      {
+        "family": "chebyshev",
+        "k": 5,
+        "energy_error_from": 0.7112095611505733,
+        "energy_error_to": 0.7067976334014713,
+        "log_error_ratio": -0.006222735685348479,
+        "same_log_depth": true
+      },
+      {
+        "family": "chebyshev",
+        "k": 6,
+        "energy_error_from": 0.7102624908694202,
+        "energy_error_to": 0.7062814697076308,
+        "log_error_ratio": -0.005620766815033484,
+        "same_log_depth": true
+      },
+      {
+        "family": "chebyshev",
+        "k": 7,
+        "energy_error_from": 0.7099215956479308,
+        "energy_error_to": 0.7045145370493396,
+        "log_error_ratio": -0.007645569584352807,
+        "same_log_depth": true
+      },
+      {
+        "family": "chebyshev",
+        "k": 8,
+        "energy_error_from": 0.7086676894635373,
+        "energy_error_to": 0.7038623900907087,
+        "log_error_ratio": -0.006803845071670478,
+        "same_log_depth": true
+      },
+      {
+        "family": "real_fourier",
+        "k": 1,
+        "energy_error_from": 0.7288689868556626,
+        "energy_error_to": 0.7071067811865476,
+        "log_error_ratio": -0.0303123109082174,
+        "same_log_depth": true
+      },
+      {
+        "family": "real_fourier",
+        "k": 2,
+        "energy_error_from": 0.7278240078935939,
+        "energy_error_to": 0.7069561510241064,
+        "log_error_ratio": -0.029090628781294814,
+        "same_log_depth": true
+      },
+      {
+        "family": "real_fourier",
+        "k": 3,
+        "energy_error_from": 0.7259798192356078,
+        "energy_error_to": 0.7068683533486765,
+        "log_error_ratio": -0.026677773282730577,
+        "same_log_depth": true
+      },
+      {
+        "family": "real_fourier",
+        "k": 4,
+        "energy_error_from": 0.718600919093902,
+        "energy_error_to": 0.7066360242562228,
+        "log_error_ratio": -0.016790437528642788,
+        "same_log_depth": true
+      },
+      {
+        "family": "real_fourier",
+        "k": 5,
+        "energy_error_from": 0.7178253973474833,
+        "energy_error_to": 0.7060589985134996,
+        "log_error_ratio": -0.01652755899233005,
+        "same_log_depth": true
+      },
+      {
+        "family": "real_fourier",
+        "k": 6,
+        "energy_error_from": 0.7172979218989602,
+        "energy_error_to": 0.7059556319072114,
+        "log_error_ratio": -0.015938874818172633,
+        "same_log_depth": true
+      },
+      {
+        "family": "real_fourier",
+        "k": 7,
+        "energy_error_from": 0.7164430579479675,
+        "energy_error_to": 0.7053992520668507,
+        "log_error_ratio": -0.015534814097156846,
+        "same_log_depth": true
+      },
+      {
+        "family": "real_fourier",
+        "k": 8,
+        "energy_error_from": 0.7106034913708921,
+        "energy_error_to": 0.7029628356409434,
+        "log_error_ratio": -0.01081057180895989,
+        "same_log_depth": true
+      },
+      {
+        "family": "dct2",
+        "k": 1,
+        "energy_error_from": 0.7288689868556627,
+        "energy_error_to": 0.7071067811865476,
+        "log_error_ratio": -0.030312310908217566,
+        "same_log_depth": true
+      },
+      {
+        "family": "dct2",
+        "k": 2,
+        "energy_error_from": 0.7247548256863093,
+        "energy_error_to": 0.7070756350159585,
+        "log_error_ratio": -0.024695785799461356,
+        "same_log_depth": true
+      },
+      {
+        "family": "dct2",
+        "k": 3,
+        "energy_error_from": 0.7234238657466888,
+        "energy_error_to": 0.7069138767567313,
+        "log_error_ratio": -0.02308646663060948,
+        "same_log_depth": true
+      },
+      {
+        "family": "dct2",
+        "k": 4,
+        "energy_error_from": 0.7231326916035152,
+        "energy_error_to": 0.7067026369659739,
+        "log_error_ratio": -0.022982755438699154,
+        "same_log_depth": true
+      },
+      {
+        "family": "dct2",
+        "k": 5,
+        "energy_error_from": 0.7150566950338407,
+        "energy_error_to": 0.7065383791005394,
+        "log_error_ratio": -0.011984309794970172,
+        "same_log_depth": true
+      },
+      {
+        "family": "dct2",
+        "k": 6,
+        "energy_error_from": 0.7146619631054997,
+        "energy_error_to": 0.7055278111987211,
+        "log_error_ratio": -0.01286346095852553,
+        "same_log_depth": true
+      },
+      {
+        "family": "dct2",
+        "k": 7,
+        "energy_error_from": 0.7144790961082356,
+        "energy_error_to": 0.7054842642423752,
+        "log_error_ratio": -0.012669273631201239,
+        "same_log_depth": true
+      },
+      {
+        "family": "dct2",
+        "k": 8,
+        "energy_error_from": 0.6917522558709251,
+        "energy_error_to": 0.7053061214973796,
+        "log_error_ratio": 0.019404043689217776,
+        "same_log_depth": true
+      },
+      {
+        "family": "walsh",
+        "k": 1,
+        "energy_error_from": 0.7288689868556627,
+        "energy_error_to": 0.7071067811865476,
+        "log_error_ratio": -0.030312310908217566,
+        "same_log_depth": true
+      },
+      {
+        "family": "walsh",
+        "k": 2,
+        "energy_error_from": 0.7274384280931733,
+        "energy_error_to": 0.7057243619147635,
+        "log_error_ratio": -0.030304621498840834,
+        "same_log_depth": true
+      },
+      {
+        "family": "walsh",
+        "k": 3,
+        "energy_error_from": 0.7260050504874834,
+        "energy_error_to": 0.7057243619147635,
+        "log_error_ratio": -0.028332232353332543,
+        "same_log_depth": true
+      },
+      {
+        "family": "walsh",
+        "k": 4,
+        "energy_error_from": 0.724568837309472,
+        "energy_error_to": 0.7043392293490404,
+        "log_error_ratio": -0.028316670815228873,
+        "same_log_depth": true
+      },
+      {
+        "family": "walsh",
+        "k": 5,
+        "energy_error_from": 0.7115124735378854,
+        "energy_error_to": 0.7043392293490403,
+        "log_error_ratio": -0.010132848729791644,
+        "same_log_depth": true
+      },
+      {
+        "family": "walsh",
+        "k": 6,
+        "energy_error_from": 0.7100469468046932,
+        "energy_error_to": 0.7029513674501245,
+        "log_error_ratio": -0.010043379283368736,
+        "same_log_depth": true
+      },
+      {
+        "family": "walsh",
+        "k": 7,
+        "energy_error_from": 0.7085783889827106,
+        "energy_error_to": 0.7029513674501245,
+        "log_error_ratio": -0.007972982950353202,
+        "same_log_depth": true
+      },
+      {
+        "family": "walsh",
+        "k": 8,
+        "energy_error_from": 0.6952217871538071,
+        "energy_error_to": 0.701560760020114,
+        "log_error_ratio": 0.009076597353770977,
+        "same_log_depth": true
+      },
+      {
+        "family": "haar",
+        "k": 1,
+        "energy_error_from": 0.7288689868556627,
+        "energy_error_to": 0.7071067811865476,
+        "log_error_ratio": -0.030312310908217566,
+        "same_log_depth": true
+      },
+      {
+        "family": "haar",
+        "k": 2,
+        "energy_error_from": 0.7274384280931733,
+        "energy_error_to": 0.7057243619147635,
+        "log_error_ratio": -0.030304621498840834,
+        "same_log_depth": true
+      },
+      {
+        "family": "haar",
+        "k": 3,
+        "energy_error_from": 0.7274384280931733,
+        "energy_error_to": 0.7050321357924049,
+        "log_error_ratio": -0.03128597608276529,
+        "same_log_depth": true
+      },
+      {
+        "family": "haar",
+        "k": 4,
+        "energy_error_from": 0.724568837309472,
+        "energy_error_to": 0.7043392293490404,
+        "log_error_ratio": -0.028316670815228873,
+        "same_log_depth": true
+      },
+      {
+        "family": "haar",
+        "k": 5,
+        "energy_error_from": 0.724568837309472,
+        "energy_error_to": 0.7043392293490404,
+        "log_error_ratio": -0.028316670815228873,
+        "same_log_depth": true
+      },
+      {
+        "family": "haar",
+        "k": 6,
+        "energy_error_from": 0.7011894655987544,
+        "energy_error_to": 0.7029513674501245,
+        "log_error_ratio": 0.002509581282169382,
+        "same_log_depth": true
+      },
+      {
+        "family": "haar",
+        "k": 7,
+        "energy_error_from": 0.7011894655987544,
+        "energy_error_to": 0.701560760020114,
+        "log_error_ratio": 0.0005293806741209495,
+        "same_log_depth": true
+      },
+      {
+        "family": "haar",
+        "k": 8,
+        "energy_error_from": 0.695221787153807,
+        "energy_error_to": 0.701560760020114,
+        "log_error_ratio": 0.009076597353771143,
+        "same_log_depth": true
+      },
+      {
+        "family": "hermite",
+        "k": 1,
+        "energy_error_from": 0.7264026258223956,
+        "energy_error_to": 0.7163854241946276,
+        "log_error_ratio": -0.013886118048226814,
+        "same_log_depth": true
+      },
+      {
+        "family": "hermite",
+        "k": 2,
+        "energy_error_from": 0.7223454975115716,
+        "energy_error_to": 0.7163526711004244,
+        "log_error_ratio": -0.00833094974710441,
+        "same_log_depth": true
+      },
+      {
+        "family": "hermite",
+        "k": 3,
+        "energy_error_from": 0.7211512609944905,
+        "energy_error_to": 0.7068801317116276,
+        "log_error_ratio": -0.019987802056479376,
+        "same_log_depth": true
+      },
+      {
+        "family": "hermite",
+        "k": 4,
+        "energy_error_from": 0.7201780722606906,
+        "energy_error_to": 0.7068373779410961,
+        "log_error_ratio": -0.018697881633053803,
+        "same_log_depth": true
+      },
+      {
+        "family": "hermite",
+        "k": 5,
+        "energy_error_from": 0.7119096482580934,
+        "energy_error_to": 0.7068372028213363,
+        "log_error_ratio": -0.0071506302147748,
+        "same_log_depth": true
+      },
+      {
+        "family": "hermite",
+        "k": 6,
+        "energy_error_from": 0.7104968326187632,
+        "energy_error_to": 0.7062050451741765,
+        "log_error_ratio": -0.006058861982295716,
+        "same_log_depth": true
+      },
+      {
+        "family": "hermite",
+        "k": 7,
+        "energy_error_from": 0.7101854098007196,
+        "energy_error_to": 0.7046419123717947,
+        "log_error_ratio": -0.007836328447952068,
+        "same_log_depth": true
+      },
+      {
+        "family": "hermite",
+        "k": 8,
+        "energy_error_from": 0.7100814305012377,
+        "energy_error_to": 0.7041138147923702,
+        "log_error_ratio": -0.00843964247546014,
+        "same_log_depth": true
+      },
+      {
+        "family": "cubic_spline",
+        "k": 4,
+        "energy_error_from": 0.7195788601392796,
+        "energy_error_to": 0.7069467528329167,
+        "log_error_ratio": -0.017710775585346283,
+        "same_log_depth": true
+      },
+      {
+        "family": "cubic_spline",
+        "k": 5,
+        "energy_error_from": 0.7112587056310844,
+        "energy_error_to": 0.706879208934514,
+        "log_error_ratio": -0.00617642413206565,
+        "same_log_depth": true
+      },
+      {
+        "family": "cubic_spline",
+        "k": 6,
+        "energy_error_from": 0.7101260472755911,
+        "energy_error_to": 0.705455039893447,
+        "log_error_ratio": -0.006599444394069065,
+        "same_log_depth": true
+      },
+      {
+        "family": "cubic_spline",
+        "k": 7,
+        "energy_error_from": 0.7095226035623642,
+        "energy_error_to": 0.7049977214296076,
+        "log_error_ratio": -0.006397783739173546,
+        "same_log_depth": true
+      },
+      {
+        "family": "cubic_spline",
+        "k": 8,
+        "energy_error_from": 0.7085157354224001,
+        "energy_error_to": 0.7049249881069044,
+        "log_error_ratio": -0.005080871069282067,
+        "same_log_depth": true
+      }
+    ]
+  },
+  {
+    "sequence_id": "A000002",
+    "from_N": 64,
+    "to_N": 128,
+    "coverage": "complete",
+    "log_depth_from": 1,
+    "log_depth_to": 1,
+    "direction_from": "mixed",
+    "direction_to": "mixed",
+    "evaluation_type": "native_window_reconstruction",
+    "error_changes": [
+      {
+        "family": "chebyshev",
+        "k": 1,
+        "energy_error_from": 0.7071067811865476,
+        "energy_error_to": 0.7071067811865475,
+        "log_error_ratio": -1.6653345369377348e-16,
+        "same_log_depth": true
+      },
+      {
+        "family": "chebyshev",
+        "k": 2,
+        "energy_error_from": 0.707081486449655,
+        "energy_error_to": 0.7070761800446675,
+        "log_error_ratio": -7.504686518611248e-06,
+        "same_log_depth": true
+      },
+      {
+        "family": "chebyshev",
+        "k": 3,
+        "energy_error_from": 0.706963961612478,
+        "energy_error_to": 0.7068337621120137,
+        "log_error_ratio": -0.00018418405780057379,
+        "same_log_depth": true
+      },
+      {
+        "family": "chebyshev",
+        "k": 4,
+        "energy_error_from": 0.7069467528329167,
+        "energy_error_to": 0.7066103896450506,
+        "log_error_ratio": -0.00047591028916599276,
+        "same_log_depth": true
+      },
+      {
+        "family": "chebyshev",
+        "k": 5,
+        "energy_error_from": 0.7067976334014713,
+        "energy_error_to": 0.7065981320539522,
+        "log_error_ratio": -0.00028230075923529885,
+        "same_log_depth": true
+      },
+      {
+        "family": "chebyshev",
+        "k": 6,
+        "energy_error_from": 0.7062814697076308,
+        "energy_error_to": 0.706589680536894,
+        "log_error_ratio": 0.00043629008080287024,
+        "same_log_depth": true
+      },
+      {
+        "family": "chebyshev",
+        "k": 7,
+        "energy_error_from": 0.7045145370493396,
+        "energy_error_to": 0.7065788782531531,
+        "log_error_ratio": 0.0029258767054255452,
+        "same_log_depth": true
+      },
+      {
+        "family": "chebyshev",
+        "k": 8,
+        "energy_error_from": 0.7038623900907087,
+        "energy_error_to": 0.7063348682179887,
+        "log_error_ratio": 0.0035065741990218946,
+        "same_log_depth": true
+      },
+      {
+        "family": "chebyshev",
+        "k": 9,
+        "energy_error_from": 0.7032069886457885,
+        "energy_error_to": 0.7060209284541559,
+        "log_error_ratio": 0.003993596087811135,
+        "same_log_depth": true
+      },
+      {
+        "family": "chebyshev",
+        "k": 10,
+        "energy_error_from": 0.7031902632514063,
+        "energy_error_to": 0.7058262545778647,
+        "log_error_ratio": 0.0037416089426152155,
+        "same_log_depth": true
+      },
+      {
+        "family": "chebyshev",
+        "k": 11,
+        "energy_error_from": 0.7020803513932903,
+        "energy_error_to": 0.7057843626844564,
+        "log_error_ratio": 0.0052618973973544425,
+        "same_log_depth": true
+      },
+      {
+        "family": "chebyshev",
+        "k": 12,
+        "energy_error_from": 0.701385906248012,
+        "energy_error_to": 0.7057535443769241,
+        "log_error_ratio": 0.006207845503009679,
+        "same_log_depth": true
+      },
+      {
+        "family": "chebyshev",
+        "k": 13,
+        "energy_error_from": 0.677191234877074,
+        "energy_error_to": 0.7054407353888887,
+        "log_error_ratio": 0.04086905707017624,
+        "same_log_depth": true
+      },
+      {
+        "family": "chebyshev",
+        "k": 14,
+        "energy_error_from": 0.6767483543639575,
+        "energy_error_to": 0.7048358506365904,
+        "log_error_ratio": 0.04066544290882246,
+        "same_log_depth": true
+      },
+      {
+        "family": "chebyshev",
+        "k": 15,
+        "energy_error_from": 0.6583281938106699,
+        "energy_error_to": 0.7034436764500673,
+        "log_error_ratio": 0.066284229677882,
+        "same_log_depth": true
+      },
+      {
+        "family": "chebyshev",
+        "k": 16,
+        "energy_error_from": 0.6580776949631495,
+        "energy_error_to": 0.7032532777417024,
+        "log_error_ratio": 0.06639410640127852,
+        "same_log_depth": true
+      },
+      {
+        "family": "real_fourier",
+        "k": 1,
+        "energy_error_from": 0.7071067811865476,
+        "energy_error_to": 0.7071067811865475,
+        "log_error_ratio": -1.6653345369377348e-16,
+        "same_log_depth": true
+      },
+      {
+        "family": "real_fourier",
+        "k": 2,
+        "energy_error_from": 0.7069561510241064,
+        "energy_error_to": 0.7068472124701733,
+        "log_error_ratio": -0.00015410708018032127,
+        "same_log_depth": true
+      },
+      {
+        "family": "real_fourier",
+        "k": 3,
+        "energy_error_from": 0.7068683533486765,
+        "energy_error_to": 0.7068249148027939,
+        "log_error_ratio": -6.145398987872364e-05,
+        "same_log_depth": true
+      },
+      {
+        "family": "real_fourier",
+        "k": 4,
+        "energy_error_from": 0.7066360242562228,
+        "energy_error_to": 0.7068234682526922,
+        "log_error_ratio": 0.00026522726482297587,
+        "same_log_depth": true
+      },
+      {
+        "family": "real_fourier",
+        "k": 5,
+        "energy_error_from": 0.7060589985134996,
+        "energy_error_to": 0.7067860568412498,
+        "log_error_ratio": 0.0010292117867763961,
+        "same_log_depth": true
+      },
+      {
+        "family": "real_fourier",
+        "k": 6,
+        "energy_error_from": 0.7059556319072114,
+        "energy_error_to": 0.7066797556659061,
+        "log_error_ratio": 0.001025209800758542,
+        "same_log_depth": true
+      },
+      {
+        "family": "real_fourier",
+        "k": 7,
+        "energy_error_from": 0.7053992520668507,
+        "energy_error_to": 0.7065820286161175,
+        "log_error_ratio": 0.0016753434937094025,
+        "same_log_depth": true
+      },
+      {
+        "family": "real_fourier",
+        "k": 8,
+        "energy_error_from": 0.7029628356409434,
+        "energy_error_to": 0.7065820012592098,
+        "log_error_ratio": 0.0051352372437304394,
+        "same_log_depth": true
+      },
+      {
+        "family": "real_fourier",
+        "k": 9,
+        "energy_error_from": 0.702400296555164,
+        "energy_error_to": 0.7064654798857681,
+        "log_error_ratio": 0.005770875665344621,
+        "same_log_depth": true
+      },
+      {
+        "family": "real_fourier",
+        "k": 10,
+        "energy_error_from": 0.7022110249898447,
+        "energy_error_to": 0.706284697395314,
+        "log_error_ratio": 0.005784446057470027,
+        "same_log_depth": true
+      },
+      {
+        "family": "real_fourier",
+        "k": 11,
+        "energy_error_from": 0.7016689045566545,
+        "energy_error_to": 0.7048279443938039,
+        "log_error_ratio": 0.0044920756866626,
+        "same_log_depth": true
+      },
+      {
+        "family": "real_fourier",
+        "k": 12,
+        "energy_error_from": 0.7004252160679383,
+        "energy_error_to": 0.704619620107589,
+        "log_error_ratio": 0.005970509113260469,
+        "same_log_depth": true
+      },
+      {
+        "family": "real_fourier",
+        "k": 13,
+        "energy_error_from": 0.7002882304815502,
+        "energy_error_to": 0.7043512658747682,
+        "log_error_ratio": 0.00578518080356466,
+        "same_log_depth": true
+      },
+      {
+        "family": "real_fourier",
+        "k": 14,
+        "energy_error_from": 0.6917042202002103,
+        "energy_error_to": 0.7041707849901753,
+        "log_error_ratio": 0.017862482264701607,
+        "same_log_depth": true
+      },
+      {
+        "family": "real_fourier",
+        "k": 15,
+        "energy_error_from": 0.6782105863147622,
+        "energy_error_to": 0.7040411327260007,
+        "log_error_ratio": 0.037378942620122924,
+        "same_log_depth": true
+      },
+      {
+        "family": "real_fourier",
+        "k": 16,
+        "energy_error_from": 0.6778505131217453,
+        "energy_error_to": 0.7032022781615963,
+        "log_error_ratio": 0.03671780456287915,
+        "same_log_depth": true
+      },
+      {
+        "family": "dct2",
+        "k": 1,
+        "energy_error_from": 0.7071067811865476,
+        "energy_error_to": 0.7071067811865475,
+        "log_error_ratio": -1.6653345369377348e-16,
+        "same_log_depth": true
+      },
+      {
+        "family": "dct2",
+        "k": 2,
+        "energy_error_from": 0.7070756350159585,
+        "energy_error_to": 0.7070931965295565,
+        "log_error_ratio": 2.4836516273274434e-05,
+        "same_log_depth": true
+      },
+      {
+        "family": "dct2",
+        "k": 3,
+        "energy_error_from": 0.7069138767567313,
+        "energy_error_to": 0.7068374990753217,
+        "log_error_ratio": -0.00010804966529426308,
+        "same_log_depth": true
+      },
+      {
+        "family": "dct2",
+        "k": 4,
+        "energy_error_from": 0.7067026369659739,
+        "energy_error_to": 0.7066349320910018,
+        "log_error_ratio": -9.580849827556248e-05,
+        "same_log_depth": true
+      },
+      {
+        "family": "dct2",
+        "k": 5,
+        "energy_error_from": 0.7065383791005394,
+        "energy_error_to": 0.7066326772966058,
+        "log_error_ratio": 0.00013345616693677398,
+        "same_log_depth": true
+      },
+      {
+        "family": "dct2",
+        "k": 6,
+        "energy_error_from": 0.7055278111987211,
+        "energy_error_to": 0.706523307317696,
+        "log_error_ratio": 0.0014100003475082112,
+        "same_log_depth": true
+      },
+      {
+        "family": "dct2",
+        "k": 7,
+        "energy_error_from": 0.7054842642423752,
+        "energy_error_to": 0.7064319739072302,
+        "log_error_ratio": 0.0013424448017170243,
+        "same_log_depth": true
+      },
+      {
+        "family": "dct2",
+        "k": 8,
+        "energy_error_from": 0.7053061214973796,
+        "energy_error_to": 0.7063969680517178,
+        "log_error_ratio": 0.0015454337098579352,
+        "same_log_depth": true
+      },
+      {
+        "family": "dct2",
+        "k": 9,
+        "energy_error_from": 0.7024924080218033,
+        "energy_error_to": 0.7063954728935418,
+        "log_error_ratio": 0.00554064650500985,
+        "same_log_depth": true
+      },
+      {
+        "family": "dct2",
+        "k": 10,
+        "energy_error_from": 0.7019283866008655,
+        "energy_error_to": 0.706271902085212,
+        "log_error_ratio": 0.006168908348853697,
+        "same_log_depth": true
+      },
+      {
+        "family": "dct2",
+        "k": 11,
+        "energy_error_from": 0.7018692262060141,
+        "energy_error_to": 0.7059472825780706,
+        "log_error_ratio": 0.005793464919623792,
+        "same_log_depth": true
+      },
+      {
+        "family": "dct2",
+        "k": 12,
+        "energy_error_from": 0.7015557429615537,
+        "energy_error_to": 0.7047092047066831,
+        "log_error_ratio": 0.004484883216538393,
+        "same_log_depth": true
+      },
+      {
+        "family": "dct2",
+        "k": 13,
+        "energy_error_from": 0.7006345875163453,
+        "energy_error_to": 0.7044309054205582,
+        "log_error_ratio": 0.005403772509165683,
+        "same_log_depth": true
+      },
+      {
+        "family": "dct2",
+        "k": 14,
+        "energy_error_from": 0.6981734202595509,
+        "energy_error_to": 0.7044189338754261,
+        "log_error_ratio": 0.008905730700883907,
+        "same_log_depth": true
+      },
+      {
+        "family": "dct2",
+        "k": 15,
+        "energy_error_from": 0.6821488967438486,
+        "energy_error_to": 0.7042914847816893,
+        "log_error_ratio": 0.03194435366419984,
+        "same_log_depth": true
+      },
+      {
+        "family": "dct2",
+        "k": 16,
+        "energy_error_from": 0.6770857458288841,
+        "energy_error_to": 0.7037543272903483,
+        "log_error_ratio": 0.03863140786385749,
+        "same_log_depth": true
+      },
+      {
+        "family": "walsh",
+        "k": 1,
+        "energy_error_from": 0.7071067811865476,
+        "energy_error_to": 0.7071067811865475,
+        "log_error_ratio": -1.6653345369377348e-16,
+        "same_log_depth": true
+      },
+      {
+        "family": "walsh",
+        "k": 2,
+        "energy_error_from": 0.7057243619147635,
+        "energy_error_to": 0.7071067811865475,
+        "log_error_ratio": 0.001956949660567975,
+        "same_log_depth": true
+      },
+      {
+        "family": "walsh",
+        "k": 3,
+        "energy_error_from": 0.7057243619147635,
+        "energy_error_to": 0.7057243619147635,
+        "log_error_ratio": 0.0,
+        "same_log_depth": true
+      },
+      {
+        "family": "walsh",
+        "k": 4,
+        "energy_error_from": 0.7043392293490404,
+        "energy_error_to": 0.7057243619147635,
+        "log_error_ratio": 0.0019646390699447625,
+        "same_log_depth": true
+      },
+      {
+        "family": "walsh",
+        "k": 5,
+        "energy_error_from": 0.7043392293490403,
+        "energy_error_to": 0.705378333768482,
+        "log_error_ratio": 0.0014742025421489169,
+        "same_log_depth": true
+      },
+      {
+        "family": "walsh",
+        "k": 6,
+        "energy_error_from": 0.7029513674501245,
+        "energy_error_to": 0.7050321357924049,
+        "log_error_ratio": 0.002955673631528599,
+        "same_log_depth": true
+      },
+      {
+        "family": "walsh",
+        "k": 7,
+        "energy_error_from": 0.7029513674501245,
+        "energy_error_to": 0.70468576773623,
+        "log_error_ratio": 0.00246427310057451,
+        "same_log_depth": true
+      },
+      {
+        "family": "walsh",
+        "k": 8,
+        "energy_error_from": 0.701560760020114,
+        "energy_error_to": 0.7043392293490404,
+        "log_error_ratio": 0.003952589753556723,
+        "same_log_depth": true
+      },
+      {
+        "family": "walsh",
+        "k": 9,
+        "energy_error_from": 0.6959705453537527,
+        "energy_error_to": 0.7039925203793006,
+        "log_error_ratio": 0.011460392095507532,
+        "same_log_depth": true
+      },
+      {
+        "family": "walsh",
+        "k": 10,
+        "energy_error_from": 0.6945659615904022,
+        "energy_error_to": 0.7036456405748563,
+        "log_error_ratio": 0.012987743201630209,
+        "same_log_depth": true
+      },
+      {
+        "family": "walsh",
+        "k": 11,
+        "energy_error_from": 0.6889189901577688,
+        "energy_error_to": 0.7005159928581217,
+        "log_error_ratio": 0.016693508016368597,
+        "same_log_depth": true
+      },
+      {
+        "family": "walsh",
+        "k": 12,
+        "energy_error_from": 0.6875,
+        "energy_error_to": 0.7001673907002525,
+        "log_error_ratio": 0.01825760648754876,
+        "same_log_depth": true
+      },
+      {
+        "family": "walsh",
+        "k": 13,
+        "energy_error_from": 0.6817945071647322,
+        "energy_error_to": 0.7001673907002525,
+        "log_error_ratio": 0.02659113273015451,
+        "same_log_depth": true
+      },
+      {
+        "family": "walsh",
+        "k": 14,
+        "energy_error_from": 0.6803606580336637,
+        "energy_error_to": 0.7001673907002525,
+        "log_error_ratio": 0.028696398998326433,
+        "same_log_depth": true
+      },
+      {
+        "family": "walsh",
+        "k": 15,
+        "energy_error_from": 0.6745947857788407,
+        "energy_error_to": 0.6987712429686843,
+        "log_error_ratio": 0.03521123214827304,
+        "same_log_depth": true
+      },
+      {
+        "family": "walsh",
+        "k": 16,
+        "energy_error_from": 0.6731456008918131,
+        "energy_error_to": 0.6987712429686843,
+        "log_error_ratio": 0.037361773097968176,
+        "same_log_depth": true
+      },
+      {
+        "family": "haar",
+        "k": 1,
+        "energy_error_from": 0.7071067811865476,
+        "energy_error_to": 0.7071067811865475,
+        "log_error_ratio": -1.6653345369377348e-16,
+        "same_log_depth": true
+      },
+      {
+        "family": "haar",
+        "k": 2,
+        "energy_error_from": 0.7057243619147635,
+        "energy_error_to": 0.7071067811865475,
+        "log_error_ratio": 0.001956949660567975,
+        "same_log_depth": true
+      },
+      {
+        "family": "haar",
+        "k": 3,
+        "energy_error_from": 0.7050321357924049,
+        "energy_error_to": 0.7064159097160823,
+        "log_error_ratio": 0.0019607868265909545,
+        "same_log_depth": true
+      },
+      {
+        "family": "haar",
+        "k": 4,
+        "energy_error_from": 0.7043392293490404,
+        "energy_error_to": 0.7057243619147635,
+        "log_error_ratio": 0.0019646390699447625,
+        "same_log_depth": true
+      },
+      {
+        "family": "haar",
+        "k": 5,
+        "energy_error_from": 0.7043392293490404,
+        "energy_error_to": 0.705378333768482,
+        "log_error_ratio": 0.0014742025421487504,
+        "same_log_depth": true
+      },
+      {
+        "family": "haar",
+        "k": 6,
+        "energy_error_from": 0.7029513674501245,
+        "energy_error_to": 0.7050321357924049,
+        "log_error_ratio": 0.002955673631528599,
+        "same_log_depth": true
+      },
+      {
+        "family": "haar",
+        "k": 7,
+        "energy_error_from": 0.701560760020114,
+        "energy_error_to": 0.70468576773623,
+        "log_error_ratio": 0.0044444737086229424,
+        "same_log_depth": true
+      },
+      {
+        "family": "haar",
+        "k": 8,
+        "energy_error_from": 0.701560760020114,
+        "energy_error_to": 0.7043392293490403,
+        "log_error_ratio": 0.003952589753556557,
+        "same_log_depth": true
+      },
+      {
+        "family": "haar",
+        "k": 9,
+        "energy_error_from": 0.701560760020114,
+        "energy_error_to": 0.7043392293490403,
+        "log_error_ratio": 0.003952589753556557,
+        "same_log_depth": true
+      },
+      {
+        "family": "haar",
+        "k": 10,
+        "energy_error_from": 0.6903350635742039,
+        "energy_error_to": 0.7036456405748563,
+        "log_error_ratio": 0.019097798869017746,
+        "same_log_depth": true
+      },
+      {
+        "family": "haar",
+        "k": 11,
+        "energy_error_from": 0.6903350635742038,
+        "energy_error_to": 0.7029513674501245,
+        "log_error_ratio": 0.018110631717159154,
+        "same_log_depth": true
+      },
+      {
+        "family": "haar",
+        "k": 12,
+        "energy_error_from": 0.6875000000000001,
+        "energy_error_to": 0.7029513674501245,
+        "log_error_ratio": 0.02222588128541675,
+        "same_log_depth": true
+      },
+      {
+        "family": "haar",
+        "k": 13,
+        "energy_error_from": 0.6846531968814576,
+        "energy_error_to": 0.7029513674501245,
+        "log_error_ratio": 0.026375282692764457,
+        "same_log_depth": true
+      },
+      {
+        "family": "haar",
+        "k": 14,
+        "energy_error_from": 0.6846531968814576,
+        "energy_error_to": 0.7022564079451323,
+        "log_error_ratio": 0.025386162686711733,
+        "same_log_depth": true
+      },
+      {
+        "family": "haar",
+        "k": 15,
+        "energy_error_from": 0.6731456008918131,
+        "energy_error_to": 0.699469665174981,
+        "log_error_ratio": 0.038360774429304634,
+        "same_log_depth": true
+      },
+      {
+        "family": "haar",
+        "k": 16,
+        "energy_error_from": 0.6731456008918131,
+        "energy_error_to": 0.6987712429686842,
+        "log_error_ratio": 0.03736177309796801,
+        "same_log_depth": true
+      },
+      {
+        "family": "hermite",
+        "k": 1,
+        "energy_error_from": 0.7163854241946276,
+        "energy_error_to": 0.7116213822466128,
+        "log_error_ratio": -0.00667232060947287,
+        "same_log_depth": true
+      },
+      {
+        "family": "hermite",
+        "k": 2,
+        "energy_error_from": 0.7163526711004244,
+        "energy_error_to": 0.7116095233106502,
+        "log_error_ratio": -0.00664326443994484,
+        "same_log_depth": true
+      },
+      {
+        "family": "hermite",
+        "k": 3,
+        "energy_error_from": 0.7068801317116276,
+        "energy_error_to": 0.7068922812357932,
+        "log_error_ratio": 1.7187383279881896e-05,
+        "same_log_depth": true
+      },
+      {
+        "family": "hermite",
+        "k": 4,
+        "energy_error_from": 0.7068373779410961,
+        "energy_error_to": 0.7066464982265189,
+        "log_error_ratio": -0.0002700840369754265,
+        "same_log_depth": true
+      },
+      {
+        "family": "hermite",
+        "k": 5,
+        "energy_error_from": 0.7068372028213363,
+        "energy_error_to": 0.7065923807465263,
+        "log_error_ratio": -0.00034642274380652927,
+        "same_log_depth": true
+      },
+      {
+        "family": "hermite",
+        "k": 6,
+        "energy_error_from": 0.7062050451741765,
+        "energy_error_to": 0.7065914631456466,
+        "log_error_ratio": 0.0005470256740166546,
+        "same_log_depth": true
+      },
+      {
+        "family": "hermite",
+        "k": 7,
+        "energy_error_from": 0.7046419123717947,
+        "energy_error_to": 0.706591226562268,
+        "log_error_ratio": 0.002762570373986528,
+        "same_log_depth": true
+      },
+      {
+        "family": "hermite",
+        "k": 8,
+        "energy_error_from": 0.7041138147923702,
+        "energy_error_to": 0.7064002195340154,
+        "log_error_ratio": 0.0032419482380971476,
+        "same_log_depth": true
+      },
+      {
+        "family": "hermite",
+        "k": 9,
+        "energy_error_from": 0.7033519217044617,
+        "energy_error_to": 0.7061066985694147,
+        "log_error_ratio": 0.00390899077578305,
+        "same_log_depth": true
+      },
+      {
+        "family": "hermite",
+        "k": 10,
+        "energy_error_from": 0.703332320663376,
+        "energy_error_to": 0.705843892186893,
+        "log_error_ratio": 0.0035645991750725137,
+        "same_log_depth": true
+      },
+      {
+        "family": "hermite",
+        "k": 11,
+        "energy_error_from": 0.7030006106149218,
+        "energy_error_to": 0.7057990891532059,
+        "log_error_ratio": 0.003972860328671279,
+        "same_log_depth": true
+      },
+      {
+        "family": "hermite",
+        "k": 12,
+        "energy_error_from": 0.7022133635395968,
+        "energy_error_to": 0.7057989290057151,
+        "log_error_ratio": 0.005093099308570714,
+        "same_log_depth": true
+      },
+      {
+        "family": "hermite",
+        "k": 13,
+        "energy_error_from": 0.6823434816812536,
+        "energy_error_to": 0.7056062037245837,
+        "log_error_ratio": 0.03352412689179696,
+        "same_log_depth": true
+      },
+      {
+        "family": "hermite",
+        "k": 14,
+        "energy_error_from": 0.6820935393739088,
+        "energy_error_to": 0.7048976113659112,
+        "log_error_ratio": 0.0328857572141345,
+        "same_log_depth": true
+      },
+      {
+        "family": "hermite",
+        "k": 15,
+        "energy_error_from": 0.6592561040814683,
+        "energy_error_to": 0.7035702117830593,
+        "log_error_ratio": 0.06505559078342804,
+        "same_log_depth": true
+      },
+      {
+        "family": "hermite",
+        "k": 16,
+        "energy_error_from": 0.6591052571973799,
+        "energy_error_to": 0.7034159255859513,
+        "log_error_ratio": 0.0650651162964796,
+        "same_log_depth": true
+      },
+      {
+        "family": "cubic_spline",
+        "k": 4,
+        "energy_error_from": 0.7069467528329167,
+        "energy_error_to": 0.7066103896450506,
+        "log_error_ratio": -0.00047591028916599276,
+        "same_log_depth": true
+      },
+      {
+        "family": "cubic_spline",
+        "k": 5,
+        "energy_error_from": 0.706879208934514,
+        "energy_error_to": 0.7065989818915142,
+        "log_error_ratio": -0.0003965070681528071,
+        "same_log_depth": true
+      },
+      {
+        "family": "cubic_spline",
+        "k": 6,
+        "energy_error_from": 0.705455039893447,
+        "energy_error_to": 0.7065977270059356,
+        "log_error_ratio": 0.0016184768568297536,
+        "same_log_depth": true
+      },
+      {
+        "family": "cubic_spline",
+        "k": 7,
+        "energy_error_from": 0.7049977214296076,
+        "energy_error_to": 0.7065944761710639,
+        "log_error_ratio": 0.002262346625625189,
+        "same_log_depth": true
+      },
+      {
+        "family": "cubic_spline",
+        "k": 8,
+        "energy_error_from": 0.7049249881069044,
+        "energy_error_to": 0.7065388615521782,
+        "log_error_ratio": 0.0022868090443485256,
+        "same_log_depth": true
+      },
+      {
+        "family": "cubic_spline",
+        "k": 9,
+        "energy_error_from": 0.7026646652571629,
+        "energy_error_to": 0.7065118229833383,
+        "log_error_ratio": 0.005460163884854319,
+        "same_log_depth": true
+      },
+      {
+        "family": "cubic_spline",
+        "k": 10,
+        "energy_error_from": 0.7025265271624892,
+        "energy_error_to": 0.7057892590298058,
+        "log_error_ratio": 0.004633531395117019,
+        "same_log_depth": true
+      },
+      {
+        "family": "cubic_spline",
+        "k": 11,
+        "energy_error_from": 0.7024482299930822,
+        "energy_error_to": 0.7057320177932802,
+        "log_error_ratio": 0.004663882706374245,
+        "same_log_depth": true
+      },
+      {
+        "family": "cubic_spline",
+        "k": 12,
+        "energy_error_from": 0.7014795366526977,
+        "energy_error_to": 0.7053036673608583,
+        "log_error_ratio": 0.005436715645563195,
+        "same_log_depth": true
+      },
+      {
+        "family": "cubic_spline",
+        "k": 13,
+        "energy_error_from": 0.6997072859836194,
+        "energy_error_to": 0.7047468401420912,
+        "log_error_ratio": 0.007176561617882327,
+        "same_log_depth": true
+      },
+      {
+        "family": "cubic_spline",
+        "k": 14,
+        "energy_error_from": 0.6995116056667458,
+        "energy_error_to": 0.7040201822639964,
+        "log_error_ratio": 0.006424638392949655,
+        "same_log_depth": true
+      },
+      {
+        "family": "cubic_spline",
+        "k": 15,
+        "energy_error_from": 0.6910951428247482,
+        "energy_error_to": 0.7040130352795803,
+        "log_error_ratio": 0.018519369116181073,
+        "same_log_depth": true
+      },
+      {
+        "family": "cubic_spline",
+        "k": 16,
+        "energy_error_from": 0.690921872264813,
+        "energy_error_to": 0.7037204307900286,
+        "log_error_ratio": 0.01835440929619353,
+        "same_log_depth": true
+      }
+    ]
+  },
+  {
+    "sequence_id": "A000002",
+    "from_N": 8,
+    "to_N": 128,
+    "coverage": "complete",
+    "log_depth_from": 1,
+    "log_depth_to": 1,
+    "direction_from": "mixed",
+    "direction_to": "mixed",
+    "evaluation_type": "native_window_reconstruction",
+    "error_changes": [
+      {
+        "family": "chebyshev",
+        "k": 1,
+        "energy_error_from": 0.7071067811865475,
+        "energy_error_to": 0.7071067811865475,
+        "log_error_ratio": 0.0,
+        "same_log_depth": true
+      },
+      {
+        "family": "chebyshev",
+        "k": 2,
+        "energy_error_from": 0.7028852104345481,
+        "energy_error_to": 0.7070761800446675,
+        "log_error_ratio": 0.005944818037030231,
+        "same_log_depth": true
+      },
+      {
+        "family": "real_fourier",
+        "k": 1,
+        "energy_error_from": 0.7071067811865475,
+        "energy_error_to": 0.7071067811865475,
+        "log_error_ratio": 0.0,
+        "same_log_depth": true
+      },
+      {
+        "family": "real_fourier",
+        "k": 2,
+        "energy_error_from": 0.6846531968814576,
+        "energy_error_to": 0.7068472124701733,
+        "log_error_ratio": 0.03190210757730988,
+        "same_log_depth": true
+      },
+      {
+        "family": "dct2",
+        "k": 1,
+        "energy_error_from": 0.7071067811865475,
+        "energy_error_to": 0.7071067811865475,
+        "log_error_ratio": 0.0,
+        "same_log_depth": true
+      },
+      {
+        "family": "dct2",
+        "k": 2,
+        "energy_error_from": 0.7061207771718149,
+        "energy_error_to": 0.7070931965295565,
+        "log_error_ratio": 0.0013761815681242462,
+        "same_log_depth": true
+      },
+      {
+        "family": "walsh",
+        "k": 1,
+        "energy_error_from": 0.7071067811865475,
+        "energy_error_to": 0.7071067811865475,
+        "log_error_ratio": 0.0,
+        "same_log_depth": true
+      },
+      {
+        "family": "walsh",
+        "k": 2,
+        "energy_error_from": 0.7071067811865475,
+        "energy_error_to": 0.7071067811865475,
+        "log_error_ratio": 0.0,
+        "same_log_depth": true
+      },
+      {
+        "family": "haar",
+        "k": 1,
+        "energy_error_from": 0.7071067811865475,
+        "energy_error_to": 0.7071067811865475,
+        "log_error_ratio": 0.0,
+        "same_log_depth": true
+      },
+      {
+        "family": "haar",
+        "k": 2,
+        "energy_error_from": 0.7071067811865475,
+        "energy_error_to": 0.7071067811865475,
+        "log_error_ratio": 0.0,
+        "same_log_depth": true
+      },
+      {
+        "family": "hermite",
+        "k": 1,
+        "energy_error_from": 0.733429465407064,
+        "energy_error_to": 0.7116213822466128,
+        "log_error_ratio": -0.030185427811854626,
+        "same_log_depth": true
+      },
+      {
+        "family": "hermite",
+        "k": 2,
+        "energy_error_from": 0.7331460090783928,
+        "energy_error_to": 0.7116095233106502,
+        "log_error_ratio": -0.029815537224612887,
+        "same_log_depth": true
+      }
+    ]
+  },
+  {
+    "sequence_id": "A000003",
+    "from_N": 8,
+    "to_N": 32,
+    "coverage": "complete",
+    "log_depth_from": 1,
+    "log_depth_to": 1,
+    "direction_from": "mixed",
+    "direction_to": "mixed",
+    "evaluation_type": "native_window_reconstruction",
+    "error_changes": [
+      {
+        "family": "chebyshev",
+        "k": 1,
+        "energy_error_from": 0.7905694150420948,
+        "energy_error_to": 0.49934690517636793,
+        "log_error_ratio": -0.4594524093936111,
+        "same_log_depth": true
+      },
+      {
+        "family": "chebyshev",
+        "k": 2,
+        "energy_error_from": 0.62041972479978,
+        "energy_error_to": 0.3315590606278073,
+        "log_error_ratio": -0.6265902689479488,
+        "same_log_depth": true
+      },
+      {
+        "family": "real_fourier",
+        "k": 1,
+        "energy_error_from": 0.7905694150420948,
+        "energy_error_to": 0.49934690517636793,
+        "log_error_ratio": -0.4594524093936111,
+        "same_log_depth": true
+      },
+      {
+        "family": "real_fourier",
+        "k": 2,
+        "energy_error_from": 0.7359800721939873,
+        "energy_error_to": 0.47855887101807665,
+        "log_error_ratio": -0.43042380678312037,
+        "same_log_depth": true
+      },
+      {
+        "family": "dct2",
+        "k": 1,
+        "energy_error_from": 0.7905694150420948,
+        "energy_error_to": 0.49934690517636793,
+        "log_error_ratio": -0.4594524093936111,
+        "same_log_depth": true
+      },
+      {
+        "family": "dct2",
+        "k": 2,
+        "energy_error_from": 0.6125149874996991,
+        "energy_error_to": 0.3405908799023009,
+        "log_error_ratio": -0.5868914202006881,
+        "same_log_depth": true
+      },
+      {
+        "family": "walsh",
+        "k": 1,
+        "energy_error_from": 0.7905694150420948,
+        "energy_error_to": 0.49934690517636793,
+        "log_error_ratio": -0.4594524093936111,
+        "same_log_depth": true
+      },
+      {
+        "family": "walsh",
+        "k": 2,
+        "energy_error_from": 0.5,
+        "energy_error_to": 0.38122915158971443,
+        "log_error_ratio": -0.27120745635066157,
+        "same_log_depth": true
+      },
+      {
+        "family": "haar",
+        "k": 1,
+        "energy_error_from": 0.7905694150420948,
+        "energy_error_to": 0.49934690517636793,
+        "log_error_ratio": -0.4594524093936111,
+        "same_log_depth": true
+      },
+      {
+        "family": "haar",
+        "k": 2,
+        "energy_error_from": 0.5,
+        "energy_error_to": 0.38122915158971443,
+        "log_error_ratio": -0.27120745635066157,
+        "same_log_depth": true
+      },
+      {
+        "family": "hermite",
+        "k": 1,
+        "energy_error_from": 0.7891404827362396,
+        "energy_error_to": 0.48449084637619827,
+        "log_error_ratio": -0.48784581840281505,
+        "same_log_depth": true
+      },
+      {
+        "family": "hermite",
+        "k": 2,
+        "energy_error_from": 0.606235201826434,
+        "energy_error_to": 0.32075602445290563,
+        "log_error_ratio": -0.6365872468818675,
+        "same_log_depth": true
+      }
+    ]
+  },
+  {
+    "sequence_id": "A000003",
+    "from_N": 32,
+    "to_N": 64,
+    "coverage": "complete",
+    "log_depth_from": 1,
+    "log_depth_to": 1,
+    "direction_from": "mixed",
+    "direction_to": "mixed",
+    "evaluation_type": "native_window_reconstruction",
+    "error_changes": [
+      {
+        "family": "chebyshev",
+        "k": 1,
+        "energy_error_from": 0.49934690517636793,
+        "energy_error_to": 0.4123428260413145,
+        "log_error_ratio": -0.19144594957908279,
+        "same_log_depth": true
+      },
+      {
+        "family": "chebyshev",
+        "k": 2,
+        "energy_error_from": 0.3315590606278073,
+        "energy_error_to": 0.2808839486862923,
+        "log_error_ratio": -0.16586436550089134,
+        "same_log_depth": true
+      },
+      {
+        "family": "chebyshev",
+        "k": 3,
+        "energy_error_from": 0.3085802718061841,
+        "energy_error_to": 0.2507206542104697,
+        "log_error_ratio": -0.20764262191207528,
+        "same_log_depth": true
+      },
+      {
+        "family": "chebyshev",
+        "k": 4,
+        "energy_error_from": 0.3051500461131902,
+        "energy_error_to": 0.24726426708216875,
+        "log_error_ratio": -0.21034593820653558,
+        "same_log_depth": true
+      },
+      {
+        "family": "chebyshev",
+        "k": 5,
+        "energy_error_from": 0.3051301258078563,
+        "energy_error_to": 0.24495820618731523,
+        "log_error_ratio": -0.2196507186120047,
+        "same_log_depth": true
+      },
+      {
+        "family": "chebyshev",
+        "k": 6,
+        "energy_error_from": 0.3047312381363827,
+        "energy_error_to": 0.2448791986304629,
+        "log_error_ratio": -0.21866517956344866,
+        "same_log_depth": true
+      },
+      {
+        "family": "chebyshev",
+        "k": 7,
+        "energy_error_from": 0.3046452432389343,
+        "energy_error_to": 0.2447482606660335,
+        "log_error_ratio": -0.21891778790569694,
+        "same_log_depth": true
+      },
+      {
+        "family": "chebyshev",
+        "k": 8,
+        "energy_error_from": 0.30378984510660884,
+        "energy_error_to": 0.24422003222829464,
+        "log_error_ratio": -0.21826657298841812,
+        "same_log_depth": true
+      },
+      {
+        "family": "real_fourier",
+        "k": 1,
+        "energy_error_from": 0.49934690517636793,
+        "energy_error_to": 0.4123428260413145,
+        "log_error_ratio": -0.19144594957908279,
+        "same_log_depth": true
+      },
+      {
+        "family": "real_fourier",
+        "k": 2,
+        "energy_error_from": 0.47855887101807665,
+        "energy_error_to": 0.3935964975468101,
+        "log_error_ratio": -0.19545296912642662,
+        "same_log_depth": true
+      },
+      {
+        "family": "real_fourier",
+        "k": 3,
+        "energy_error_from": 0.40847014666298126,
+        "energy_error_to": 0.3361688233829097,
+        "log_error_ratio": -0.19480534692360751,
+        "same_log_depth": true
+      },
+      {
+        "family": "real_fourier",
+        "k": 4,
+        "energy_error_from": 0.4037014752549487,
+        "energy_error_to": 0.3299875905599465,
+        "log_error_ratio": -0.20162063279732756,
+        "same_log_depth": true
+      },
+      {
+        "family": "real_fourier",
+        "k": 5,
+        "energy_error_from": 0.3704547186137847,
+        "energy_error_to": 0.3078763117719471,
+        "log_error_ratio": -0.18503310313955146,
+        "same_log_depth": true
+      },
+      {
+        "family": "real_fourier",
+        "k": 6,
+        "energy_error_from": 0.36842637894045144,
+        "energy_error_to": 0.30356441613239793,
+        "log_error_ratio": -0.19364707365334943,
+        "same_log_depth": true
+      },
+      {
+        "family": "real_fourier",
+        "k": 7,
+        "energy_error_from": 0.34591676274987954,
+        "energy_error_to": 0.2891132638345558,
+        "log_error_ratio": -0.17937964831323305,
+        "same_log_depth": true
+      },
+      {
+        "family": "real_fourier",
+        "k": 8,
+        "energy_error_from": 0.3394928986758966,
+        "energy_error_to": 0.2879135150939456,
+        "log_error_ratio": -0.16479288954657778,
+        "same_log_depth": true
+      },
+      {
+        "family": "dct2",
+        "k": 1,
+        "energy_error_from": 0.49934690517636793,
+        "energy_error_to": 0.4123428260413145,
+        "log_error_ratio": -0.19144594957908279,
+        "same_log_depth": true
+      },
+      {
+        "family": "dct2",
+        "k": 2,
+        "energy_error_from": 0.3405908799023009,
+        "energy_error_to": 0.28836680347095456,
+        "log_error_ratio": -0.16644869837708764,
+        "same_log_depth": true
+      },
+      {
+        "family": "dct2",
+        "k": 3,
+        "energy_error_from": 0.3196983203594512,
+        "energy_error_to": 0.2654220878971468,
+        "log_error_ratio": -0.18605645888200462,
+        "same_log_depth": true
+      },
+      {
+        "family": "dct2",
+        "k": 4,
+        "energy_error_from": 0.3075459444363238,
+        "energy_error_to": 0.2568535996971087,
+        "log_error_ratio": -0.18011821728820387,
+        "same_log_depth": true
+      },
+      {
+        "family": "dct2",
+        "k": 5,
+        "energy_error_from": 0.3061047309727095,
+        "energy_error_to": 0.2514893484580524,
+        "log_error_ratio": -0.19652666488873205,
+        "same_log_depth": true
+      },
+      {
+        "family": "dct2",
+        "k": 6,
+        "energy_error_from": 0.3040807917796359,
+        "energy_error_to": 0.24863953346812992,
+        "log_error_ratio": -0.20128923768787366,
+        "same_log_depth": true
+      },
+      {
+        "family": "dct2",
+        "k": 7,
+        "energy_error_from": 0.3040806998439701,
+        "energy_error_to": 0.24583923517725859,
+        "log_error_ratio": -0.2126153194326037,
+        "same_log_depth": true
+      },
+      {
+        "family": "dct2",
+        "k": 8,
+        "energy_error_from": 0.30405360792753106,
+        "energy_error_to": 0.24545259218811152,
+        "log_error_ratio": -0.2141002063164521,
+        "same_log_depth": true
+      },
+      {
+        "family": "walsh",
+        "k": 1,
+        "energy_error_from": 0.49934690517636793,
+        "energy_error_to": 0.4123428260413145,
+        "log_error_ratio": -0.19144594957908279,
+        "same_log_depth": true
+      },
+      {
+        "family": "walsh",
+        "k": 2,
+        "energy_error_from": 0.38122915158971443,
+        "energy_error_to": 0.32638326452924993,
+        "log_error_ratio": -0.1553282931844051,
+        "same_log_depth": true
+      },
+      {
+        "family": "walsh",
+        "k": 3,
+        "energy_error_from": 0.36282730825531795,
+        "energy_error_to": 0.31241970431492444,
+        "log_error_ratio": -0.14957949626541134,
+        "same_log_depth": true
+      },
+      {
+        "family": "walsh",
+        "k": 4,
+        "energy_error_from": 0.32181124881745277,
+        "energy_error_to": 0.2735752505299708,
+        "log_error_ratio": -0.16238846680730412,
+        "same_log_depth": true
+      },
+      {
+        "family": "walsh",
+        "k": 5,
+        "energy_error_from": 0.3215629030701474,
+        "energy_error_to": 0.264888153297922,
+        "log_error_ratio": -0.1938855056354727,
+        "same_log_depth": true
+      },
+      {
+        "family": "walsh",
+        "k": 6,
+        "energy_error_from": 0.30591938647867917,
+        "energy_error_to": 0.2640848947577264,
+        "log_error_ratio": -0.14705100185965492,
+        "same_log_depth": true
+      },
+      {
+        "family": "walsh",
+        "k": 7,
+        "energy_error_from": 0.30438741043154705,
+        "energy_error_to": 0.2557316246683935,
+        "log_error_ratio": -0.17417271305082216,
+        "same_log_depth": true
+      },
+      {
+        "family": "walsh",
+        "k": 8,
+        "energy_error_from": 0.2809976605297793,
+        "energy_error_to": 0.24820877670087874,
+        "log_error_ratio": -0.12407611023134635,
+        "same_log_depth": true
+      },
+      {
+        "family": "haar",
+        "k": 1,
+        "energy_error_from": 0.49934690517636793,
+        "energy_error_to": 0.4123428260413145,
+        "log_error_ratio": -0.19144594957908279,
+        "same_log_depth": true
+      },
+      {
+        "family": "haar",
+        "k": 2,
+        "energy_error_from": 0.38122915158971443,
+        "energy_error_to": 0.32638326452924993,
+        "log_error_ratio": -0.1553282931844051,
+        "same_log_depth": true
+      },
+      {
+        "family": "haar",
+        "k": 3,
+        "energy_error_from": 0.3237911576029038,
+        "energy_error_to": 0.2764696080743874,
+        "log_error_ratio": -0.15799783429188374,
+        "same_log_depth": true
+      },
+      {
+        "family": "haar",
+        "k": 4,
+        "energy_error_from": 0.32181124881745277,
+        "energy_error_to": 0.27357525052997084,
+        "log_error_ratio": -0.1623884668073039,
+        "same_log_depth": true
+      },
+      {
+        "family": "haar",
+        "k": 5,
+        "energy_error_from": 0.29453780033637916,
+        "energy_error_to": 0.25125330179865263,
+        "log_error_ratio": -0.1589457483639447,
+        "same_log_depth": true
+      },
+      {
+        "family": "haar",
+        "k": 6,
+        "energy_error_from": 0.29399112291260027,
+        "energy_error_to": 0.2505163236279483,
+        "log_error_ratio": -0.1600254901227467,
+        "same_log_depth": true
+      },
+      {
+        "family": "haar",
+        "k": 7,
+        "energy_error_from": 0.29399112291260027,
+        "energy_error_to": 0.24957223733351291,
+        "log_error_ratio": -0.16380117103084868,
+        "same_log_depth": true
+      },
+      {
+        "family": "haar",
+        "k": 8,
+        "energy_error_from": 0.2809976605297793,
+        "energy_error_to": 0.24820877670087874,
+        "log_error_ratio": -0.12407611023134635,
+        "same_log_depth": true
+      },
+      {
+        "family": "hermite",
+        "k": 1,
+        "energy_error_from": 0.48449084637619827,
+        "energy_error_to": 0.39328833252926293,
+        "log_error_ratio": -0.20855552480145967,
+        "same_log_depth": true
+      },
+      {
+        "family": "hermite",
+        "k": 2,
+        "energy_error_from": 0.32075602445290563,
+        "energy_error_to": 0.2618418182573258,
+        "log_error_ratio": -0.20294021139047635,
+        "same_log_depth": true
+      },
+      {
+        "family": "hermite",
+        "k": 3,
+        "energy_error_from": 0.32062133004673893,
+        "energy_error_to": 0.26158741993615425,
+        "log_error_ratio": -0.20349224011387723,
+        "same_log_depth": true
+      },
+      {
+        "family": "hermite",
+        "k": 4,
+        "energy_error_from": 0.30487468356598907,
+        "energy_error_to": 0.24873877553201773,
+        "log_error_ratio": -0.2034975670903798,
+        "same_log_depth": true
+      },
+      {
+        "family": "hermite",
+        "k": 5,
+        "energy_error_from": 0.3048369715600277,
+        "energy_error_to": 0.24553962748932837,
+        "log_error_ratio": -0.21631876458197952,
+        "same_log_depth": true
+      },
+      {
+        "family": "hermite",
+        "k": 6,
+        "energy_error_from": 0.30482327813972987,
+        "energy_error_to": 0.24501402442638598,
+        "log_error_ratio": -0.2184167412827056,
+        "same_log_depth": true
+      },
+      {
+        "family": "hermite",
+        "k": 7,
+        "energy_error_from": 0.3047618999112785,
+        "energy_error_to": 0.24466107181385377,
+        "log_error_ratio": -0.21965694326910556,
+        "same_log_depth": true
+      },
+      {
+        "family": "hermite",
+        "k": 8,
+        "energy_error_from": 0.30380913807185816,
+        "energy_error_to": 0.24435084526979478,
+        "log_error_ratio": -0.2177945859765742,
+        "same_log_depth": true
+      },
+      {
+        "family": "cubic_spline",
+        "k": 4,
+        "energy_error_from": 0.3051500461131902,
+        "energy_error_to": 0.24726426708216873,
+        "log_error_ratio": -0.21034593820653558,
+        "same_log_depth": true
+      },
+      {
+        "family": "cubic_spline",
+        "k": 5,
+        "energy_error_from": 0.3051422424984705,
+        "energy_error_to": 0.24515274402337525,
+        "log_error_ratio": -0.21889657546170294,
+        "same_log_depth": true
+      },
+      {
+        "family": "cubic_spline",
+        "k": 6,
+        "energy_error_from": 0.3046847210344706,
+        "energy_error_to": 0.24484774076189306,
+        "log_error_ratio": -0.21864098936666654,
+        "same_log_depth": true
+      },
+      {
+        "family": "cubic_spline",
+        "k": 7,
+        "energy_error_from": 0.30467217924670836,
+        "energy_error_to": 0.2447211224768099,
+        "log_error_ratio": -0.21911708981776346,
+        "same_log_depth": true
+      },
+      {
+        "family": "cubic_spline",
+        "k": 8,
+        "energy_error_from": 0.30457781410396506,
+        "energy_error_to": 0.24442180998496177,
+        "log_error_ratio": -0.22003113943590868,
+        "same_log_depth": true
+      }
+    ]
+  },
+  {
+    "sequence_id": "A000003",
+    "from_N": 64,
+    "to_N": 128,
+    "coverage": "complete",
+    "log_depth_from": 1,
+    "log_depth_to": 1,
+    "direction_from": "mixed",
+    "direction_to": "mixed",
+    "evaluation_type": "native_window_reconstruction",
+    "error_changes": [
+      {
+        "family": "chebyshev",
+        "k": 1,
+        "energy_error_from": 0.4123428260413145,
+        "energy_error_to": 0.3476767548391125,
+        "log_error_ratio": -0.17058192267974548,
+        "same_log_depth": true
+      },
+      {
+        "family": "chebyshev",
+        "k": 2,
+        "energy_error_from": 0.2808839486862923,
+        "energy_error_to": 0.23561294917252332,
+        "log_error_ratio": -0.17575117723029687,
+        "same_log_depth": true
+      },
+      {
+        "family": "chebyshev",
+        "k": 3,
+        "energy_error_from": 0.2507206542104697,
+        "energy_error_to": 0.21118820170529987,
+        "log_error_ratio": -0.171589700797405,
+        "same_log_depth": true
+      },
+      {
+        "family": "chebyshev",
+        "k": 4,
+        "energy_error_from": 0.24726426708216875,
+        "energy_error_to": 0.20464665777474275,
+        "log_error_ratio": -0.18917280051612573,
+        "same_log_depth": true
+      },
+      {
+        "family": "chebyshev",
+        "k": 5,
+        "energy_error_from": 0.24495820618731523,
+        "energy_error_to": 0.20157692169056224,
+        "log_error_ratio": -0.19491655509945427,
+        "same_log_depth": true
+      },
+      {
+        "family": "chebyshev",
+        "k": 6,
+        "energy_error_from": 0.2448791986304629,
+        "energy_error_to": 0.2011594428170354,
+        "log_error_ratio": -0.19666718068264277,
+        "same_log_depth": true
+      },
+      {
+        "family": "chebyshev",
+        "k": 7,
+        "energy_error_from": 0.2447482606660335,
+        "energy_error_to": 0.20041605175439026,
+        "log_error_ratio": -0.19983471023365795,
+        "same_log_depth": true
+      },
+      {
+        "family": "chebyshev",
+        "k": 8,
+        "energy_error_from": 0.24422003222829464,
+        "energy_error_to": 0.2004158469605813,
+        "log_error_ratio": -0.19767514763513416,
+        "same_log_depth": true
+      },
+      {
+        "family": "chebyshev",
+        "k": 9,
+        "energy_error_from": 0.24421857758909535,
+        "energy_error_to": 0.20031911290584228,
+        "log_error_ratio": -0.19815197456988964,
+        "same_log_depth": true
+      },
+      {
+        "family": "chebyshev",
+        "k": 10,
+        "energy_error_from": 0.24341477597714564,
+        "energy_error_to": 0.20029302341871671,
+        "log_error_ratio": -0.1949854738679273,
+        "same_log_depth": true
+      },
+      {
+        "family": "chebyshev",
+        "k": 11,
+        "energy_error_from": 0.24261117406614893,
+        "energy_error_to": 0.20013853298838624,
+        "log_error_ratio": -0.19245026337054427,
+        "same_log_depth": true
+      },
+      {
+        "family": "chebyshev",
+        "k": 12,
+        "energy_error_from": 0.2403511743637637,
+        "energy_error_to": 0.20012310456479268,
+        "log_error_ratio": -0.18316838036935712,
+        "same_log_depth": true
+      },
+      {
+        "family": "chebyshev",
+        "k": 13,
+        "energy_error_from": 0.24015878652134104,
+        "energy_error_to": 0.20003973037943307,
+        "log_error_ratio": -0.18278431636330916,
+        "same_log_depth": true
+      },
+      {
+        "family": "chebyshev",
+        "k": 14,
+        "energy_error_from": 0.24011489023941546,
+        "energy_error_to": 0.20000342135784183,
+        "log_error_ratio": -0.1827830449372052,
+        "same_log_depth": true
+      },
+      {
+        "family": "chebyshev",
+        "k": 15,
+        "energy_error_from": 0.23899879243871916,
+        "energy_error_to": 0.19999398233015825,
+        "log_error_ratio": -0.1781712216149216,
+        "same_log_depth": true
+      },
+      {
+        "family": "chebyshev",
+        "k": 16,
+        "energy_error_from": 0.2376863588280373,
+        "energy_error_to": 0.19997532171544793,
+        "log_error_ratio": -0.1727580170208216,
+        "same_log_depth": true
+      },
+      {
+        "family": "real_fourier",
+        "k": 1,
+        "energy_error_from": 0.4123428260413145,
+        "energy_error_to": 0.3476767548391125,
+        "log_error_ratio": -0.17058192267974548,
+        "same_log_depth": true
+      },
+      {
+        "family": "real_fourier",
+        "k": 2,
+        "energy_error_from": 0.3935964975468101,
+        "energy_error_to": 0.33436885186442794,
+        "log_error_ratio": -0.163081536095662,
+        "same_log_depth": true
+      },
+      {
+        "family": "real_fourier",
+        "k": 3,
+        "energy_error_from": 0.3361688233829097,
+        "energy_error_to": 0.290246800047328,
+        "log_error_ratio": -0.14688188861975005,
+        "same_log_depth": true
+      },
+      {
+        "family": "real_fourier",
+        "k": 4,
+        "energy_error_from": 0.3299875905599465,
+        "energy_error_to": 0.28594917355640187,
+        "log_error_ratio": -0.1432409692007215,
+        "same_log_depth": true
+      },
+      {
+        "family": "real_fourier",
+        "k": 5,
+        "energy_error_from": 0.3078763117719471,
+        "energy_error_to": 0.2654889893688006,
+        "log_error_ratio": -0.14812474864256253,
+        "same_log_depth": true
+      },
+      {
+        "family": "real_fourier",
+        "k": 6,
+        "energy_error_from": 0.30356441613239793,
+        "energy_error_to": 0.2633086043053938,
+        "log_error_ratio": -0.14226708755492257,
+        "same_log_depth": true
+      },
+      {
+        "family": "real_fourier",
+        "k": 7,
+        "energy_error_from": 0.2891132638345558,
+        "energy_error_to": 0.24980693832524292,
+        "log_error_ratio": -0.1461301548886793,
+        "same_log_depth": true
+      },
+      {
+        "family": "real_fourier",
+        "k": 8,
+        "energy_error_from": 0.2879135150939456,
+        "energy_error_to": 0.24776604358759563,
+        "log_error_ratio": -0.150175211947432,
+        "same_log_depth": true
+      },
+      {
+        "family": "real_fourier",
+        "k": 9,
+        "energy_error_from": 0.28051885834297696,
+        "energy_error_to": 0.24004775901102127,
+        "log_error_ratio": -0.15580305444790277,
+        "same_log_depth": true
+      },
+      {
+        "family": "real_fourier",
+        "k": 10,
+        "energy_error_from": 0.2800978633201049,
+        "energy_error_to": 0.23822379673016217,
+        "log_error_ratio": -0.16192849972076484,
+        "same_log_depth": true
+      },
+      {
+        "family": "real_fourier",
+        "k": 11,
+        "energy_error_from": 0.2739971385706305,
+        "energy_error_to": 0.23366996194736603,
+        "log_error_ratio": -0.15920796240845592,
+        "same_log_depth": true
+      },
+      {
+        "family": "real_fourier",
+        "k": 12,
+        "energy_error_from": 0.2736744334292456,
+        "energy_error_to": 0.23312928261710195,
+        "log_error_ratio": -0.1603460400515857,
+        "same_log_depth": true
+      },
+      {
+        "family": "real_fourier",
+        "k": 13,
+        "energy_error_from": 0.26140431735429887,
+        "energy_error_to": 0.22944850340676104,
+        "log_error_ratio": -0.13038969903367859,
+        "same_log_depth": true
+      },
+      {
+        "family": "real_fourier",
+        "k": 14,
+        "energy_error_from": 0.25871221128685995,
+        "energy_error_to": 0.22872177755708134,
+        "log_error_ratio": -0.12320997083396268,
+        "same_log_depth": true
+      },
+      {
+        "family": "real_fourier",
+        "k": 15,
+        "energy_error_from": 0.2551761056248643,
+        "energy_error_to": 0.2235315427050426,
+        "log_error_ratio": -0.13240138232350107,
+        "same_log_depth": true
+      },
+      {
+        "family": "real_fourier",
+        "k": 16,
+        "energy_error_from": 0.25297782956011294,
+        "energy_error_to": 0.22295335855271814,
+        "log_error_ratio": -0.12633925957843228,
+        "same_log_depth": true
+      },
+      {
+        "family": "dct2",
+        "k": 1,
+        "energy_error_from": 0.4123428260413145,
+        "energy_error_to": 0.3476767548391125,
+        "log_error_ratio": -0.17058192267974548,
+        "same_log_depth": true
+      },
+      {
+        "family": "dct2",
+        "k": 2,
+        "energy_error_from": 0.28836680347095456,
+        "energy_error_to": 0.24408057517763718,
+        "log_error_ratio": -0.16673489601059077,
+        "same_log_depth": true
+      },
+      {
+        "family": "dct2",
+        "k": 3,
+        "energy_error_from": 0.2654220878971468,
+        "energy_error_to": 0.22641477779665364,
+        "log_error_ratio": -0.158952726215577,
+        "same_log_depth": true
+      },
+      {
+        "family": "dct2",
+        "k": 4,
+        "energy_error_from": 0.2568535996971087,
+        "energy_error_to": 0.21548699866247562,
+        "log_error_ratio": -0.17560569490722422,
+        "same_log_depth": true
+      },
+      {
+        "family": "dct2",
+        "k": 5,
+        "energy_error_from": 0.2514893484580524,
+        "energy_error_to": 0.2108441571193303,
+        "log_error_ratio": -0.17628136785625226,
+        "same_log_depth": true
+      },
+      {
+        "family": "dct2",
+        "k": 6,
+        "energy_error_from": 0.24863953346812992,
+        "energy_error_to": 0.2074527796411651,
+        "log_error_ratio": -0.1811004450639382,
+        "same_log_depth": true
+      },
+      {
+        "family": "dct2",
+        "k": 7,
+        "energy_error_from": 0.24583923517725859,
+        "energy_error_to": 0.20558968816745887,
+        "log_error_ratio": -0.17879542926272252,
+        "same_log_depth": true
+      },
+      {
+        "family": "dct2",
+        "k": 8,
+        "energy_error_from": 0.24545259218811152,
+        "energy_error_to": 0.20483227109861282,
+        "log_error_ratio": -0.18091236693463553,
+        "same_log_depth": true
+      },
+      {
+        "family": "dct2",
+        "k": 9,
+        "energy_error_from": 0.24509968812055405,
+        "energy_error_to": 0.20321373028869677,
+        "log_error_ratio": -0.18740673433535227,
+        "same_log_depth": true
+      },
+      {
+        "family": "dct2",
+        "k": 10,
+        "energy_error_from": 0.24448367998642714,
+        "energy_error_to": 0.20290397415193903,
+        "log_error_ratio": -0.18641572477362933,
+        "same_log_depth": true
+      },
+      {
+        "family": "dct2",
+        "k": 11,
+        "energy_error_from": 0.24448245063599894,
+        "energy_error_to": 0.20152226881553398,
+        "log_error_ratio": -0.19324363930503652,
+        "same_log_depth": true
+      },
+      {
+        "family": "dct2",
+        "k": 12,
+        "energy_error_from": 0.24315251308388441,
+        "energy_error_to": 0.20117169791409573,
+        "log_error_ratio": -0.1895301104252185,
+        "same_log_depth": true
+      },
+      {
+        "family": "dct2",
+        "k": 13,
+        "energy_error_from": 0.24291257625796328,
+        "energy_error_to": 0.2009396224774356,
+        "log_error_ratio": -0.1896971328727335,
+        "same_log_depth": true
+      },
+      {
+        "family": "dct2",
+        "k": 14,
+        "energy_error_from": 0.2426106455119609,
+        "energy_error_to": 0.20037024297230863,
+        "log_error_ratio": -0.19129100644726105,
+        "same_log_depth": true
+      },
+      {
+        "family": "dct2",
+        "k": 15,
+        "energy_error_from": 0.24171124881110373,
+        "energy_error_to": 0.20013552139006235,
+        "log_error_ratio": -0.18874908298525672,
+        "same_log_depth": true
+      },
+      {
+        "family": "dct2",
+        "k": 16,
+        "energy_error_from": 0.24147247079606227,
+        "energy_error_to": 0.2000912862822208,
+        "log_error_ratio": -0.1879817802060828,
+        "same_log_depth": true
+      },
+      {
+        "family": "walsh",
+        "k": 1,
+        "energy_error_from": 0.4123428260413145,
+        "energy_error_to": 0.3476767548391125,
+        "log_error_ratio": -0.17058192267974548,
+        "same_log_depth": true
+      },
+      {
+        "family": "walsh",
+        "k": 2,
+        "energy_error_from": 0.32638326452924993,
+        "energy_error_to": 0.27633309509008713,
+        "log_error_ratio": -0.16646534457922413,
+        "same_log_depth": true
+      },
+      {
+        "family": "walsh",
+        "k": 3,
+        "energy_error_from": 0.31241970431492444,
+        "energy_error_to": 0.26423137594219936,
+        "log_error_ratio": -0.16752234663336973,
+        "same_log_depth": true
+      },
+      {
+        "family": "walsh",
+        "k": 4,
+        "energy_error_from": 0.2735752505299708,
+        "energy_error_to": 0.2353578385318238,
+        "log_error_ratio": -0.15046964992484702,
+        "same_log_depth": true
+      },
+      {
+        "family": "walsh",
+        "k": 5,
+        "energy_error_from": 0.264888153297922,
+        "energy_error_to": 0.23272364848848381,
+        "log_error_ratio": -0.1294559822129111,
+        "same_log_depth": true
+      },
+      {
+        "family": "walsh",
+        "k": 6,
+        "energy_error_from": 0.2640848947577264,
+        "energy_error_to": 0.22922295057316977,
+        "log_error_ratio": -0.14157550928705676,
+        "same_log_depth": true
+      },
+      {
+        "family": "walsh",
+        "k": 7,
+        "energy_error_from": 0.2557316246683935,
+        "energy_error_to": 0.2251293506691796,
+        "log_error_ratio": -0.12745342456613118,
+        "same_log_depth": true
+      },
+      {
+        "family": "walsh",
+        "k": 8,
+        "energy_error_from": 0.24820877670087874,
+        "energy_error_to": 0.21147671383909428,
+        "log_error_ratio": -0.1601553411776293,
+        "same_log_depth": true
+      },
+      {
+        "family": "walsh",
+        "k": 9,
+        "energy_error_from": 0.24820873299857288,
+        "energy_error_to": 0.20930805796862773,
+        "log_error_ratio": -0.17046292915809547,
+        "same_log_depth": true
+      },
+      {
+        "family": "walsh",
+        "k": 10,
+        "energy_error_from": 0.2480280982693788,
+        "energy_error_to": 0.20788787969598982,
+        "log_error_ratio": -0.17654314477644006,
+        "same_log_depth": true
+      },
+      {
+        "family": "walsh",
+        "k": 11,
+        "energy_error_from": 0.24547156664779415,
+        "energy_error_to": 0.20670863495210384,
+        "log_error_ratio": -0.17187088128836048,
+        "same_log_depth": true
+      },
+      {
+        "family": "walsh",
+        "k": 12,
+        "energy_error_from": 0.2422164576644505,
+        "energy_error_to": 0.20663083799070917,
+        "log_error_ratio": -0.15889796975015047,
+        "same_log_depth": true
+      },
+      {
+        "family": "walsh",
+        "k": 13,
+        "energy_error_from": 0.24108289438147829,
+        "energy_error_to": 0.20364558433071203,
+        "log_error_ratio": -0.16875968321800716,
+        "same_log_depth": true
+      },
+      {
+        "family": "walsh",
+        "k": 14,
+        "energy_error_from": 0.23652342113528765,
+        "energy_error_to": 0.20288710266254487,
+        "log_error_ratio": -0.15339755549655032,
+        "same_log_depth": true
+      },
+      {
+        "family": "walsh",
+        "k": 15,
+        "energy_error_from": 0.23314341310989833,
+        "energy_error_to": 0.2021911854558754,
+        "log_error_ratio": -0.14244005868776255,
+        "same_log_depth": true
+      },
+      {
+        "family": "walsh",
+        "k": 16,
+        "energy_error_from": 0.2279008399451328,
+        "energy_error_to": 0.19959156777063983,
+        "log_error_ratio": -0.13263750448429823,
+        "same_log_depth": true
+      },
+      {
+        "family": "haar",
+        "k": 1,
+        "energy_error_from": 0.4123428260413145,
+        "energy_error_to": 0.3476767548391125,
+        "log_error_ratio": -0.17058192267974548,
+        "same_log_depth": true
+      },
+      {
+        "family": "haar",
+        "k": 2,
+        "energy_error_from": 0.32638326452924993,
+        "energy_error_to": 0.27633309509008713,
+        "log_error_ratio": -0.16646534457922413,
+        "same_log_depth": true
+      },
+      {
+        "family": "haar",
+        "k": 3,
+        "energy_error_from": 0.2764696080743874,
+        "energy_error_to": 0.23698632472798528,
+        "log_error_ratio": -0.15409846047214626,
+        "same_log_depth": true
+      },
+      {
+        "family": "haar",
+        "k": 4,
+        "energy_error_from": 0.27357525052997084,
+        "energy_error_to": 0.23535783853182374,
+        "log_error_ratio": -0.15046964992484746,
+        "same_log_depth": true
+      },
+      {
+        "family": "haar",
+        "k": 5,
+        "energy_error_from": 0.25125330179865263,
+        "energy_error_to": 0.21406185115140394,
+        "log_error_ratio": -0.16019660343969,
+        "same_log_depth": true
+      },
+      {
+        "family": "haar",
+        "k": 6,
+        "energy_error_from": 0.2505163236279483,
+        "energy_error_to": 0.21287579570329437,
+        "log_error_ratio": -0.1628152057195711,
+        "same_log_depth": true
+      },
+      {
+        "family": "haar",
+        "k": 7,
+        "energy_error_from": 0.24957223733351291,
+        "energy_error_to": 0.21238206843439725,
+        "log_error_ratio": -0.16136153944010467,
+        "same_log_depth": true
+      },
+      {
+        "family": "haar",
+        "k": 8,
+        "energy_error_from": 0.24820877670087874,
+        "energy_error_to": 0.21147671383909428,
+        "log_error_ratio": -0.1601553411776293,
+        "same_log_depth": true
+      },
+      {
+        "family": "haar",
+        "k": 9,
+        "energy_error_from": 0.23821098127893772,
+        "energy_error_to": 0.20247513075739831,
+        "log_error_ratio": -0.1625396890155173,
+        "same_log_depth": true
+      },
+      {
+        "family": "haar",
+        "k": 10,
+        "energy_error_from": 0.2380155320108154,
+        "energy_error_to": 0.2021844687284465,
+        "log_error_ratio": -0.16315543988753567,
+        "same_log_depth": true
+      },
+      {
+        "family": "haar",
+        "k": 11,
+        "energy_error_from": 0.2380155320108154,
+        "energy_error_to": 0.2018127628918978,
+        "log_error_ratio": -0.16499558091991107,
+        "same_log_depth": true
+      },
+      {
+        "family": "haar",
+        "k": 12,
+        "energy_error_from": 0.23343094158126282,
+        "energy_error_to": 0.2012772152806157,
+        "log_error_ratio": -0.14820314160220205,
+        "same_log_depth": true
+      },
+      {
+        "family": "haar",
+        "k": 13,
+        "energy_error_from": 0.2322706551413583,
+        "energy_error_to": 0.20123929261122317,
+        "log_error_ratio": -0.14340859821912977,
+        "same_log_depth": true
+      },
+      {
+        "family": "haar",
+        "k": 14,
+        "energy_error_from": 0.23143269908871855,
+        "energy_error_to": 0.20030169589345195,
+        "log_error_ratio": -0.14446440517756276,
+        "same_log_depth": true
+      },
+      {
+        "family": "haar",
+        "k": 15,
+        "energy_error_from": 0.23026234377285879,
+        "energy_error_to": 0.19998709037813225,
+        "log_error_ratio": -0.14096646764863174,
+        "same_log_depth": true
+      },
+      {
+        "family": "haar",
+        "k": 16,
+        "energy_error_from": 0.2279008399451328,
+        "energy_error_to": 0.19959156777063983,
+        "log_error_ratio": -0.13263750448429823,
+        "same_log_depth": true
+      },
+      {
+        "family": "hermite",
+        "k": 1,
+        "energy_error_from": 0.39328833252926293,
+        "energy_error_to": 0.33395795473844825,
+        "log_error_ratio": -0.1635279123864838,
+        "same_log_depth": true
+      },
+      {
+        "family": "hermite",
+        "k": 2,
+        "energy_error_from": 0.2618418182573258,
+        "energy_error_to": 0.225370670229128,
+        "log_error_ratio": -0.1499941043911226,
+        "same_log_depth": true
+      },
+      {
+        "family": "hermite",
+        "k": 3,
+        "energy_error_from": 0.26158741993615425,
+        "energy_error_to": 0.22260236657292326,
+        "log_error_ratio": -0.16138145920813285,
+        "same_log_depth": true
+      },
+      {
+        "family": "hermite",
+        "k": 4,
+        "energy_error_from": 0.24873877553201773,
+        "energy_error_to": 0.20617080899135873,
+        "log_error_ratio": -0.18769825645210814,
+        "same_log_depth": true
+      },
+      {
+        "family": "hermite",
+        "k": 5,
+        "energy_error_from": 0.24553962748932837,
+        "energy_error_to": 0.20279001808324568,
+        "log_error_ratio": -0.19128729963480828,
+        "same_log_depth": true
+      },
+      {
+        "family": "hermite",
+        "k": 6,
+        "energy_error_from": 0.24501402442638598,
+        "energy_error_to": 0.2016274768380319,
+        "log_error_ratio": -0.19489363071361576,
+        "same_log_depth": true
+      },
+      {
+        "family": "hermite",
+        "k": 7,
+        "energy_error_from": 0.24466107181385377,
+        "energy_error_to": 0.20051880007384074,
+        "log_error_ratio": -0.1989658641339278,
+        "same_log_depth": true
+      },
+      {
+        "family": "hermite",
+        "k": 8,
+        "energy_error_from": 0.24435084526979478,
+        "energy_error_to": 0.20051354561070436,
+        "log_error_ratio": -0.19772327934836031,
+        "same_log_depth": true
+      },
+      {
+        "family": "hermite",
+        "k": 9,
+        "energy_error_from": 0.2443434364938071,
+        "energy_error_to": 0.20028555455935892,
+        "log_error_ratio": -0.19883064122369687,
+        "same_log_depth": true
+      },
+      {
+        "family": "hermite",
+        "k": 10,
+        "energy_error_from": 0.2437261957287967,
+        "energy_error_to": 0.20025407065082976,
+        "log_error_ratio": -0.1964585329743196,
+        "same_log_depth": true
+      },
+      {
+        "family": "hermite",
+        "k": 11,
+        "energy_error_from": 0.24305618185125916,
+        "energy_error_to": 0.20016128566748287,
+        "log_error_ratio": -0.19416914775486882,
+        "same_log_depth": true
+      },
+      {
+        "family": "hermite",
+        "k": 12,
+        "energy_error_from": 0.24061416515419515,
+        "energy_error_to": 0.2001553692808248,
+        "log_error_ratio": -0.18410076473446835,
+        "same_log_depth": true
+      },
+      {
+        "family": "hermite",
+        "k": 13,
+        "energy_error_from": 0.2401767951104928,
+        "energy_error_to": 0.20005178158958445,
+        "log_error_ratio": -0.18279905745992298,
+        "same_log_depth": true
+      },
+      {
+        "family": "hermite",
+        "k": 14,
+        "energy_error_from": 0.2398897721168136,
+        "energy_error_to": 0.2000037760478251,
+        "log_error_ratio": -0.18184328838377684,
+        "same_log_depth": true
+      },
+      {
+        "family": "hermite",
+        "k": 15,
+        "energy_error_from": 0.2392644581899039,
+        "energy_error_to": 0.19999715004096344,
+        "log_error_ratio": -0.1792663431616046,
+        "same_log_depth": true
+      },
+      {
+        "family": "hermite",
+        "k": 16,
+        "energy_error_from": 0.2381793698256262,
+        "energy_error_to": 0.19998429112382976,
+        "log_error_ratio": -0.17478522546346698,
+        "same_log_depth": true
+      },
+      {
+        "family": "cubic_spline",
+        "k": 4,
+        "energy_error_from": 0.24726426708216873,
+        "energy_error_to": 0.20464665777474275,
+        "log_error_ratio": -0.18917280051612573,
+        "same_log_depth": true
+      },
+      {
+        "family": "cubic_spline",
+        "k": 5,
+        "energy_error_from": 0.24515274402337525,
+        "energy_error_to": 0.20192871776754553,
+        "log_error_ratio": -0.19396670849230468,
+        "same_log_depth": true
+      },
+      {
+        "family": "cubic_spline",
+        "k": 6,
+        "energy_error_from": 0.24484774076189306,
+        "energy_error_to": 0.2008595425026991,
+        "log_error_ratio": -0.19803068080635522,
+        "same_log_depth": true
+      },
+      {
+        "family": "cubic_spline",
+        "k": 7,
+        "energy_error_from": 0.2447211224768099,
+        "energy_error_to": 0.20061028277264978,
+        "log_error_ratio": -0.19875515231508079,
+        "same_log_depth": true
+      },
+      {
+        "family": "cubic_spline",
+        "k": 8,
+        "energy_error_from": 0.24442180998496177,
+        "energy_error_to": 0.20060880944768666,
+        "log_error_ratio": -0.19753867215135723,
+        "same_log_depth": true
+      },
+      {
+        "family": "cubic_spline",
+        "k": 9,
+        "energy_error_from": 0.24442045808956042,
+        "energy_error_to": 0.20040909896722284,
+        "log_error_ratio": -0.19852915899022827,
+        "same_log_depth": true
+      },
+      {
+        "family": "cubic_spline",
+        "k": 10,
+        "energy_error_from": 0.24430912314252703,
+        "energy_error_to": 0.20024359956070592,
+        "log_error_ratio": -0.1988996983860436,
+        "same_log_depth": true
+      },
+      {
+        "family": "cubic_spline",
+        "k": 11,
+        "energy_error_from": 0.24407723099718262,
+        "energy_error_to": 0.20023138973250407,
+        "log_error_ratio": -0.19801104923020962,
+        "same_log_depth": true
+      },
+      {
+        "family": "cubic_spline",
+        "k": 12,
+        "energy_error_from": 0.24406130202811285,
+        "energy_error_to": 0.20022050660263238,
+        "log_error_ratio": -0.19800013934035476,
+        "same_log_depth": true
+      },
+      {
+        "family": "cubic_spline",
+        "k": 13,
+        "energy_error_from": 0.24383799633215805,
+        "energy_error_to": 0.200079330417466,
+        "log_error_ratio": -0.1977901153330568,
+        "same_log_depth": true
+      },
+      {
+        "family": "cubic_spline",
+        "k": 14,
+        "energy_error_from": 0.2434995949641339,
+        "energy_error_to": 0.20007522767812339,
+        "log_error_ratio": -0.19642184491327108,
+        "same_log_depth": true
+      },
+      {
+        "family": "cubic_spline",
+        "k": 15,
+        "energy_error_from": 0.2411817106279763,
+        "energy_error_to": 0.1999315672856941,
+        "log_error_ratio": -0.1875754909690075,
+        "same_log_depth": true
+      },
+      {
+        "family": "cubic_spline",
+        "k": 16,
+        "energy_error_from": 0.24109793966311552,
+        "energy_error_to": 0.19981625293062513,
+        "log_error_ratio": -0.1878050306756167,
+        "same_log_depth": true
+      }
+    ]
+  },
+  {
+    "sequence_id": "A000003",
+    "from_N": 8,
+    "to_N": 128,
+    "coverage": "complete",
+    "log_depth_from": 1,
+    "log_depth_to": 1,
+    "direction_from": "mixed",
+    "direction_to": "mixed",
+    "evaluation_type": "native_window_reconstruction",
+    "error_changes": [
+      {
+        "family": "chebyshev",
+        "k": 1,
+        "energy_error_from": 0.7905694150420948,
+        "energy_error_to": 0.3476767548391125,
+        "log_error_ratio": -0.8214802816524394,
+        "same_log_depth": true
+      },
+      {
+        "family": "chebyshev",
+        "k": 2,
+        "energy_error_from": 0.62041972479978,
+        "energy_error_to": 0.23561294917252332,
+        "log_error_ratio": -0.968205811679137,
+        "same_log_depth": true
+      },
+      {
+        "family": "real_fourier",
+        "k": 1,
+        "energy_error_from": 0.7905694150420948,
+        "energy_error_to": 0.3476767548391125,
+        "log_error_ratio": -0.8214802816524394,
+        "same_log_depth": true
+      },
+      {
+        "family": "real_fourier",
+        "k": 2,
+        "energy_error_from": 0.7359800721939873,
+        "energy_error_to": 0.33436885186442794,
+        "log_error_ratio": -0.788958312005209,
+        "same_log_depth": true
+      },
+      {
+        "family": "dct2",
+        "k": 1,
+        "energy_error_from": 0.7905694150420948,
+        "energy_error_to": 0.3476767548391125,
+        "log_error_ratio": -0.8214802816524394,
+        "same_log_depth": true
+      },
+      {
+        "family": "dct2",
+        "k": 2,
+        "energy_error_from": 0.6125149874996991,
+        "energy_error_to": 0.24408057517763718,
+        "log_error_ratio": -0.9200750145883665,
+        "same_log_depth": true
+      },
+      {
+        "family": "walsh",
+        "k": 1,
+        "energy_error_from": 0.7905694150420948,
+        "energy_error_to": 0.3476767548391125,
+        "log_error_ratio": -0.8214802816524394,
+        "same_log_depth": true
+      },
+      {
+        "family": "walsh",
+        "k": 2,
+        "energy_error_from": 0.5,
+        "energy_error_to": 0.27633309509008713,
+        "log_error_ratio": -0.5930010941142908,
+        "same_log_depth": true
+      },
+      {
+        "family": "haar",
+        "k": 1,
+        "energy_error_from": 0.7905694150420948,
+        "energy_error_to": 0.3476767548391125,
+        "log_error_ratio": -0.8214802816524394,
+        "same_log_depth": true
+      },
+      {
+        "family": "haar",
+        "k": 2,
+        "energy_error_from": 0.5,
+        "energy_error_to": 0.27633309509008713,
+        "log_error_ratio": -0.5930010941142908,
+        "same_log_depth": true
+      },
+      {
+        "family": "hermite",
+        "k": 1,
+        "energy_error_from": 0.7891404827362396,
+        "energy_error_to": 0.33395795473844825,
+        "log_error_ratio": -0.8599292555907585,
+        "same_log_depth": true
+      },
+      {
+        "family": "hermite",
+        "k": 2,
+        "energy_error_from": 0.606235201826434,
+        "energy_error_to": 0.225370670229128,
+        "log_error_ratio": -0.9895215626634665,
+        "same_log_depth": true
+      }
+    ]
+  }
+]
