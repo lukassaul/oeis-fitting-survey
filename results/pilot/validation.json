@@ -2,7 +2,7 @@
   "protocol": "1.0.0-pilot",
   "status": "computational_pilot_passed",
   "next_stage": "bounded_100_sequence_engineering_survey",
-  "unit_tests_passed": 11,
+  "unit_tests_passed": 18,
   "oeis_counts": {
     "windows": 12,
     "native_ok": 849,
@@ -40,11 +40,30 @@
   "implementation_sha256": {
     "src/oeis_fp/pilot.py": "e174b3f023e3ce5fe304296925e370cef58f7ae6439dd1e9851c4d957a34c655",
     "src/oeis_fp/smoke.py": "c06a70e1ac97a6d64002764fde61047347f44306a80d8735bc9141363ec136dc",
-    "scripts/finish_pilot.py": "f887ec1b849820d5a7f5489cbefab2ab113349e8d8d2d030d3a59be1280394de",
+    "scripts/finish_pilot.py": "bdee6e7e9da883c2baa666f6dd31ddf1f4ac252c4b2b367db5cb601debf33bfc",
     "tests/test_pilot.py": "bd9d3750884715271916287c08138bdb303f5dade3588e9e965d57a48139406f",
-    "protocol/pilot.json": "8b88c5372c936d5be0a589d6eb5a3f69ce6526bb7710c6dfb3ac69d2346ece2d"
+    "protocol/pilot.json": "8b88c5372c936d5be0a589d6eb5a3f69ce6526bb7710c6dfb3ac69d2346ece2d",
+    "src/oeis_fp/compact.py": "9639685ba64c6f2a32189fa1151a8b2c24364c057c5100e3d698ceded1c8a591",
+    "tests/test_compact.py": "3bf9df94dfad07a2595b0d3b82a5e446a30523a9b588869e7d53b1671862e5af",
+    "protocol/compact.json": "3ef4bb4d61592de11c2fd2e0b9859443dc8e76caca40255e88a67c698d8d9c75"
   },
-  "elapsed_seconds": 9.401432433000082,
+  "compact_storage": {
+    "status": "passed",
+    "unit_tests": 18,
+    "record_bytes": 308,
+    "header_bytes": 80,
+    "pilot_data_bytes": 1004,
+    "pilot_series": 3,
+    "direct_vs_detailed_record_equivalence": 21,
+    "sparse_exceptions": 0,
+    "float32_errors": "checked against float64; tie masks and margins computed before quantization",
+    "catalog_sha256": "29cd19eeadeef8085b370bf1622c81d096d8b69981958cb20a5e79b8d9b96e0a",
+    "protocol_sha256": "7ad370010f105d3ef6b947620faa21a9bcf2a0df210a0c5d391a5c13c4242ef6",
+    "source_snapshot_sha256": "e0e7f5b6ddcbb6a526ca5acb237bb123aef75dd0b61cae0a71e8001ba00e7863",
+    "production_storage": "native small/large-k descriptors only; verbose fixtures opt-in",
+    "bytes_at_400000_series": 123200080
+  },
+  "elapsed_seconds": 17.982947418000094,
   "acceptance": {
     "fixed_budget_curves": true,
     "expanding_budget_curves": true,

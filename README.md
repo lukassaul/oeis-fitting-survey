@@ -2,6 +2,16 @@
 
 Private computational survey of OEIS reconstruction profiles, independent of the analytic-continuation survey. The computational pilot passed under frozen protocol `1.0.0-pilot`; see [the pilot report](reports/pilot-completion.md) and [machine-readable validation](results/pilot/validation.json).
 
+## Compact production output
+
+The default production record is **308 bytes per sequence**: tied winners, both selected budgets' seven-family error vectors, winner margins, direction/growth codes, preprocessing and quality flags. That is about **123 MB for 400,000 sequences**, plus one shared manifest and rare scaling exceptions. See [the compact format](reports/compact-storage.md).
+
+```bash
+PYTHONPATH=src python -m oeis_fp.compact --input results/first-three.json --output results/compact/first-three
+```
+
+This fast path computes only k=2 and min(16, floor(N/4)), reusing identical budgets at N=8. It does not save coefficients, intermediate-budget or controlled-mode fits, perturbation runs, raw term arrays or repeated error curves. Existing detailed pilot data are historical validation fixtures. Protocol, source and implementation references are saved once in the shared manifest.
+
 ## Reproduce the pilot offline
 
 ```bash
@@ -10,7 +20,7 @@ PYTHONPATH=src python scripts/validate_smoke.py
 PYTHONPATH=src python scripts/finish_pilot.py
 ```
 
-The pilot uses captured source records for A000001, A000002 and A000003 plus 18 deterministic synthetic tracks. Windows are 8, 32, 64 and 128 terms. It records compression/scaling characteristics, family fits at every supported coefficient budget, fixed-budget and expanding-budget error curves, controlled-depth/coordinate comparisons, perturbation sensitivity and occupancy histograms. No network access is needed for replay.
+The pilot uses captured source records for A000001, A000002 and A000003 plus 18 deterministic synthetic tracks. Windows are 8, 32, 64 and 128 terms. Calibration computes compression/scaling characteristics, family fits at every supported coefficient budget, fixed-budget and expanding-budget error curves, controlled-depth/coordinate comparisons, perturbation sensitivity and occupancy histograms. It exports compact records by default; pass `--keep-detailed` to regenerate verbose per-sequence fixtures. No network access is needed for replay.
 
 Optional figures: install Matplotlib and run `python scripts/plot_pilot.py`.
 

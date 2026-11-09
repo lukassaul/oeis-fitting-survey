@@ -1,5 +1,6 @@
 """Run frozen offline computational pilot; no corpus fetches or schedules."""
 import collections
+import argparse
 import hashlib
 import importlib.util
 import json
@@ -9,7 +10,8 @@ import sys
 import time
 
 import numpy as np
-from oeis_fp.pilot import VERSION, FAMILIES, MODES, WINDOWS, ERROR_EDGES, analyze, occupancy
+from oeis_fp.compact import from_analysis, from_source, write_catalog, read_catalog, SPEC
+from oeis_fp.pilot import integer_text, VERSION, FAMILIES, MODES, WINDOWS, ERROR_EDGES, analyze, occupancy
 from validate_smoke import synthetic_tracks, stable_view
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -24,7 +26,7 @@ def save(path, value):
 
 def run_tests():
     count = 0
-    for filename in ('test_smoke.py', 'test_pilot.py'):
+    for filename in ('test_smoke.py', 'test_pilot.py', 'test_compact.py'):
         spec = importlib.util.spec_from_file_location(filename[:-3], ROOT/'tests'/filename)
         module = importlib.util.module_from_spec(spec)
         spec.loader.exec_module(module)
@@ -86,6 +88,10 @@ def checks(records):
 
 
 def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--keep-detailed', action='store_true',
+                        help='Also regenerate verbose per-sequence calibration JSON fixtures')
+    args = parser.parse_args()
     started = time.perf_counter()
     test_count = run_tests()
     input_path = ROOT/'results/first-three.json'
@@ -107,9 +113,32 @@ def main():
         replay = analyze(src['sequence_id'], list(map(int, src['terms'][:128])), src['terms'][:128], src['first_index'])
         assert {k: v for k, v in first.items() if k != 'provenance'} == replay
     assert synthetic == [analyze(name, values) for name, values, _ in synthetic_tracks()]
-    for r in oeis:
-        save(ROOT/f'results/pilot/{r["sequence_id"]}.json', r)
-    save(ROOT/'results/pilot/synthetic.json', [stripped(r) for r in synthetic])
+    sources = [item['source'] for item in stored['records']]
+    meta = write_catalog(sources, ROOT/'results/compact/first-three',
+                         source_reference='results/first-three.json (historical calibration snapshot)')
+    packed, exceptions, _ = read_catalog(ROOT/'results/compact/first-three')
+    for row, detailed in zip(packed, oeis):
+        expected, extra = from_analysis(detailed)
+        assert row.tobytes() == expected.tobytes() and not extra
+    for i, ((name, values, _), detailed) in enumerate(zip(synthetic_tracks(), synthetic), 1):
+        source = {'sequence_id': i, 'first_index': 0, 'terms': [integer_text(v) for v in values]}
+        direct, extra = from_source(source)
+        expected, expected_extra = from_analysis({**detailed, 'sequence_id': i})
+        assert direct.tobytes() == expected.tobytes() and extra == expected_extra, name
+    compact_validation = {'status': 'passed', 'unit_tests': test_count,
+        'record_bytes': meta['record_bytes'], 'header_bytes': 80,
+        'pilot_data_bytes': meta['catalog_bytes'], 'pilot_series': 3,
+        'direct_vs_detailed_record_equivalence': 21, 'sparse_exceptions': len(exceptions),
+        'float32_errors': 'checked against float64; tie masks and margins computed before quantization',
+        'catalog_sha256': meta['catalog_sha256'], 'protocol_sha256': meta['protocol_sha256'],
+        'source_snapshot_sha256': meta['source_snapshot_sha256'],
+        'production_storage': 'native small/large-k descriptors only; verbose fixtures opt-in',
+        'bytes_at_400000_series': 80+400000*meta['record_bytes']}
+    save(ROOT/'results/compact/validation.json', compact_validation)
+    if args.keep_detailed:
+        for r in oeis:
+            save(ROOT/f'results/pilot/{r["sequence_id"]}.json', r)
+        save(ROOT/'results/pilot/synthetic.json', [stripped(r) for r in synthetic])
     save(ROOT/'results/pilot/occupancy.json', {'oeis': occupancy(oeis), 'synthetic': occupancy(synthetic)})
     report = {'protocol': VERSION, 'status': 'computational_pilot_passed',
         'next_stage': 'bounded_100_sequence_engineering_survey',
@@ -119,7 +148,8 @@ def main():
         'offline_replay': 'exact', 'input_sha256': hashlib.sha256(json.dumps(stable_view(stored), sort_keys=True, separators=(',', ':')).encode()).hexdigest(),
         'input_hash_definition': 'canonical sorted compact JSON of captured smoke output excluding runtime_ns',
         'implementation_sha256': {p: hashlib.sha256((ROOT/p).read_bytes()).hexdigest()
-            for p in ('src/oeis_fp/pilot.py', 'src/oeis_fp/smoke.py', 'scripts/finish_pilot.py', 'tests/test_pilot.py', 'protocol/pilot.json')},
+            for p in ('src/oeis_fp/pilot.py', 'src/oeis_fp/smoke.py', 'scripts/finish_pilot.py', 'tests/test_pilot.py', 'protocol/pilot.json', 'src/oeis_fp/compact.py', 'tests/test_compact.py', 'protocol/compact.json')},
+        'compact_storage': compact_validation,
         'elapsed_seconds': time.perf_counter()-started,
         'acceptance': {'fixed_budget_curves': True, 'expanding_budget_curves': True,
             'compression_scaling_records': True, 'controlled_depth_and_coordinates': True,
@@ -175,6 +205,14 @@ A slope below zero indicates decreasing relative error over this interval; a pos
 
 The pilot checked {oc['native_ok']} OEIS and {sc['native_ok']} synthetic supported fits in each of three coordinate/depth modes. It audited eligible nested-fit residual monotonicity, histogram conservation, equality of all modes at the reference window, and deterministic replay. There were {oc['perturbation_cases']+sc['perturbation_cases']} perturbation cases; maximum absolute family energy-error change was {max(os,ss):.3g}, within the frozen numerical bound. The tied winner sets overlap in all {oc['winner_overlap']} OEIS perturbation cases. Synthetic winner sets overlap in {sc.get('winner_overlap', 0)} cases, with {sc.get('winner_set_changed', 0)} disjoint switches. Another {sc.get('winner_undefined', 0)} synthetic cases have undefined energy normalization and are excluded from winner comparisons. Conditioning exclusions are retained in machine-readable results rather than treated as failures.
 
+## Compact production storage
+
+The accepted production record uses **308 bytes per sequence**. The three OEIS sequences occupy **1,004 bytes** including the shared 80-byte header, with no scaling exceptions. A shared JSON manifest describes basis numbering, field offsets, protocol and source hashes. Four-window arrays retain small/large winner masks, direction and growth codes, log depths, scaling codes, numerical/availability flags, all seven family errors at both budgets, and winner margins. Winning errors and error curves are derived without duplicating measurements. Nonidentity scaling and unusually deep log counts use sparse, 25-byte exception rows.
+
+{test_count} unit tests pass, and all 21 OEIS/synthetic descriptor records agree byte-for-byte with exports from the detailed calibration calculations. At 400,000 sequences the fixed records and header occupy **123.2 MB**, before the shared manifest and rare exceptions. The fast production path computes only k=2 and min(16, floor(N/4)); it does not generate intermediate-budget, controlled-mode or perturbation archives.
+
+Full diagnostic calculations remain part of pilot validation. Their verbose per-sequence dumps are regenerated only with `--keep-detailed`. The existing detailed files and captured sources are historical calibration fixtures. Growth code 0 remains unresolved; code 1 is used only for exact constants.
+
 ## Scope of readiness
 
 The computational pilot is complete and supports an engineering run on 100 sequences. Before interpreting population deficits or gaps, ingest complete OEIS metadata, group related families, examine coverage/selection effects and freeze a statistical null/comparison design. Growth taxonomy, held-out prediction and extrapolation remain outside this reconstruction pilot. These results do not establish mathematical importance or any OEIS distributional gap.
@@ -186,7 +224,7 @@ PYTHONPATH=src python scripts/validate_smoke.py
 PYTHONPATH=src python scripts/finish_pilot.py
 ```
 
-NumPy and SciPy are the only required numerical dependencies. Optional figure regeneration: `python scripts/plot_pilot.py` with Matplotlib installed. Frozen conventions are also recorded in `protocol/pilot.json`. Results live in `results/pilot/`; each OEIS accession has complete family fits and curves. Synthetic output retains descriptors, best-family curves and perturbation records; the deterministic generator and checks reproduce all family fits. Validation retains source/implementation checksums. Timing fields are observational and are excluded from deterministic scientific results.
+NumPy and SciPy are the only required numerical dependencies. Production export: `PYTHONPATH=src python -m oeis_fp.compact`. See `reports/compact-storage.md` for the binary layout and reader. Optional figure regeneration: `python scripts/plot_pilot.py` with Matplotlib installed. Frozen conventions are also recorded in `protocol/pilot.json`. Current production descriptors live in `results/compact/`. Historical detailed calibration fixtures live in `results/pilot/`; use `--keep-detailed` to regenerate them. The deterministic generator and checks reproduce all family fits without retaining those dumps by default. Validation retains source/implementation checksums. Timing fields are observational and are excluded from deterministic scientific results.
 '''
     (ROOT/'reports/pilot-completion.md').write_text(text)
     print(json.dumps({k: report[k] for k in ('status', 'unit_tests_passed', 'oeis_counts', 'synthetic_counts', 'max_perturbation_energy_error_change', 'elapsed_seconds')}, indent=2))
