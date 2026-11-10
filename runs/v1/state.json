@@ -2,242 +2,1088 @@
   "schema_version": 1,
   "run_id": "oeis-fitting-v1",
   "plan_sha256": "1d67b2d441089ea5dc9c1de1823db05f0100c86c00063303fff9d4b13b2a9d3a",
-  "cursor": 100,
-  "emitted_records": 100,
-  "retry_queue": {},
-  "checkpoint": 1,
+  "cursor": 1100,
+  "emitted_records": 891,
+  "retry_queue": {
+    "805": {
+      "attempts": 0,
+      "reason": "deadline_deferred"
+    },
+    "806": {
+      "attempts": 0,
+      "reason": "deadline_deferred"
+    },
+    "807": {
+      "attempts": 0,
+      "reason": "deadline_deferred"
+    },
+    "808": {
+      "attempts": 0,
+      "reason": "deadline_deferred"
+    },
+    "809": {
+      "attempts": 0,
+      "reason": "deadline_deferred"
+    },
+    "812": {
+      "attempts": 0,
+      "reason": "deadline_deferred"
+    },
+    "815": {
+      "attempts": 0,
+      "reason": "deadline_deferred"
+    },
+    "818": {
+      "attempts": 0,
+      "reason": "deadline_deferred"
+    },
+    "821": {
+      "attempts": 0,
+      "reason": "deadline_deferred"
+    },
+    "824": {
+      "attempts": 0,
+      "reason": "deadline_deferred"
+    },
+    "827": {
+      "attempts": 0,
+      "reason": "deadline_deferred"
+    },
+    "830": {
+      "attempts": 0,
+      "reason": "deadline_deferred"
+    },
+    "833": {
+      "attempts": 0,
+      "reason": "deadline_deferred"
+    },
+    "836": {
+      "attempts": 0,
+      "reason": "deadline_deferred"
+    },
+    "845": {
+      "attempts": 0,
+      "reason": "deadline_deferred"
+    },
+    "848": {
+      "attempts": 0,
+      "reason": "deadline_deferred"
+    },
+    "851": {
+      "attempts": 0,
+      "reason": "deadline_deferred"
+    },
+    "852": {
+      "attempts": 0,
+      "reason": "deadline_deferred"
+    },
+    "853": {
+      "attempts": 0,
+      "reason": "deadline_deferred"
+    },
+    "854": {
+      "attempts": 0,
+      "reason": "deadline_deferred"
+    },
+    "860": {
+      "attempts": 0,
+      "reason": "deadline_deferred"
+    },
+    "863": {
+      "attempts": 0,
+      "reason": "deadline_deferred"
+    },
+    "864": {
+      "attempts": 0,
+      "reason": "deadline_deferred"
+    },
+    "865": {
+      "attempts": 0,
+      "reason": "deadline_deferred"
+    },
+    "866": {
+      "attempts": 0,
+      "reason": "deadline_deferred"
+    },
+    "867": {
+      "attempts": 0,
+      "reason": "deadline_deferred"
+    },
+    "868": {
+      "attempts": 0,
+      "reason": "deadline_deferred"
+    },
+    "869": {
+      "attempts": 0,
+      "reason": "deadline_deferred"
+    },
+    "872": {
+      "attempts": 0,
+      "reason": "deadline_deferred"
+    },
+    "878": {
+      "attempts": 0,
+      "reason": "deadline_deferred"
+    },
+    "882": {
+      "attempts": 0,
+      "reason": "deadline_deferred"
+    },
+    "883": {
+      "attempts": 0,
+      "reason": "deadline_deferred"
+    },
+    "884": {
+      "attempts": 0,
+      "reason": "deadline_deferred"
+    },
+    "887": {
+      "attempts": 0,
+      "reason": "deadline_deferred"
+    },
+    "890": {
+      "attempts": 0,
+      "reason": "deadline_deferred"
+    },
+    "893": {
+      "attempts": 0,
+      "reason": "deadline_deferred"
+    },
+    "896": {
+      "attempts": 0,
+      "reason": "deadline_deferred"
+    },
+    "897": {
+      "attempts": 0,
+      "reason": "deadline_deferred"
+    },
+    "898": {
+      "attempts": 0,
+      "reason": "deadline_deferred"
+    },
+    "899": {
+      "attempts": 0,
+      "reason": "deadline_deferred"
+    },
+    "900": {
+      "attempts": 0,
+      "reason": "deadline_deferred"
+    },
+    "901": {
+      "attempts": 0,
+      "reason": "deadline_deferred"
+    },
+    "902": {
+      "attempts": 0,
+      "reason": "deadline_deferred"
+    },
+    "903": {
+      "attempts": 0,
+      "reason": "deadline_deferred"
+    },
+    "904": {
+      "attempts": 0,
+      "reason": "deadline_deferred"
+    },
+    "905": {
+      "attempts": 0,
+      "reason": "deadline_deferred"
+    },
+    "908": {
+      "attempts": 0,
+      "reason": "deadline_deferred"
+    },
+    "909": {
+      "attempts": 0,
+      "reason": "deadline_deferred"
+    },
+    "910": {
+      "attempts": 0,
+      "reason": "deadline_deferred"
+    },
+    "911": {
+      "attempts": 0,
+      "reason": "deadline_deferred"
+    },
+    "913": {
+      "attempts": 0,
+      "reason": "deadline_deferred"
+    },
+    "914": {
+      "attempts": 0,
+      "reason": "deadline_deferred"
+    },
+    "916": {
+      "attempts": 0,
+      "reason": "deadline_deferred"
+    },
+    "917": {
+      "attempts": 0,
+      "reason": "deadline_deferred"
+    },
+    "918": {
+      "attempts": 0,
+      "reason": "deadline_deferred"
+    },
+    "919": {
+      "attempts": 0,
+      "reason": "deadline_deferred"
+    },
+    "920": {
+      "attempts": 0,
+      "reason": "deadline_deferred"
+    },
+    "921": {
+      "attempts": 0,
+      "reason": "deadline_deferred"
+    },
+    "922": {
+      "attempts": 0,
+      "reason": "deadline_deferred"
+    },
+    "923": {
+      "attempts": 0,
+      "reason": "deadline_deferred"
+    },
+    "924": {
+      "attempts": 0,
+      "reason": "deadline_deferred"
+    },
+    "926": {
+      "attempts": 0,
+      "reason": "deadline_deferred"
+    },
+    "927": {
+      "attempts": 0,
+      "reason": "deadline_deferred"
+    },
+    "928": {
+      "attempts": 0,
+      "reason": "deadline_deferred"
+    },
+    "929": {
+      "attempts": 0,
+      "reason": "deadline_deferred"
+    },
+    "930": {
+      "attempts": 0,
+      "reason": "deadline_deferred"
+    },
+    "931": {
+      "attempts": 0,
+      "reason": "deadline_deferred"
+    },
+    "932": {
+      "attempts": 0,
+      "reason": "deadline_deferred"
+    },
+    "933": {
+      "attempts": 0,
+      "reason": "deadline_deferred"
+    },
+    "937": {
+      "attempts": 0,
+      "reason": "deadline_deferred"
+    },
+    "938": {
+      "attempts": 0,
+      "reason": "deadline_deferred"
+    },
+    "939": {
+      "attempts": 0,
+      "reason": "deadline_deferred"
+    },
+    "943": {
+      "attempts": 0,
+      "reason": "deadline_deferred"
+    },
+    "944": {
+      "attempts": 0,
+      "reason": "deadline_deferred"
+    },
+    "945": {
+      "attempts": 0,
+      "reason": "deadline_deferred"
+    },
+    "948": {
+      "attempts": 0,
+      "reason": "deadline_deferred"
+    },
+    "949": {
+      "attempts": 0,
+      "reason": "deadline_deferred"
+    },
+    "950": {
+      "attempts": 0,
+      "reason": "deadline_deferred"
+    },
+    "953": {
+      "attempts": 0,
+      "reason": "deadline_deferred"
+    },
+    "955": {
+      "attempts": 0,
+      "reason": "deadline_deferred"
+    },
+    "956": {
+      "attempts": 0,
+      "reason": "deadline_deferred"
+    },
+    "957": {
+      "attempts": 0,
+      "reason": "deadline_deferred"
+    },
+    "958": {
+      "attempts": 0,
+      "reason": "deadline_deferred"
+    },
+    "959": {
+      "attempts": 0,
+      "reason": "deadline_deferred"
+    },
+    "960": {
+      "attempts": 0,
+      "reason": "deadline_deferred"
+    },
+    "961": {
+      "attempts": 0,
+      "reason": "deadline_deferred"
+    },
+    "962": {
+      "attempts": 0,
+      "reason": "deadline_deferred"
+    },
+    "963": {
+      "attempts": 0,
+      "reason": "deadline_deferred"
+    },
+    "964": {
+      "attempts": 0,
+      "reason": "deadline_deferred"
+    },
+    "965": {
+      "attempts": 0,
+      "reason": "deadline_deferred"
+    },
+    "966": {
+      "attempts": 0,
+      "reason": "deadline_deferred"
+    },
+    "967": {
+      "attempts": 0,
+      "reason": "deadline_deferred"
+    },
+    "968": {
+      "attempts": 0,
+      "reason": "deadline_deferred"
+    },
+    "969": {
+      "attempts": 0,
+      "reason": "deadline_deferred"
+    },
+    "970": {
+      "attempts": 0,
+      "reason": "deadline_deferred"
+    },
+    "971": {
+      "attempts": 0,
+      "reason": "deadline_deferred"
+    },
+    "972": {
+      "attempts": 0,
+      "reason": "deadline_deferred"
+    },
+    "973": {
+      "attempts": 0,
+      "reason": "deadline_deferred"
+    },
+    "974": {
+      "attempts": 0,
+      "reason": "deadline_deferred"
+    },
+    "975": {
+      "attempts": 0,
+      "reason": "deadline_deferred"
+    },
+    "976": {
+      "attempts": 0,
+      "reason": "deadline_deferred"
+    },
+    "978": {
+      "attempts": 0,
+      "reason": "deadline_deferred"
+    },
+    "979": {
+      "attempts": 0,
+      "reason": "deadline_deferred"
+    },
+    "980": {
+      "attempts": 0,
+      "reason": "deadline_deferred"
+    },
+    "981": {
+      "attempts": 0,
+      "reason": "deadline_deferred"
+    },
+    "983": {
+      "attempts": 0,
+      "reason": "deadline_deferred"
+    },
+    "984": {
+      "attempts": 0,
+      "reason": "deadline_deferred"
+    },
+    "985": {
+      "attempts": 0,
+      "reason": "deadline_deferred"
+    },
+    "986": {
+      "attempts": 0,
+      "reason": "deadline_deferred"
+    },
+    "987": {
+      "attempts": 0,
+      "reason": "deadline_deferred"
+    },
+    "988": {
+      "attempts": 0,
+      "reason": "deadline_deferred"
+    },
+    "989": {
+      "attempts": 0,
+      "reason": "deadline_deferred"
+    },
+    "990": {
+      "attempts": 0,
+      "reason": "deadline_deferred"
+    },
+    "991": {
+      "attempts": 0,
+      "reason": "deadline_deferred"
+    },
+    "992": {
+      "attempts": 0,
+      "reason": "deadline_deferred"
+    },
+    "993": {
+      "attempts": 0,
+      "reason": "deadline_deferred"
+    },
+    "994": {
+      "attempts": 0,
+      "reason": "deadline_deferred"
+    },
+    "995": {
+      "attempts": 0,
+      "reason": "deadline_deferred"
+    },
+    "997": {
+      "attempts": 0,
+      "reason": "deadline_deferred"
+    },
+    "998": {
+      "attempts": 0,
+      "reason": "deadline_deferred"
+    },
+    "999": {
+      "attempts": 0,
+      "reason": "deadline_deferred"
+    },
+    "1000": {
+      "attempts": 0,
+      "reason": "deadline_deferred"
+    },
+    "1001": {
+      "attempts": 0,
+      "reason": "deadline_deferred"
+    },
+    "1002": {
+      "attempts": 0,
+      "reason": "deadline_deferred"
+    },
+    "1003": {
+      "attempts": 0,
+      "reason": "deadline_deferred"
+    },
+    "1004": {
+      "attempts": 0,
+      "reason": "deadline_deferred"
+    },
+    "1005": {
+      "attempts": 0,
+      "reason": "deadline_deferred"
+    },
+    "1006": {
+      "attempts": 0,
+      "reason": "deadline_deferred"
+    },
+    "1007": {
+      "attempts": 0,
+      "reason": "deadline_deferred"
+    },
+    "1008": {
+      "attempts": 0,
+      "reason": "deadline_deferred"
+    },
+    "1009": {
+      "attempts": 0,
+      "reason": "deadline_deferred"
+    },
+    "1010": {
+      "attempts": 0,
+      "reason": "deadline_deferred"
+    },
+    "1012": {
+      "attempts": 0,
+      "reason": "deadline_deferred"
+    },
+    "1013": {
+      "attempts": 0,
+      "reason": "deadline_deferred"
+    },
+    "1014": {
+      "attempts": 0,
+      "reason": "deadline_deferred"
+    },
+    "1015": {
+      "attempts": 0,
+      "reason": "deadline_deferred"
+    },
+    "1016": {
+      "attempts": 0,
+      "reason": "deadline_deferred"
+    },
+    "1017": {
+      "attempts": 0,
+      "reason": "deadline_deferred"
+    },
+    "1018": {
+      "attempts": 0,
+      "reason": "deadline_deferred"
+    },
+    "1019": {
+      "attempts": 0,
+      "reason": "deadline_deferred"
+    },
+    "1020": {
+      "attempts": 0,
+      "reason": "deadline_deferred"
+    },
+    "1021": {
+      "attempts": 0,
+      "reason": "deadline_deferred"
+    },
+    "1022": {
+      "attempts": 0,
+      "reason": "deadline_deferred"
+    },
+    "1023": {
+      "attempts": 0,
+      "reason": "deadline_deferred"
+    },
+    "1024": {
+      "attempts": 0,
+      "reason": "deadline_deferred"
+    },
+    "1025": {
+      "attempts": 0,
+      "reason": "deadline_deferred"
+    },
+    "1026": {
+      "attempts": 0,
+      "reason": "deadline_deferred"
+    },
+    "1027": {
+      "attempts": 0,
+      "reason": "deadline_deferred"
+    },
+    "1028": {
+      "attempts": 0,
+      "reason": "deadline_deferred"
+    },
+    "1029": {
+      "attempts": 0,
+      "reason": "deadline_deferred"
+    },
+    "1030": {
+      "attempts": 0,
+      "reason": "deadline_deferred"
+    },
+    "1031": {
+      "attempts": 0,
+      "reason": "deadline_deferred"
+    },
+    "1032": {
+      "attempts": 0,
+      "reason": "deadline_deferred"
+    },
+    "1033": {
+      "attempts": 0,
+      "reason": "deadline_deferred"
+    },
+    "1034": {
+      "attempts": 0,
+      "reason": "deadline_deferred"
+    },
+    "1036": {
+      "attempts": 0,
+      "reason": "deadline_deferred"
+    },
+    "1038": {
+      "attempts": 0,
+      "reason": "deadline_deferred"
+    },
+    "1039": {
+      "attempts": 0,
+      "reason": "deadline_deferred"
+    },
+    "1040": {
+      "attempts": 0,
+      "reason": "deadline_deferred"
+    },
+    "1041": {
+      "attempts": 0,
+      "reason": "deadline_deferred"
+    },
+    "1042": {
+      "attempts": 0,
+      "reason": "deadline_deferred"
+    },
+    "1043": {
+      "attempts": 0,
+      "reason": "deadline_deferred"
+    },
+    "1044": {
+      "attempts": 0,
+      "reason": "deadline_deferred"
+    },
+    "1045": {
+      "attempts": 0,
+      "reason": "deadline_deferred"
+    },
+    "1046": {
+      "attempts": 0,
+      "reason": "deadline_deferred"
+    },
+    "1047": {
+      "attempts": 0,
+      "reason": "deadline_deferred"
+    },
+    "1049": {
+      "attempts": 0,
+      "reason": "deadline_deferred"
+    },
+    "1050": {
+      "attempts": 0,
+      "reason": "deadline_deferred"
+    },
+    "1051": {
+      "attempts": 0,
+      "reason": "deadline_deferred"
+    },
+    "1052": {
+      "attempts": 0,
+      "reason": "deadline_deferred"
+    },
+    "1053": {
+      "attempts": 0,
+      "reason": "deadline_deferred"
+    },
+    "1054": {
+      "attempts": 0,
+      "reason": "deadline_deferred"
+    },
+    "1055": {
+      "attempts": 0,
+      "reason": "deadline_deferred"
+    },
+    "1056": {
+      "attempts": 0,
+      "reason": "deadline_deferred"
+    },
+    "1058": {
+      "attempts": 0,
+      "reason": "deadline_deferred"
+    },
+    "1059": {
+      "attempts": 0,
+      "reason": "deadline_deferred"
+    },
+    "1062": {
+      "attempts": 0,
+      "reason": "deadline_deferred"
+    },
+    "1063": {
+      "attempts": 0,
+      "reason": "deadline_deferred"
+    },
+    "1064": {
+      "attempts": 0,
+      "reason": "deadline_deferred"
+    },
+    "1065": {
+      "attempts": 0,
+      "reason": "deadline_deferred"
+    },
+    "1066": {
+      "attempts": 0,
+      "reason": "deadline_deferred"
+    },
+    "1067": {
+      "attempts": 0,
+      "reason": "deadline_deferred"
+    },
+    "1068": {
+      "attempts": 0,
+      "reason": "deadline_deferred"
+    },
+    "1072": {
+      "attempts": 0,
+      "reason": "deadline_deferred"
+    },
+    "1073": {
+      "attempts": 0,
+      "reason": "deadline_deferred"
+    },
+    "1074": {
+      "attempts": 0,
+      "reason": "deadline_deferred"
+    },
+    "1075": {
+      "attempts": 0,
+      "reason": "deadline_deferred"
+    },
+    "1076": {
+      "attempts": 0,
+      "reason": "deadline_deferred"
+    },
+    "1077": {
+      "attempts": 0,
+      "reason": "deadline_deferred"
+    },
+    "1078": {
+      "attempts": 0,
+      "reason": "deadline_deferred"
+    },
+    "1079": {
+      "attempts": 0,
+      "reason": "deadline_deferred"
+    },
+    "1080": {
+      "attempts": 0,
+      "reason": "deadline_deferred"
+    },
+    "1081": {
+      "attempts": 0,
+      "reason": "deadline_deferred"
+    },
+    "1082": {
+      "attempts": 0,
+      "reason": "deadline_deferred"
+    },
+    "1083": {
+      "attempts": 0,
+      "reason": "deadline_deferred"
+    },
+    "1084": {
+      "attempts": 0,
+      "reason": "deadline_deferred"
+    },
+    "1087": {
+      "attempts": 0,
+      "reason": "deadline_deferred"
+    },
+    "1088": {
+      "attempts": 0,
+      "reason": "deadline_deferred"
+    },
+    "1089": {
+      "attempts": 0,
+      "reason": "deadline_deferred"
+    },
+    "1090": {
+      "attempts": 0,
+      "reason": "deadline_deferred"
+    },
+    "1091": {
+      "attempts": 0,
+      "reason": "deadline_deferred"
+    },
+    "1092": {
+      "attempts": 0,
+      "reason": "deadline_deferred"
+    },
+    "1093": {
+      "attempts": 0,
+      "reason": "deadline_deferred"
+    },
+    "1094": {
+      "attempts": 0,
+      "reason": "deadline_deferred"
+    },
+    "1095": {
+      "attempts": 0,
+      "reason": "deadline_deferred"
+    },
+    "1096": {
+      "attempts": 0,
+      "reason": "deadline_deferred"
+    },
+    "1097": {
+      "attempts": 0,
+      "reason": "deadline_deferred"
+    },
+    "1098": {
+      "attempts": 0,
+      "reason": "deadline_deferred"
+    },
+    "1099": {
+      "attempts": 0,
+      "reason": "deadline_deferred"
+    }
+  },
+  "checkpoint": 2,
   "daily": {
     "date": "2026-11-10",
-    "attempted": 100
+    "attempted": 1100
   },
   "aggregates": {
-    "denominator_excluding_withdrawn": 99,
-    "withdrawn": 1,
+    "denominator_excluding_withdrawn": 884,
+    "withdrawn": 7,
     "available_windows": [
-      99,
-      95,
-      81,
-      76
+      821,
+      677,
+      605,
+      528
     ],
     "winner_masks": [
       [
         {
-          "32": 16,
-          "2": 3,
-          "24": 2,
-          "0": 2,
-          "1": 58,
-          "4": 18
+          "32": 113,
+          "2": 14,
+          "24": 13,
+          "0": 67,
+          "1": 596,
+          "4": 81
         },
         {
-          "24": 3,
-          "32": 20,
-          "0": 6,
-          "1": 67,
-          "4": 1,
-          "2": 2
+          "24": 11,
+          "32": 118,
+          "0": 209,
+          "1": 538,
+          "4": 5,
+          "2": 3
         },
         {
-          "24": 4,
-          "32": 19,
-          "0": 20,
-          "1": 55,
+          "24": 8,
+          "32": 91,
+          "0": 285,
+          "1": 489,
+          "4": 5,
+          "2": 6
+        },
+        {
+          "24": 12,
+          "2": 4,
+          "32": 65,
+          "0": 393,
+          "1": 409,
           "4": 1
-        },
-        {
-          "24": 3,
-          "2": 2,
-          "32": 16,
-          "0": 26,
-          "1": 52
         }
       ],
       [
         {
-          "32": 16,
-          "2": 3,
-          "24": 2,
-          "0": 2,
-          "1": 58,
-          "4": 18
+          "32": 113,
+          "2": 14,
+          "24": 13,
+          "0": 67,
+          "1": 596,
+          "4": 81
         },
         {
-          "24": 4,
-          "4": 4,
-          "0": 6,
-          "1": 62,
-          "64": 17,
-          "32": 3,
-          "65": 2,
-          "2": 1
+          "24": 24,
+          "4": 17,
+          "0": 209,
+          "1": 501,
+          "64": 82,
+          "32": 25,
+          "65": 19,
+          "2": 7
         },
         {
-          "2": 1,
-          "1": 63,
-          "24": 4,
-          "0": 20,
-          "64": 7,
-          "65": 2,
-          "4": 2
+          "2": 7,
+          "1": 506,
+          "24": 20,
+          "0": 285,
+          "64": 33,
+          "65": 19,
+          "4": 14
         },
         {
-          "2": 1,
-          "24": 2,
-          "0": 26,
-          "1": 58,
-          "64": 6,
-          "4": 4,
-          "65": 2
+          "2": 5,
+          "24": 13,
+          "0": 393,
+          "1": 422,
+          "64": 20,
+          "4": 16,
+          "65": 15
         }
       ]
     ],
     "error_counts": [
       [
         [
+          9,
+          0,
+          0,
+          0,
+          12,
+          278,
+          249,
+          102,
+          129,
+          38,
+          0
+        ],
+        [
+          6,
+          0,
+          0,
+          1,
+          26,
+          300,
+          134,
+          44,
+          24,
+          140,
+          0
+        ],
+        [
+          6,
+          0,
+          0,
+          1,
+          58,
+          239,
+          107,
+          39,
+          22,
+          127,
+          0
+        ],
+        [
           2,
           0,
           0,
-          0,
-          1,
-          30,
-          30,
-          21,
-          8,
-          5,
-          0
-        ],
-        [
-          1,
-          0,
-          0,
-          0,
           2,
-          40,
-          17,
-          5,
-          8,
-          20,
-          0
-        ],
-        [
-          1,
-          0,
-          0,
-          0,
-          4,
-          30,
-          15,
-          6,
-          6,
-          17,
-          0
-        ],
-        [
-          1,
-          0,
-          0,
-          1,
-          4,
-          25,
-          17,
-          3,
-          7,
-          15,
+          82,
+          189,
+          81,
+          28,
+          24,
+          83,
           0
         ]
       ],
       [
         [
-          2,
+          9,
           0,
           0,
+          0,
+          12,
+          278,
+          249,
+          102,
+          129,
+          38,
+          0
+        ],
+        [
+          28,
+          0,
+          0,
+          12,
+          345,
+          137,
+          44,
+          70,
+          16,
+          23,
+          0
+        ],
+        [
+          31,
           0,
           1,
-          30,
-          30,
+          116,
+          269,
+          69,
+          60,
+          17,
+          15,
           21,
+          0
+        ],
+        [
+          27,
+          0,
+          3,
+          82,
+          234,
+          58,
+          32,
+          18,
           8,
-          5,
-          0
-        ],
-        [
-          2,
-          0,
-          0,
-          0,
-          41,
-          28,
-          5,
-          7,
-          5,
-          5,
-          0
-        ],
-        [
-          2,
-          0,
-          0,
-          5,
-          40,
-          12,
-          9,
-          2,
-          4,
-          5,
-          0
-        ],
-        [
-          2,
-          0,
-          2,
-          3,
-          35,
-          12,
-          6,
-          4,
-          3,
-          6,
+          29,
           0
         ]
       ]
     ],
     "undefined_errors": [
       [
-        2,
-        6,
-        20,
-        26
+        67,
+        209,
+        285,
+        393
       ],
       [
-        2,
-        6,
-        20,
-        26
+        67,
+        209,
+        285,
+        393
       ]
     ],
     "log_depths": [
       {
-        "0": 30,
-        "1": 66,
-        "2": 3
+        "0": 245,
+        "1": 474,
+        "2": 74,
+        "3": 28
       },
       {
-        "0": 31,
-        "1": 64
+        "0": 213,
+        "1": 397,
+        "2": 51,
+        "3": 16
       },
       {
-        "0": 27,
-        "1": 54
+        "0": 200,
+        "1": 347,
+        "2": 45,
+        "3": 13
       },
       {
-        "0": 26,
-        "1": 50
+        "0": 181,
+        "1": 294,
+        "2": 40,
+        "3": 13
       }
     ],
     "source_statuses": {
-      "bfile_verified": 92,
-      "withdrawn": 1,
-      "main_only_no_bfile": 6,
+      "bfile_verified": 664,
+      "withdrawn": 7,
+      "main_only_no_bfile": 219,
       "main_complete": 1
     }
   },
@@ -246,6 +1092,11 @@
       "prefix": "runs/v1/shards/000000",
       "records": 100,
       "catalog_sha256": "ea7b1d83d7222f9f46456ad51d26b3ce94b0683d343c1e309ca27a33c7cdb481"
+    },
+    {
+      "prefix": "runs/v1/shards/000001",
+      "records": 791,
+      "catalog_sha256": "2e8fd01596222574a0dcac1e2655e0cedee1a18fddd26d912df3d2627f34e265"
     }
   ],
   "status": "running"

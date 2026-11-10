@@ -1,0 +1,863 @@
+{
+  "source_status_counts": {
+    "main_only_no_bfile": 213,
+    "withdrawn": 6,
+    "bfile_verified": 572
+  },
+  "exceptions": [
+    {
+      "sequence_id": 103,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 112,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 135,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 158,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 160,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 162,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 170,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 234,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 236,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 241,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 263,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 282,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 298,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 315,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 345,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 347,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 348,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 371,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 372,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 375,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 376,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 380,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 388,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 394,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 397,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 403,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 409,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 410,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 413,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 416,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 421,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 423,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 424,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 425,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 427,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 432,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 437,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 438,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 439,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 440,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 445,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 470,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 474,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 476,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 479,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 480,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 492,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 500,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 504,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 506,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 507,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 509,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 510,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 511,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 512,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 513,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 516,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 519,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 527,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 528,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 529,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 530,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 535,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 536,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 552,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 553,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 555,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 562,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 563,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 564,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 565,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 576,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 585,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 591,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 608,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 609,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 610,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 611,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 613,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 614,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 615,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 617,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 618,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 619,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 626,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 627,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 628,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 630,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 633,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 634,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 636,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 637,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 638,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 641,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 643,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 644,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 645,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 646,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 647,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 648,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 649,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 652,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 655,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 656,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 659,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 673,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 675,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 679,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 686,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 689,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 691,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 692,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 693,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 694,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 696,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 724,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 725,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 755,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 759,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 760,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 761,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 762,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 765,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 766,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 767,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 768,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 769,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 789,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 791,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 794,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 811,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 812,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 814,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 815,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 817,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 818,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 820,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 821,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 823,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 824,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 826,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 827,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 829,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 830,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 832,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 833,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 835,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 836,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 838,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 839,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 840,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 841,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 842,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 843,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 844,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 845,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 847,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 848,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 850,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 851,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 856,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 857,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 859,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 860,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 862,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 863,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 871,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 872,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 874,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 875,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 876,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 877,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 878,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 880,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 881,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 882,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 886,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 887,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 889,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 890,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 892,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 893,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 895,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 896,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 907,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 908,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 913,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 916,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 926,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 935,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 936,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 937,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 941,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 942,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 943,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 947,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 948,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 952,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 953,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 955,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 978,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 983,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 997,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 1036,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 1038,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 1049,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 1058,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 1061,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 1070,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 1071,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 1072,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 1086,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 1087,
+      "status": "main_only_no_bfile"
+    }
+  ],
+  "exhausted_source_retries": [],
+  "retry_count": 209
+}
