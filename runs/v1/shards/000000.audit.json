@@ -1,0 +1,36 @@
+{
+  "source_status_counts": {
+    "withdrawn": 1,
+    "main_only_no_bfile": 6,
+    "main_complete": 1,
+    "bfile_verified": 92
+  },
+  "exceptions": [
+    {
+      "sequence_id": 24,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 43,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 53,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 54,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 66,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 76,
+      "status": "main_only_no_bfile"
+    }
+  ],
+  "exhausted_source_retries": [],
+  "retry_count": 0
+}
