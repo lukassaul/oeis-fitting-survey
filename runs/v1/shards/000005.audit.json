@@ -1,0 +1,507 @@
+{
+  "source_status_counts": {
+    "withdrawn": 5,
+    "main_only_no_bfile": 124,
+    "bfile_verified": 148
+  },
+  "exceptions": [
+    {
+      "sequence_id": 3055,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 3061,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 3074,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 3075,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 3078,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 3079,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 3083,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 3084,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 3088,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 3090,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 3093,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 3094,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 3097,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 3103,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 3104,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 3109,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 3110,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 3111,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 3112,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 3119,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 3120,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 3124,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 3125,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 3126,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 3127,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 3131,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 3133,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 3134,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 3135,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 3141,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 3142,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 3155,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 3158,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 3167,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 3173,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 3174,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 3178,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 3179,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 3182,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 3183,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 3184,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 3186,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 3187,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 3190,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 3191,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 3192,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 3193,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 3194,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 3195,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 3196,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 3197,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 3198,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 3199,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 3200,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 3201,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 3202,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 3203,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 3204,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 3205,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 3206,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 3207,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 3208,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 3209,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 3210,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 3211,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 3212,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 3213,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 3216,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 3217,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 3218,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 3220,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 3224,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 3225,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 3227,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 3228,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 3231,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 3232,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 3233,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 3234,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 3244,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 3245,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 3246,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 3247,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 3248,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 3249,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 3250,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 3251,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 3252,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 3253,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 3254,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 3255,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 3256,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 3257,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 3258,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 3259,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 3264,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 3267,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 3268,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 3270,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 3276,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 3279,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 3282,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 3283,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 3284,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 3287,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 3288,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 3289,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 3290,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 3291,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 3296,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 3297,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 3298,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 3299,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 3300,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 3301,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 3302,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 3304,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 3305,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 3306,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 3307,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 3315,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 3317,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 3323,
+      "status": "main_only_no_bfile"
+    },
+    {
+      "sequence_id": 3326,
+      "status": "main_only_no_bfile"
+    }
+  ],
+  "exhausted_source_retries": [],
+  "retry_count": 903
+}

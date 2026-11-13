@@ -2,409 +2,9 @@
   "schema_version": 1,
   "run_id": "oeis-fitting-v1",
   "plan_sha256": "1d67b2d441089ea5dc9c1de1823db05f0100c86c00063303fff9d4b13b2a9d3a",
-  "cursor": 3050,
-  "emitted_records": 2162,
+  "cursor": 3342,
+  "emitted_records": 2439,
   "retry_queue": {
-    "1469": {
-      "attempts": 1,
-      "reason": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden>"
-    },
-    "1470": {
-      "attempts": 1,
-      "reason": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden>"
-    },
-    "1471": {
-      "attempts": 1,
-      "reason": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden>"
-    },
-    "1472": {
-      "attempts": 1,
-      "reason": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden>"
-    },
-    "1474": {
-      "attempts": 1,
-      "reason": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden>"
-    },
-    "1475": {
-      "attempts": 1,
-      "reason": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden>"
-    },
-    "1476": {
-      "attempts": 1,
-      "reason": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden>"
-    },
-    "1477": {
-      "attempts": 1,
-      "reason": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden>"
-    },
-    "1478": {
-      "attempts": 1,
-      "reason": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden>"
-    },
-    "1479": {
-      "attempts": 1,
-      "reason": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden>"
-    },
-    "1480": {
-      "attempts": 1,
-      "reason": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden>"
-    },
-    "1481": {
-      "attempts": 1,
-      "reason": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden>"
-    },
-    "1482": {
-      "attempts": 1,
-      "reason": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden>"
-    },
-    "1483": {
-      "attempts": 1,
-      "reason": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden>"
-    },
-    "1484": {
-      "attempts": 1,
-      "reason": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden>"
-    },
-    "1485": {
-      "attempts": 1,
-      "reason": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden>"
-    },
-    "1486": {
-      "attempts": 1,
-      "reason": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden>"
-    },
-    "1487": {
-      "attempts": 1,
-      "reason": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden>"
-    },
-    "1488": {
-      "attempts": 1,
-      "reason": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden>"
-    },
-    "1489": {
-      "attempts": 1,
-      "reason": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden>"
-    },
-    "1491": {
-      "attempts": 1,
-      "reason": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden>"
-    },
-    "1493": {
-      "attempts": 1,
-      "reason": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden>"
-    },
-    "1494": {
-      "attempts": 1,
-      "reason": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden>"
-    },
-    "1495": {
-      "attempts": 1,
-      "reason": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden>"
-    },
-    "1496": {
-      "attempts": 1,
-      "reason": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden>"
-    },
-    "1497": {
-      "attempts": 1,
-      "reason": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden>"
-    },
-    "1498": {
-      "attempts": 1,
-      "reason": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden>"
-    },
-    "1499": {
-      "attempts": 1,
-      "reason": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden>"
-    },
-    "1500": {
-      "attempts": 1,
-      "reason": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden>"
-    },
-    "1503": {
-      "attempts": 1,
-      "reason": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden>"
-    },
-    "1504": {
-      "attempts": 1,
-      "reason": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden>"
-    },
-    "1505": {
-      "attempts": 1,
-      "reason": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden>"
-    },
-    "1506": {
-      "attempts": 1,
-      "reason": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden>"
-    },
-    "1507": {
-      "attempts": 1,
-      "reason": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden>"
-    },
-    "1508": {
-      "attempts": 1,
-      "reason": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden>"
-    },
-    "1510": {
-      "attempts": 1,
-      "reason": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden>"
-    },
-    "1511": {
-      "attempts": 1,
-      "reason": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden>"
-    },
-    "1512": {
-      "attempts": 1,
-      "reason": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden>"
-    },
-    "1513": {
-      "attempts": 1,
-      "reason": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden>"
-    },
-    "1514": {
-      "attempts": 1,
-      "reason": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden>"
-    },
-    "1515": {
-      "attempts": 1,
-      "reason": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden>"
-    },
-    "1516": {
-      "attempts": 1,
-      "reason": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden>"
-    },
-    "1517": {
-      "attempts": 1,
-      "reason": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden>"
-    },
-    "1518": {
-      "attempts": 1,
-      "reason": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden>"
-    },
-    "1519": {
-      "attempts": 1,
-      "reason": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden>"
-    },
-    "1520": {
-      "attempts": 1,
-      "reason": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden>"
-    },
-    "1521": {
-      "attempts": 1,
-      "reason": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden>"
-    },
-    "1522": {
-      "attempts": 1,
-      "reason": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden>"
-    },
-    "1523": {
-      "attempts": 1,
-      "reason": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden>"
-    },
-    "1524": {
-      "attempts": 1,
-      "reason": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden>"
-    },
-    "1525": {
-      "attempts": 1,
-      "reason": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden>"
-    },
-    "1526": {
-      "attempts": 1,
-      "reason": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden>"
-    },
-    "1532": {
-      "attempts": 1,
-      "reason": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden>"
-    },
-    "1533": {
-      "attempts": 1,
-      "reason": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden>"
-    },
-    "1534": {
-      "attempts": 1,
-      "reason": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden>"
-    },
-    "1535": {
-      "attempts": 1,
-      "reason": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden>"
-    },
-    "1537": {
-      "attempts": 1,
-      "reason": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden>"
-    },
-    "1538": {
-      "attempts": 1,
-      "reason": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden>"
-    },
-    "1539": {
-      "attempts": 1,
-      "reason": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden>"
-    },
-    "1540": {
-      "attempts": 1,
-      "reason": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden>"
-    },
-    "1541": {
-      "attempts": 1,
-      "reason": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden>"
-    },
-    "1542": {
-      "attempts": 1,
-      "reason": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden>"
-    },
-    "1543": {
-      "attempts": 1,
-      "reason": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden>"
-    },
-    "1544": {
-      "attempts": 1,
-      "reason": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden>"
-    },
-    "1545": {
-      "attempts": 1,
-      "reason": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden>"
-    },
-    "1546": {
-      "attempts": 1,
-      "reason": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden>"
-    },
-    "1548": {
-      "attempts": 1,
-      "reason": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden>"
-    },
-    "1549": {
-      "attempts": 1,
-      "reason": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden>"
-    },
-    "1550": {
-      "attempts": 1,
-      "reason": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden>"
-    },
-    "1551": {
-      "attempts": 1,
-      "reason": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden>"
-    },
-    "1552": {
-      "attempts": 1,
-      "reason": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden>"
-    },
-    "1553": {
-      "attempts": 1,
-      "reason": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden>"
-    },
-    "1554": {
-      "attempts": 1,
-      "reason": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden>"
-    },
-    "1555": {
-      "attempts": 1,
-      "reason": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden>"
-    },
-    "1556": {
-      "attempts": 1,
-      "reason": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden>"
-    },
-    "1557": {
-      "attempts": 1,
-      "reason": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden>"
-    },
-    "1558": {
-      "attempts": 1,
-      "reason": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden>"
-    },
-    "1559": {
-      "attempts": 1,
-      "reason": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden>"
-    },
-    "1560": {
-      "attempts": 1,
-      "reason": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden>"
-    },
-    "1562": {
-      "attempts": 1,
-      "reason": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden>"
-    },
-    "1563": {
-      "attempts": 1,
-      "reason": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden>"
-    },
-    "1564": {
-      "attempts": 1,
-      "reason": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden>"
-    },
-    "1565": {
-      "attempts": 1,
-      "reason": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden>"
-    },
-    "1566": {
-      "attempts": 1,
-      "reason": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden>"
-    },
-    "1569": {
-      "attempts": 1,
-      "reason": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden>"
-    },
-    "1570": {
-      "attempts": 1,
-      "reason": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden>"
-    },
-    "1575": {
-      "attempts": 1,
-      "reason": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden>"
-    },
-    "1577": {
-      "attempts": 1,
-      "reason": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden>"
-    },
-    "1578": {
-      "attempts": 1,
-      "reason": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden>"
-    },
-    "1579": {
-      "attempts": 1,
-      "reason": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden>"
-    },
-    "1580": {
-      "attempts": 1,
-      "reason": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden>"
-    },
-    "1581": {
-      "attempts": 1,
-      "reason": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden>"
-    },
-    "1582": {
-      "attempts": 1,
-      "reason": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden>"
-    },
-    "1583": {
-      "attempts": 1,
-      "reason": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden>"
-    },
-    "1584": {
-      "attempts": 1,
-      "reason": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden>"
-    },
-    "1585": {
-      "attempts": 1,
-      "reason": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden>"
-    },
-    "1586": {
-      "attempts": 1,
-      "reason": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden>"
-    },
-    "1587": {
-      "attempts": 1,
-      "reason": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden>"
-    },
-    "1588": {
-      "attempts": 1,
-      "reason": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden>"
-    },
-    "1589": {
-      "attempts": 1,
-      "reason": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden>"
-    },
     "1590": {
       "attempts": 1,
       "reason": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden>"
@@ -3556,255 +3156,715 @@
     "2952": {
       "attempts": 1,
       "reason": "HTTPError: HTTP Error 503: Service Unavailable"
+    },
+    "1478": {
+      "attempts": 2,
+      "reason": "URLError: <urlopen error timed out>"
+    },
+    "1479": {
+      "attempts": 2,
+      "reason": "URLError: <urlopen error timed out>"
+    },
+    "1480": {
+      "attempts": 2,
+      "reason": "URLError: <urlopen error timed out>"
+    },
+    "1481": {
+      "attempts": 2,
+      "reason": "URLError: <urlopen error timed out>"
+    },
+    "1500": {
+      "attempts": 2,
+      "reason": "URLError: <urlopen error timed out>"
+    },
+    "1503": {
+      "attempts": 2,
+      "reason": "URLError: <urlopen error timed out>"
+    },
+    "1504": {
+      "attempts": 2,
+      "reason": "URLError: <urlopen error timed out>"
+    },
+    "1505": {
+      "attempts": 2,
+      "reason": "URLError: <urlopen error timed out>"
+    },
+    "1523": {
+      "attempts": 2,
+      "reason": "URLError: <urlopen error timed out>"
+    },
+    "1524": {
+      "attempts": 2,
+      "reason": "URLError: <urlopen error timed out>"
+    },
+    "1525": {
+      "attempts": 2,
+      "reason": "URLError: <urlopen error timed out>"
+    },
+    "1526": {
+      "attempts": 2,
+      "reason": "URLError: <urlopen error timed out>"
+    },
+    "1550": {
+      "attempts": 2,
+      "reason": "URLError: <urlopen error timed out>"
+    },
+    "1551": {
+      "attempts": 2,
+      "reason": "URLError: <urlopen error timed out>"
+    },
+    "1552": {
+      "attempts": 2,
+      "reason": "URLError: <urlopen error timed out>"
+    },
+    "1553": {
+      "attempts": 2,
+      "reason": "URLError: <urlopen error timed out>"
+    },
+    "1578": {
+      "attempts": 2,
+      "reason": "URLError: <urlopen error timed out>"
+    },
+    "1579": {
+      "attempts": 2,
+      "reason": "URLError: <urlopen error timed out>"
+    },
+    "1580": {
+      "attempts": 2,
+      "reason": "URLError: <urlopen error timed out>"
+    },
+    "1581": {
+      "attempts": 2,
+      "reason": "URLError: <urlopen error timed out>"
+    },
+    "3062": {
+      "attempts": 1,
+      "reason": "URLError: <urlopen error timed out>"
+    },
+    "3063": {
+      "attempts": 1,
+      "reason": "URLError: <urlopen error timed out>"
+    },
+    "3064": {
+      "attempts": 1,
+      "reason": "URLError: <urlopen error timed out>"
+    },
+    "3065": {
+      "attempts": 1,
+      "reason": "URLError: <urlopen error timed out>"
+    },
+    "3143": {
+      "attempts": 1,
+      "reason": "URLError: <urlopen error timed out>"
+    },
+    "3144": {
+      "attempts": 1,
+      "reason": "URLError: <urlopen error timed out>"
+    },
+    "3145": {
+      "attempts": 1,
+      "reason": "URLError: <urlopen error timed out>"
+    },
+    "3146": {
+      "attempts": 1,
+      "reason": "URLError: <urlopen error timed out>"
+    },
+    "3161": {
+      "attempts": 0,
+      "reason": "deadline_deferred"
+    },
+    "3162": {
+      "attempts": 0,
+      "reason": "deadline_deferred"
+    },
+    "3163": {
+      "attempts": 0,
+      "reason": "deadline_deferred"
+    },
+    "3164": {
+      "attempts": 0,
+      "reason": "deadline_deferred"
+    },
+    "3165": {
+      "attempts": 0,
+      "reason": "deadline_deferred"
+    },
+    "3167": {
+      "attempts": 0,
+      "reason": "deadline_deferred"
+    },
+    "3168": {
+      "attempts": 0,
+      "reason": "deadline_deferred"
+    },
+    "3169": {
+      "attempts": 0,
+      "reason": "deadline_deferred"
+    },
+    "3170": {
+      "attempts": 0,
+      "reason": "deadline_deferred"
+    },
+    "3171": {
+      "attempts": 0,
+      "reason": "deadline_deferred"
+    },
+    "3175": {
+      "attempts": 0,
+      "reason": "deadline_deferred"
+    },
+    "3176": {
+      "attempts": 0,
+      "reason": "deadline_deferred"
+    },
+    "3179": {
+      "attempts": 0,
+      "reason": "deadline_deferred"
+    },
+    "3180": {
+      "attempts": 0,
+      "reason": "deadline_deferred"
+    },
+    "3184": {
+      "attempts": 0,
+      "reason": "deadline_deferred"
+    },
+    "3187": {
+      "attempts": 0,
+      "reason": "deadline_deferred"
+    },
+    "3213": {
+      "attempts": 0,
+      "reason": "deadline_deferred"
+    },
+    "3214": {
+      "attempts": 0,
+      "reason": "deadline_deferred"
+    },
+    "3218": {
+      "attempts": 0,
+      "reason": "deadline_deferred"
+    },
+    "3220": {
+      "attempts": 0,
+      "reason": "deadline_deferred"
+    },
+    "3221": {
+      "attempts": 0,
+      "reason": "deadline_deferred"
+    },
+    "3225": {
+      "attempts": 0,
+      "reason": "deadline_deferred"
+    },
+    "3228": {
+      "attempts": 0,
+      "reason": "deadline_deferred"
+    },
+    "3229": {
+      "attempts": 0,
+      "reason": "deadline_deferred"
+    },
+    "3234": {
+      "attempts": 0,
+      "reason": "deadline_deferred"
+    },
+    "3235": {
+      "attempts": 0,
+      "reason": "deadline_deferred"
+    },
+    "3236": {
+      "attempts": 0,
+      "reason": "deadline_deferred"
+    },
+    "3237": {
+      "attempts": 0,
+      "reason": "deadline_deferred"
+    },
+    "3238": {
+      "attempts": 0,
+      "reason": "deadline_deferred"
+    },
+    "3239": {
+      "attempts": 0,
+      "reason": "deadline_deferred"
+    },
+    "3240": {
+      "attempts": 0,
+      "reason": "deadline_deferred"
+    },
+    "3241": {
+      "attempts": 0,
+      "reason": "deadline_deferred"
+    },
+    "3242": {
+      "attempts": 0,
+      "reason": "deadline_deferred"
+    },
+    "3259": {
+      "attempts": 0,
+      "reason": "deadline_deferred"
+    },
+    "3260": {
+      "attempts": 0,
+      "reason": "deadline_deferred"
+    },
+    "3261": {
+      "attempts": 0,
+      "reason": "deadline_deferred"
+    },
+    "3262": {
+      "attempts": 0,
+      "reason": "deadline_deferred"
+    },
+    "3264": {
+      "attempts": 0,
+      "reason": "deadline_deferred"
+    },
+    "3265": {
+      "attempts": 0,
+      "reason": "deadline_deferred"
+    },
+    "3268": {
+      "attempts": 0,
+      "reason": "deadline_deferred"
+    },
+    "3270": {
+      "attempts": 0,
+      "reason": "deadline_deferred"
+    },
+    "3271": {
+      "attempts": 0,
+      "reason": "deadline_deferred"
+    },
+    "3272": {
+      "attempts": 0,
+      "reason": "deadline_deferred"
+    },
+    "3273": {
+      "attempts": 0,
+      "reason": "deadline_deferred"
+    },
+    "3274": {
+      "attempts": 0,
+      "reason": "deadline_deferred"
+    },
+    "3276": {
+      "attempts": 0,
+      "reason": "deadline_deferred"
+    },
+    "3277": {
+      "attempts": 0,
+      "reason": "deadline_deferred"
+    },
+    "3279": {
+      "attempts": 0,
+      "reason": "deadline_deferred"
+    },
+    "3280": {
+      "attempts": 0,
+      "reason": "deadline_deferred"
+    },
+    "3284": {
+      "attempts": 0,
+      "reason": "deadline_deferred"
+    },
+    "3285": {
+      "attempts": 0,
+      "reason": "deadline_deferred"
+    },
+    "3291": {
+      "attempts": 0,
+      "reason": "deadline_deferred"
+    },
+    "3292": {
+      "attempts": 0,
+      "reason": "deadline_deferred"
+    },
+    "3293": {
+      "attempts": 0,
+      "reason": "deadline_deferred"
+    },
+    "3294": {
+      "attempts": 0,
+      "reason": "deadline_deferred"
+    },
+    "3302": {
+      "attempts": 0,
+      "reason": "deadline_deferred"
+    },
+    "3307": {
+      "attempts": 0,
+      "reason": "deadline_deferred"
+    },
+    "3308": {
+      "attempts": 0,
+      "reason": "deadline_deferred"
+    },
+    "3309": {
+      "attempts": 0,
+      "reason": "deadline_deferred"
+    },
+    "3310": {
+      "attempts": 0,
+      "reason": "deadline_deferred"
+    },
+    "3311": {
+      "attempts": 0,
+      "reason": "deadline_deferred"
+    },
+    "3312": {
+      "attempts": 0,
+      "reason": "deadline_deferred"
+    },
+    "3313": {
+      "attempts": 0,
+      "reason": "deadline_deferred"
+    },
+    "3315": {
+      "attempts": 0,
+      "reason": "deadline_deferred"
+    },
+    "3317": {
+      "attempts": 0,
+      "reason": "deadline_deferred"
+    },
+    "3318": {
+      "attempts": 0,
+      "reason": "deadline_deferred"
+    },
+    "3319": {
+      "attempts": 0,
+      "reason": "deadline_deferred"
+    },
+    "3320": {
+      "attempts": 0,
+      "reason": "deadline_deferred"
+    },
+    "3321": {
+      "attempts": 0,
+      "reason": "deadline_deferred"
+    },
+    "3323": {
+      "attempts": 0,
+      "reason": "deadline_deferred"
+    },
+    "3324": {
+      "attempts": 0,
+      "reason": "deadline_deferred"
+    },
+    "3326": {
+      "attempts": 0,
+      "reason": "deadline_deferred"
+    },
+    "3327": {
+      "attempts": 0,
+      "reason": "deadline_deferred"
+    },
+    "3328": {
+      "attempts": 0,
+      "reason": "deadline_deferred"
+    },
+    "3329": {
+      "attempts": 0,
+      "reason": "deadline_deferred"
+    },
+    "3330": {
+      "attempts": 0,
+      "reason": "deadline_deferred"
+    },
+    "3331": {
+      "attempts": 0,
+      "reason": "deadline_deferred"
+    },
+    "3332": {
+      "attempts": 0,
+      "reason": "deadline_deferred"
+    },
+    "3333": {
+      "attempts": 0,
+      "reason": "deadline_deferred"
+    },
+    "3334": {
+      "attempts": 0,
+      "reason": "deadline_deferred"
+    },
+    "3335": {
+      "attempts": 0,
+      "reason": "deadline_deferred"
+    },
+    "3336": {
+      "attempts": 0,
+      "reason": "deadline_deferred"
+    },
+    "3337": {
+      "attempts": 0,
+      "reason": "deadline_deferred"
+    },
+    "3338": {
+      "attempts": 0,
+      "reason": "deadline_deferred"
+    },
+    "3339": {
+      "attempts": 0,
+      "reason": "deadline_deferred"
+    },
+    "3340": {
+      "attempts": 0,
+      "reason": "deadline_deferred"
+    },
+    "3341": {
+      "attempts": 0,
+      "reason": "deadline_deferred"
     }
   },
-  "checkpoint": 5,
+  "checkpoint": 6,
   "daily": {
     "date": "2026-11-13",
-    "attempted": 250
+    "attempted": 642
   },
   "aggregates": {
-    "denominator_excluding_withdrawn": 2135,
-    "withdrawn": 27,
+    "denominator_excluding_withdrawn": 2407,
+    "withdrawn": 32,
     "available_windows": [
-      2026,
-      1499,
-      1289,
-      1093
+      2288,
+      1672,
+      1439,
+      1216
     ],
     "winner_masks": [
       [
         {
-          "32": 276,
-          "2": 48,
-          "24": 40,
-          "0": 118,
-          "1": 1444,
-          "4": 207,
+          "32": 312,
+          "2": 50,
+          "24": 48,
+          "0": 131,
+          "1": 1630,
+          "4": 234,
           "31": 1,
           "26": 1
         },
         {
-          "24": 21,
-          "32": 285,
-          "0": 638,
-          "1": 1143,
-          "4": 23,
+          "24": 28,
+          "32": 322,
+          "0": 737,
+          "1": 1271,
+          "4": 24,
           "2": 25
         },
         {
-          "24": 23,
-          "32": 235,
-          "0": 856,
-          "1": 988,
+          "24": 27,
+          "32": 262,
+          "0": 979,
+          "1": 1103,
           "4": 11,
-          "2": 22
+          "2": 25
         },
         {
-          "24": 26,
-          "2": 18,
-          "32": 151,
-          "0": 1102,
-          "1": 832,
-          "4": 5,
+          "24": 27,
+          "2": 21,
+          "32": 164,
+          "0": 1259,
+          "1": 928,
+          "4": 7,
           "31": 1
         }
       ],
       [
         {
-          "32": 276,
-          "2": 48,
-          "24": 40,
-          "0": 118,
-          "1": 1444,
-          "4": 207,
+          "32": 312,
+          "2": 50,
+          "24": 48,
+          "0": 131,
+          "1": 1630,
+          "4": 234,
           "31": 1,
           "26": 1
         },
         {
-          "24": 77,
-          "4": 53,
-          "0": 638,
-          "1": 1063,
-          "64": 188,
-          "32": 57,
-          "65": 36,
+          "24": 88,
+          "4": 61,
+          "0": 737,
+          "1": 1187,
+          "64": 209,
+          "32": 63,
+          "65": 39,
           "2": 23
         },
         {
-          "2": 13,
-          "1": 1056,
-          "24": 54,
-          "0": 856,
-          "64": 79,
-          "65": 36,
-          "4": 41
+          "2": 15,
+          "1": 1177,
+          "24": 66,
+          "0": 979,
+          "64": 81,
+          "65": 39,
+          "4": 50
         },
         {
-          "2": 15,
-          "24": 38,
-          "0": 1102,
-          "1": 878,
-          "64": 52,
-          "4": 28,
-          "65": 22
+          "2": 17,
+          "24": 46,
+          "0": 1259,
+          "1": 972,
+          "64": 57,
+          "4": 31,
+          "65": 25
         }
       ]
     ],
     "error_counts": [
       [
         [
-          26,
+          30,
           0,
           0,
           0,
-          27,
-          648,
-          617,
-          251,
-          339,
+          32,
+          738,
+          701,
+          279,
+          368,
+          128,
+          0
+        ],
+        [
+          20,
+          0,
+          0,
+          1,
+          80,
+          672,
+          358,
+          105,
           109,
+          325,
           0
         ],
         [
-          17,
-          0,
-          0,
-          1,
-          73,
-          604,
-          311,
-          97,
-          97,
-          297,
-          0
-        ],
-        [
-          17,
-          0,
-          0,
-          1,
-          126,
-          468,
-          243,
-          84,
-          81,
-          259,
-          0
-        ],
-        [
-          3,
+          20,
           0,
           0,
           2,
-          156,
-          368,
-          182,
-          69,
-          75,
-          178,
+          137,
+          530,
+          272,
+          92,
+          88,
+          287,
+          0
+        ],
+        [
+          6,
+          0,
+          0,
+          3,
+          172,
+          424,
+          194,
+          72,
+          83,
+          194,
           0
         ]
       ],
       [
         [
-          26,
+          30,
           0,
           0,
           0,
-          27,
-          648,
-          617,
-          251,
-          339,
-          109,
+          32,
+          738,
+          701,
+          279,
+          368,
+          128,
           0
         ],
         [
-          55,
+          58,
           0,
           0,
-          31,
-          649,
-          347,
-          120,
-          185,
-          66,
-          44,
+          36,
+          710,
+          403,
+          127,
+          208,
+          74,
+          54,
           0
         ],
         [
-          61,
+          64,
           0,
           5,
-          196,
-          538,
-          190,
-          122,
-          74,
-          58,
-          35,
+          219,
+          604,
+          211,
+          132,
+          85,
+          63,
+          45,
           0
         ],
         [
-          46,
+          49,
           0,
           4,
-          133,
-          482,
-          113,
-          78,
-          85,
-          43,
-          49,
+          147,
+          542,
+          125,
+          81,
+          93,
+          50,
+          57,
           0
         ]
       ]
     ],
     "undefined_errors": [
       [
-        118,
-        638,
-        856,
-        1102
+        131,
+        737,
+        979,
+        1259
       ],
       [
-        118,
-        638,
-        856,
-        1102
+        131,
+        737,
+        979,
+        1259
       ]
     ],
     "log_depths": [
       {
-        "0": 586,
-        "1": 1147,
-        "2": 217,
-        "3": 76
+        "0": 649,
+        "1": 1307,
+        "2": 249,
+        "3": 83
       },
       {
-        "0": 464,
-        "1": 864,
-        "2": 123,
-        "3": 48
+        "0": 508,
+        "1": 958,
+        "2": 151,
+        "3": 55
       },
       {
-        "0": 413,
-        "1": 730,
-        "2": 105,
-        "3": 41
+        "0": 454,
+        "1": 811,
+        "2": 127,
+        "3": 47
       },
       {
-        "0": 369,
-        "1": 597,
-        "2": 91,
-        "3": 36
+        "0": 403,
+        "1": 660,
+        "2": 111,
+        "3": 42
       }
     ],
     "source_statuses": {
-      "bfile_verified": 1435,
-      "withdrawn": 27,
-      "main_only_no_bfile": 695,
+      "bfile_verified": 1583,
+      "withdrawn": 32,
+      "main_only_no_bfile": 819,
       "main_complete": 2,
       "source_resource_limit": 3
     }
@@ -3834,6 +3894,11 @@
       "prefix": "runs/v1/shards/000004",
       "records": 247,
       "catalog_sha256": "ff3c62da98aea7bbacb2261a57517fdcccece8c48a5f33a4b8dc91fc469ec059"
+    },
+    {
+      "prefix": "runs/v1/shards/000005",
+      "records": 277,
+      "catalog_sha256": "ee752cfdebdc6109a079472c11e775092b0d59746509c7b618f10625e418cfd4"
     }
   ],
   "status": "running"
