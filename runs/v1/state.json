@@ -2,409 +2,9 @@
   "schema_version": 1,
   "run_id": "oeis-fitting-v1",
   "plan_sha256": "1d67b2d441089ea5dc9c1de1823db05f0100c86c00063303fff9d4b13b2a9d3a",
-  "cursor": 2900,
-  "emitted_records": 1915,
+  "cursor": 3050,
+  "emitted_records": 2162,
   "retry_queue": {
-    "1091": {
-      "attempts": 0,
-      "reason": "deadline_deferred"
-    },
-    "1092": {
-      "attempts": 0,
-      "reason": "deadline_deferred"
-    },
-    "1093": {
-      "attempts": 0,
-      "reason": "deadline_deferred"
-    },
-    "1094": {
-      "attempts": 0,
-      "reason": "deadline_deferred"
-    },
-    "1095": {
-      "attempts": 0,
-      "reason": "deadline_deferred"
-    },
-    "1096": {
-      "attempts": 0,
-      "reason": "deadline_deferred"
-    },
-    "1097": {
-      "attempts": 0,
-      "reason": "deadline_deferred"
-    },
-    "1098": {
-      "attempts": 0,
-      "reason": "deadline_deferred"
-    },
-    "1099": {
-      "attempts": 0,
-      "reason": "deadline_deferred"
-    },
-    "1341": {
-      "attempts": 1,
-      "reason": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden>"
-    },
-    "1342": {
-      "attempts": 1,
-      "reason": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden>"
-    },
-    "1343": {
-      "attempts": 1,
-      "reason": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden>"
-    },
-    "1344": {
-      "attempts": 1,
-      "reason": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden>"
-    },
-    "1345": {
-      "attempts": 1,
-      "reason": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden>"
-    },
-    "1346": {
-      "attempts": 1,
-      "reason": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden>"
-    },
-    "1347": {
-      "attempts": 1,
-      "reason": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden>"
-    },
-    "1348": {
-      "attempts": 1,
-      "reason": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden>"
-    },
-    "1349": {
-      "attempts": 1,
-      "reason": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden>"
-    },
-    "1350": {
-      "attempts": 1,
-      "reason": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden>"
-    },
-    "1351": {
-      "attempts": 1,
-      "reason": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden>"
-    },
-    "1352": {
-      "attempts": 1,
-      "reason": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden>"
-    },
-    "1353": {
-      "attempts": 1,
-      "reason": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden>"
-    },
-    "1354": {
-      "attempts": 1,
-      "reason": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden>"
-    },
-    "1355": {
-      "attempts": 1,
-      "reason": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden>"
-    },
-    "1356": {
-      "attempts": 1,
-      "reason": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden>"
-    },
-    "1357": {
-      "attempts": 1,
-      "reason": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden>"
-    },
-    "1358": {
-      "attempts": 1,
-      "reason": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden>"
-    },
-    "1359": {
-      "attempts": 1,
-      "reason": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden>"
-    },
-    "1360": {
-      "attempts": 1,
-      "reason": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden>"
-    },
-    "1361": {
-      "attempts": 1,
-      "reason": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden>"
-    },
-    "1362": {
-      "attempts": 1,
-      "reason": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden>"
-    },
-    "1363": {
-      "attempts": 1,
-      "reason": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden>"
-    },
-    "1364": {
-      "attempts": 1,
-      "reason": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden>"
-    },
-    "1366": {
-      "attempts": 1,
-      "reason": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden>"
-    },
-    "1368": {
-      "attempts": 1,
-      "reason": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden>"
-    },
-    "1369": {
-      "attempts": 1,
-      "reason": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden>"
-    },
-    "1370": {
-      "attempts": 1,
-      "reason": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden>"
-    },
-    "1371": {
-      "attempts": 1,
-      "reason": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden>"
-    },
-    "1372": {
-      "attempts": 1,
-      "reason": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden>"
-    },
-    "1373": {
-      "attempts": 1,
-      "reason": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden>"
-    },
-    "1376": {
-      "attempts": 1,
-      "reason": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden>"
-    },
-    "1377": {
-      "attempts": 1,
-      "reason": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden>"
-    },
-    "1378": {
-      "attempts": 1,
-      "reason": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden>"
-    },
-    "1382": {
-      "attempts": 1,
-      "reason": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden>"
-    },
-    "1383": {
-      "attempts": 1,
-      "reason": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden>"
-    },
-    "1384": {
-      "attempts": 1,
-      "reason": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden>"
-    },
-    "1385": {
-      "attempts": 1,
-      "reason": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden>"
-    },
-    "1386": {
-      "attempts": 1,
-      "reason": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden>"
-    },
-    "1387": {
-      "attempts": 1,
-      "reason": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden>"
-    },
-    "1388": {
-      "attempts": 1,
-      "reason": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden>"
-    },
-    "1389": {
-      "attempts": 1,
-      "reason": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden>"
-    },
-    "1390": {
-      "attempts": 1,
-      "reason": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden>"
-    },
-    "1391": {
-      "attempts": 1,
-      "reason": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden>"
-    },
-    "1393": {
-      "attempts": 1,
-      "reason": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden>"
-    },
-    "1398": {
-      "attempts": 1,
-      "reason": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden>"
-    },
-    "1399": {
-      "attempts": 1,
-      "reason": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden>"
-    },
-    "1400": {
-      "attempts": 1,
-      "reason": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden>"
-    },
-    "1401": {
-      "attempts": 1,
-      "reason": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden>"
-    },
-    "1404": {
-      "attempts": 1,
-      "reason": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden>"
-    },
-    "1410": {
-      "attempts": 1,
-      "reason": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden>"
-    },
-    "1411": {
-      "attempts": 1,
-      "reason": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden>"
-    },
-    "1413": {
-      "attempts": 1,
-      "reason": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden>"
-    },
-    "1418": {
-      "attempts": 1,
-      "reason": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden>"
-    },
-    "1419": {
-      "attempts": 1,
-      "reason": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden>"
-    },
-    "1420": {
-      "attempts": 1,
-      "reason": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden>"
-    },
-    "1424": {
-      "attempts": 1,
-      "reason": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden>"
-    },
-    "1428": {
-      "attempts": 1,
-      "reason": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden>"
-    },
-    "1429": {
-      "attempts": 1,
-      "reason": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden>"
-    },
-    "1430": {
-      "attempts": 1,
-      "reason": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden>"
-    },
-    "1431": {
-      "attempts": 1,
-      "reason": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden>"
-    },
-    "1432": {
-      "attempts": 1,
-      "reason": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden>"
-    },
-    "1433": {
-      "attempts": 1,
-      "reason": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden>"
-    },
-    "1434": {
-      "attempts": 1,
-      "reason": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden>"
-    },
-    "1435": {
-      "attempts": 1,
-      "reason": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden>"
-    },
-    "1436": {
-      "attempts": 1,
-      "reason": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden>"
-    },
-    "1443": {
-      "attempts": 1,
-      "reason": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden>"
-    },
-    "1444": {
-      "attempts": 1,
-      "reason": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden>"
-    },
-    "1445": {
-      "attempts": 1,
-      "reason": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden>"
-    },
-    "1446": {
-      "attempts": 1,
-      "reason": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden>"
-    },
-    "1447": {
-      "attempts": 1,
-      "reason": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden>"
-    },
-    "1448": {
-      "attempts": 1,
-      "reason": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden>"
-    },
-    "1449": {
-      "attempts": 1,
-      "reason": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden>"
-    },
-    "1450": {
-      "attempts": 1,
-      "reason": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden>"
-    },
-    "1451": {
-      "attempts": 1,
-      "reason": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden>"
-    },
-    "1452": {
-      "attempts": 1,
-      "reason": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden>"
-    },
-    "1453": {
-      "attempts": 1,
-      "reason": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden>"
-    },
-    "1454": {
-      "attempts": 1,
-      "reason": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden>"
-    },
-    "1455": {
-      "attempts": 1,
-      "reason": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden>"
-    },
-    "1456": {
-      "attempts": 1,
-      "reason": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden>"
-    },
-    "1457": {
-      "attempts": 1,
-      "reason": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden>"
-    },
-    "1458": {
-      "attempts": 1,
-      "reason": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden>"
-    },
-    "1459": {
-      "attempts": 1,
-      "reason": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden>"
-    },
-    "1460": {
-      "attempts": 1,
-      "reason": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden>"
-    },
-    "1461": {
-      "attempts": 1,
-      "reason": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden>"
-    },
-    "1462": {
-      "attempts": 1,
-      "reason": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden>"
-    },
-    "1463": {
-      "attempts": 1,
-      "reason": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden>"
-    },
-    "1464": {
-      "attempts": 1,
-      "reason": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden>"
-    },
-    "1465": {
-      "attempts": 1,
-      "reason": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden>"
-    },
-    "1467": {
-      "attempts": 1,
-      "reason": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden>"
-    },
-    "1468": {
-      "attempts": 1,
-      "reason": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden>"
-    },
     "1469": {
       "attempts": 1,
       "reason": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden>"
@@ -3944,114 +3544,126 @@
     "2899": {
       "attempts": 0,
       "reason": "deadline_deferred"
+    },
+    "2949": {
+      "attempts": 1,
+      "reason": "HTTPError: HTTP Error 503: Service Unavailable"
+    },
+    "2951": {
+      "attempts": 1,
+      "reason": "HTTPError: HTTP Error 503: Service Unavailable"
+    },
+    "2952": {
+      "attempts": 1,
+      "reason": "HTTPError: HTTP Error 503: Service Unavailable"
     }
   },
-  "checkpoint": 4,
+  "checkpoint": 5,
   "daily": {
-    "date": "2026-11-12",
-    "attempted": 1000
+    "date": "2026-11-13",
+    "attempted": 250
   },
   "aggregates": {
-    "denominator_excluding_withdrawn": 1893,
-    "withdrawn": 22,
+    "denominator_excluding_withdrawn": 2135,
+    "withdrawn": 27,
     "available_windows": [
-      1791,
-      1319,
-      1141,
-      964
+      2026,
+      1499,
+      1289,
+      1093
     ],
     "winner_masks": [
       [
         {
-          "32": 242,
-          "2": 45,
-          "24": 37,
-          "0": 110,
-          "1": 1279,
-          "4": 178,
+          "32": 276,
+          "2": 48,
+          "24": 40,
+          "0": 118,
+          "1": 1444,
+          "4": 207,
           "31": 1,
           "26": 1
         },
         {
-          "24": 18,
-          "32": 244,
-          "0": 576,
-          "1": 1012,
-          "4": 22,
-          "2": 21
-        },
-        {
-          "24": 17,
-          "32": 196,
-          "0": 761,
-          "1": 890,
-          "4": 10,
-          "2": 19
+          "24": 21,
+          "32": 285,
+          "0": 638,
+          "1": 1143,
+          "4": 23,
+          "2": 25
         },
         {
           "24": 23,
-          "2": 16,
-          "32": 126,
-          "0": 987,
-          "1": 737,
-          "4": 3,
+          "32": 235,
+          "0": 856,
+          "1": 988,
+          "4": 11,
+          "2": 22
+        },
+        {
+          "24": 26,
+          "2": 18,
+          "32": 151,
+          "0": 1102,
+          "1": 832,
+          "4": 5,
           "31": 1
         }
       ],
       [
         {
-          "32": 242,
-          "2": 45,
-          "24": 37,
-          "0": 110,
-          "1": 1279,
-          "4": 178,
+          "32": 276,
+          "2": 48,
+          "24": 40,
+          "0": 118,
+          "1": 1444,
+          "4": 207,
           "31": 1,
           "26": 1
         },
         {
-          "24": 66,
-          "4": 48,
-          "0": 576,
-          "1": 929,
-          "64": 170,
-          "32": 51,
-          "65": 33,
-          "2": 20
+          "24": 77,
+          "4": 53,
+          "0": 638,
+          "1": 1063,
+          "64": 188,
+          "32": 57,
+          "65": 36,
+          "2": 23
         },
         {
-          "2": 10,
-          "1": 944,
-          "24": 43,
-          "0": 761,
-          "64": 68,
-          "65": 33,
-          "4": 34
+          "2": 13,
+          "1": 1056,
+          "24": 54,
+          "0": 856,
+          "64": 79,
+          "65": 36,
+          "4": 41
         },
         {
-          "2": 12,
-          "24": 30,
-          "0": 987,
-          "1": 773,
-          "64": 45,
-          "4": 27,
-          "65": 19
+          "2": 15,
+          "24": 38,
+          "0": 1102,
+          "1": 878,
+          "64": 52,
+          "4": 28,
+          "65": 22
         }
       ]
     ],
     "error_counts": [
       [
         [
-          25,
+          26,
           0,
           0,
           0,
-          20,
-          571,
-          543,
-          224,
-          301,
-          99,
+          27,
+          648,
+          617,
+          251,
+          339,
+          109,
           0
         ],
         [
@@ -4059,25 +3671,25 @@
           0,
           0,
           1,
-          53,
-          540,
-          271,
+          73,
+          604,
+          311,
+          97,
+          97,
+          297,
+          0
+        ],
+        [
+          17,
+          0,
+          0,
+          1,
+          126,
+          468,
+          243,
           84,
-          85,
-          266,
-          0
-        ],
-        [
-          17,
-          0,
-          0,
-          1,
-          101,
-          419,
-          211,
-          74,
-          72,
-          237,
+          81,
+          259,
           0
         ],
         [
@@ -4085,114 +3697,114 @@
           0,
           0,
           2,
-          132,
-          326,
-          158,
-          59,
-          67,
-          159,
+          156,
+          368,
+          182,
+          69,
+          75,
+          178,
           0
         ]
       ],
       [
         [
-          25,
+          26,
           0,
           0,
           0,
-          20,
-          571,
-          543,
-          224,
-          301,
-          99,
-          0
-        ],
-        [
-          49,
-          0,
-          0,
-          24,
-          571,
-          306,
-          100,
-          171,
-          54,
-          42,
+          27,
+          648,
+          617,
+          251,
+          339,
+          109,
           0
         ],
         [
           55,
           0,
-          4,
-          173,
-          472,
-          170,
-          115,
-          62,
-          48,
-          33,
+          0,
+          31,
+          649,
+          347,
+          120,
+          185,
+          66,
+          44,
           0
         ],
         [
-          40,
+          61,
+          0,
+          5,
+          196,
+          538,
+          190,
+          122,
+          74,
+          58,
+          35,
+          0
+        ],
+        [
+          46,
           0,
           4,
-          120,
-          416,
-          103,
-          71,
-          73,
-          33,
-          46,
+          133,
+          482,
+          113,
+          78,
+          85,
+          43,
+          49,
           0
         ]
       ]
     ],
     "undefined_errors": [
       [
-        110,
-        576,
-        761,
-        987
+        118,
+        638,
+        856,
+        1102
       ],
       [
-        110,
-        576,
-        761,
-        987
+        118,
+        638,
+        856,
+        1102
       ]
     ],
     "log_depths": [
       {
-        "0": 527,
-        "1": 998,
-        "2": 195,
-        "3": 71
+        "0": 586,
+        "1": 1147,
+        "2": 217,
+        "3": 76
       },
       {
-        "0": 419,
-        "1": 747,
-        "2": 110,
-        "3": 43
+        "0": 464,
+        "1": 864,
+        "2": 123,
+        "3": 48
       },
       {
-        "0": 381,
-        "1": 630,
-        "2": 94,
+        "0": 413,
+        "1": 730,
+        "2": 105,
+        "3": 41
+      },
+      {
+        "0": 369,
+        "1": 597,
+        "2": 91,
         "3": 36
-      },
-      {
-        "0": 340,
-        "1": 508,
-        "2": 82,
-        "3": 34
       }
     ],
     "source_statuses": {
-      "bfile_verified": 1255,
-      "withdrawn": 22,
-      "main_only_no_bfile": 633,
+      "bfile_verified": 1435,
+      "withdrawn": 27,
+      "main_only_no_bfile": 695,
       "main_complete": 2,
       "source_resource_limit": 3
     }
@@ -4217,6 +3829,11 @@
       "prefix": "runs/v1/shards/000003",
       "records": 562,
       "catalog_sha256": "cbb26e7f8fef80805cb6840ccaba301a7866afb439d1219256de7abe976c5e2f"
+    },
+    {
+      "prefix": "runs/v1/shards/000004",
+      "records": 247,
+      "catalog_sha256": "ff3c62da98aea7bbacb2261a57517fdcccece8c48a5f33a4b8dc91fc469ec059"
     }
   ],
   "status": "running"
