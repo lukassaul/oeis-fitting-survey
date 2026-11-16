@@ -192,7 +192,7 @@ def safe_solve(a, y, k):
         return {'status': 'solver_failure', 'k': k}
 
 
-def from_source(source):
+def from_source(source, fit_function=None):
     """Production path: only selected budgets; no detailed per-sequence archive."""
     row = empty_record(source['sequence_id'], source['first_index'])
     text = source['terms'][:max(WINDOWS)]
@@ -214,7 +214,9 @@ def from_source(source):
             if not representable:
                 raise OverflowError('Unrepresentable target scale')
             budgets = (2, min(16, n//4))
-            by_k = {k: {f: safe_solve(design(n, f, k), y, k) for f in FAMILIES} for k in set(budgets)}
+            by_k = {k: {f: (fit_function(n, f, k, y) if fit_function is not None
+                            else safe_solve(design(n, f, k), y, k))
+                        for f in FAMILIES} for k in set(budgets)}
             exception = fill_window(row, wi, depth, direction,
                 'constant' if min(values) == max(values) else 'unresolved',
                 [by_k[k] for k in budgets], norm == 0, nonpositive=reason == 'nonpositive_original')
@@ -231,9 +233,10 @@ def winning_error(row, criterion, window):
     return min(values) if values else None
 
 
-def write_catalog(sources, prefix, source_reference=None):
+def write_catalog(sources, prefix, source_reference=None, record_factory=None):
     """Stream records to a fixed-width file; hash only consumed source terms."""
     prefix = Path(prefix)
+    record_factory = record_factory or from_source
     prefix.parent.mkdir(parents=True, exist_ok=True)
     binary = prefix.with_suffix('.bin')
     exception_path = prefix.with_suffix('.exceptions.bin')
@@ -250,7 +253,7 @@ def write_catalog(sources, prefix, source_reference=None):
                 if seq in seen:
                     raise ValueError(f'Duplicate source ID {seq}')
                 seen.add(seq)
-                row, extra = from_source(source)
+                row, extra = record_factory(source)
                 snapshot.update(canonical({'sequence_id': seq, 'first_index': source['first_index'],
                                             'terms': source['terms'][:max(WINDOWS)]})+b'\n')
                 out.write(row.tobytes())

@@ -2,9 +2,17 @@
 
 Private computational survey of OEIS reconstruction profiles, independent of the analytic-continuation survey. The computational pilot passed under frozen protocol `1.0.0-pilot`; see [the pilot report](reports/pilot-completion.md) and [machine-readable validation](results/pilot/validation.json).
 
-## Frozen full-corpus run
+## Current bulk census
 
-[Run v1](runs/v1/README.md) pins the official source snapshot, accession frame, numerical protocol and implementation hashes. It covers 401,133 records, including 1,969 withdrawn status records, and is scheduled to begin November 10, 2026. The daily targets ramp from 100 + 1,000 to 10,000 and then 20,000, with durable checkpoints and a resource cap. Actual activation is recorded in `runs/v1/activation.json`; the analytic-continuation survey remains independent.
+The November 12 bulk-only implementation remained local; the scheduled task continued using v1. The November 16 repair publishes that implementation and switches the existing automation to it.
+
+[Run v2](runs/v2/README.md) is activated on November 16, 2026: use only main-entry terms from the same pinned bulk snapshot and reuse fixed basis decompositions. Supporting-file downloads are deferred. This keeps the seven bases, selected budgets and compact schema while reducing work per sequence. Missing long windows remain explicit. The daily morning task keeps its 20,000-record cap and 40-minute total allowance.
+
+V2 starts a separate census from the beginning of the frame; its counts and histograms must not be merged with the enriched v1 pass. See [the switch report](reports/bulk-switch-2026-11-12.md) and [offline validation](reports/bulk-validation-2026-11-12.json).
+
+## Historical enriched run
+
+[Run v1](runs/v1/README.md) pinned the official source snapshot, accession frame, numerical protocol and implementation hashes. It saved 2,439 records, including 32 withdrawn entries, through November 13. Its enriched results and retry queue remain available separately. V1's frozen setup code is preserved at commit `882ead000f160756bb0a0d280e8a9d348e0b7fa9`; the analytic-continuation survey remains independent.
 
 ## Compact production output
 
@@ -38,7 +46,7 @@ Refreshing snapshots changes the data provenance; rerun both validators afterwar
 
 ## Next stage and constraints
 
-The frozen run begins with the bounded 100-sequence engineering gate before scaling up. Full OEIS metadata, related-family grouping and selection/null-model checks remain necessary before interpreting population deficits or gaps. Growth taxonomy remains unresolved. Reconstruction/compression scores are not measures of mathematical importance.
+The main-only v2 census follows the completed engineering gate and offline equivalence validation. Full OEIS metadata, related-family grouping and selection/null-model checks remain necessary before interpreting population deficits or gaps. Growth taxonomy remains unresolved. Reconstruction/compression scores are not measures of mathematical importance.
 
 No analytic continuation, program synthesis, minimum-program searches, extrapolation or publication automation. Daily execution is controlled by the separate fitting-survey automation; existing external survey schedules remain unchanged.
 

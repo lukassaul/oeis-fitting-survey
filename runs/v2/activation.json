@@ -1,0 +1,15 @@
+{
+  "automation_id": "Automation_6ce796827388819188b600d8a0b63baf",
+  "run_id": "oeis-fitting-v2-main-only",
+  "plan_sha256": "b160eb41033df882835833713d671ffef6f2fb09ed1462ca1ee8d82ebb90f456",
+  "authorized_date": "2026-11-12",
+  "first_run_date": "2026-11-13",
+  "timezone": "America/New_York",
+  "schedule_policy": "Reuse the existing daily flexible morning task around 08:00; no additional task",
+  "previous_run": "runs/v1",
+  "previous_records_preserved": 2439,
+  "new_census_initial_cursor": 0,
+  "source_mode": "pinned_main_only",
+  "activation_date": "2026-11-16",
+  "activation_repair": "Publish previously local bulk-only implementation and replace stale v1 automation prompt; preserve v1 results separately."
+}

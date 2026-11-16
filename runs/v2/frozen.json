@@ -1,0 +1,45 @@
+{
+  "upstream_commit": "e62b819dcc59845376a2aa4a858040aab4da5066",
+  "archive_sha256": "d7ddc6060e34f9fe9375a1b77ab8794559e5df4f8bb255c57faa067caa55b532",
+  "archive_url": "https://codeload.github.com/oeis/oeisdata/tar.gz/e62b819dcc59845376a2aa4a858040aab4da5066",
+  "upstream_export_time": "2026-11-08T03:00:09-05:00",
+  "timezone": "America/New_York",
+  "frame_count": 401133,
+  "withdrawn_entries": 1969,
+  "fit_candidates": 399164,
+  "frame_file": "runs/v1/frame.u32.gz",
+  "frame_sha256": "4fbb3f0af98789011b724f3e46857b4ce2bfa0ac8a6b41d395ab547ac4746d79",
+  "frame_gzip_sha256": "ef9b7bbef4f65af13ee3c70599b665c90ff33b4db8cf4155dabb315afd1fe9cb",
+  "protocol_sha256": "7ad370010f105d3ef6b947620faa21a9bcf2a0df210a0c5d391a5c13c4242ef6",
+  "license_attribution": "OEIS Foundation Inc., oeis/oeisdata; CC BY-SA 4.0; no public posting authorized.",
+  "run_id": "oeis-fitting-v2-main-only",
+  "schema_version": 2,
+  "frozen_at_utc": "2026-11-12T18:34:40.218334+00:00",
+  "first_run_date": "2026-11-13",
+  "source_mode": "pinned_main_only",
+  "implementation_sha256": {
+    "compact.py": "5986210205e34779421c9499fb53131740f67b4291ee8ebdb3187814e3555f96",
+    "pilot.py": "e174b3f023e3ce5fe304296925e370cef58f7ae6439dd1e9851c4d957a34c655",
+    "smoke.py": "c06a70e1ac97a6d64002764fde61047347f44306a80d8735bc9141363ec136dc",
+    "corpus.py": "0a282fd28f218228c7fc80d89f210822826af0c818d5833d344f5cb74bda760a",
+    "batch.py": "1b1026e8dc2e7032a6b7092701b5e23bf1ee98654fd4d33c0c571a213cf0089c",
+    "bulk.py": "3ecd8a33788ff399b0f3f5c19f4f0f7c5f84a9f6ac5ce3f07bfbe311463589d2",
+    "__init__.py": "99b5b6d07a7ecd7da681a3fafe68ace69fdf6566a72469979af810429efc6e64"
+  },
+  "daily_targets": [
+    20000,
+    20000,
+    20000
+  ],
+  "checkpoint_size": 1000,
+  "task_runtime_budget_seconds": 2400,
+  "source_policy": "Use only main-entry terms from the same pinned export. Never query LFS, download b-files, or use previously enriched cached terms. Missing windows remain missing; enrichment is a separate future pass.",
+  "fit_policy": "Same seven bases, windows, two budgets, iterated logs, identity scaling, SVD projection and eligibility/tie rules as v1. Cache fixed basis decompositions once per process.",
+  "coverage_policy": "Restart the fixed frame at zero in separate v2 shards and histograms. Existing v1 results and retries remain historical; do not add their counts to v2.",
+  "supersedes_execution": "runs/v1; historical setup commit 882ead000f160756bb0a0d280e8a9d348e0b7fa9",
+  "storage": "308-byte records, shared manifests and aggregate audits; no per-series term dumps",
+  "no_changes_to": [
+    "analytic-continuation survey",
+    "other existing schedules"
+  ]
+}
