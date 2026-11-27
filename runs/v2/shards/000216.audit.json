@@ -1,0 +1,11 @@
+{
+  "run_id": "oeis-fitting-v2-main-only",
+  "source_mode": "pinned_main_only",
+  "source_status_counts": {
+    "main_short": 994,
+    "main_complete": 1,
+    "withdrawn": 5
+  },
+  "supporting_file_requests": 0,
+  "retry_count": 0
+}
