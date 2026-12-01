@@ -1,0 +1,238 @@
+{
+  "format": {
+    "name": "oeis-fitting-compact",
+    "version": 1,
+    "byte_order": "little",
+    "record_bytes": 308,
+    "header_bytes": 80,
+    "header_struct": "<8sHHI32s32s",
+    "header_fields": [
+      "magic",
+      "version",
+      "record_bytes",
+      "record_count",
+      "protocol_sha256",
+      "source_snapshot_sha256"
+    ],
+    "fields": [
+      {
+        "name": "sequence_id",
+        "offset": 0,
+        "dtype": "<u4",
+        "shape": []
+      },
+      {
+        "name": "first_index",
+        "offset": 4,
+        "dtype": "<i4",
+        "shape": []
+      },
+      {
+        "name": "winner_mask",
+        "offset": 8,
+        "dtype": "|u1",
+        "shape": [
+          2,
+          4
+        ]
+      },
+      {
+        "name": "direction",
+        "offset": 16,
+        "dtype": "|u1",
+        "shape": [
+          4
+        ]
+      },
+      {
+        "name": "growth",
+        "offset": 20,
+        "dtype": "|u1",
+        "shape": [
+          4
+        ]
+      },
+      {
+        "name": "log_depth",
+        "offset": 24,
+        "dtype": "|u1",
+        "shape": [
+          4
+        ]
+      },
+      {
+        "name": "scaling_code",
+        "offset": 28,
+        "dtype": "|u1",
+        "shape": [
+          4
+        ]
+      },
+      {
+        "name": "window_flags",
+        "offset": 32,
+        "dtype": "|u1",
+        "shape": [
+          4
+        ]
+      },
+      {
+        "name": "fit_quality",
+        "offset": 36,
+        "dtype": "<u2",
+        "shape": [
+          2,
+          4
+        ]
+      },
+      {
+        "name": "family_error",
+        "offset": 52,
+        "dtype": "<f4",
+        "shape": [
+          2,
+          4,
+          7
+        ]
+      },
+      {
+        "name": "winner_margin",
+        "offset": 276,
+        "dtype": "<f4",
+        "shape": [
+          2,
+          4
+        ]
+      }
+    ],
+    "windows": [
+      8,
+      32,
+      64,
+      128
+    ],
+    "criteria": [
+      "small_k_2",
+      "large_k_min_16_floor_N_over_4"
+    ],
+    "basis_ids": {
+      "chebyshev": 1,
+      "real_fourier": 2,
+      "dct2": 3,
+      "walsh": 4,
+      "haar": 5,
+      "hermite": 6,
+      "cubic_spline": 7
+    },
+    "winner_mask": "bit (basis_id-1); 0 means no eligible winner; ties computed in float64 before storage",
+    "fit_quality": {
+      "packing": "two bits per basis, in basis-ID order; upper two bits reserved",
+      "codes": {
+        "eligible": 0,
+        "unsupported_budget": 1,
+        "rank_or_condition_excluded": 2,
+        "undefined_or_failed": 3
+      }
+    },
+    "direction_codes": {
+      "unknown": 0,
+      "constant": 1,
+      "strict_increasing": 2,
+      "nondecreasing": 3,
+      "strict_decreasing": 4,
+      "nonincreasing": 5,
+      "mixed": 6
+    },
+    "growth_codes": {
+      "unresolved": 0,
+      "constant": 1
+    },
+    "growth_policy": "Only exact constants are assigned; other growth classes remain unresolved pending calibration.",
+    "window_flag_bits": {
+      "terms_available": 1,
+      "unrepresentable_target": 2,
+      "zero_energy": 4,
+      "nonpositive_original": 8,
+      "affine_scaling": 16,
+      "log_depth_in_exception_table": 32,
+      "solver_failure": 64
+    },
+    "error": "energy-normalized reconstruction residual, float32; NaN means unavailable/undefined; finite excluded-model errors retained with quality flags",
+    "winning_error": "derive min(family_error for bits in winner_mask); not stored twice",
+    "winner_margin": "runner-up minus best eligible error, computed in float64 then stored float32; 0 for tied winners; NaN if fewer than two eligible families",
+    "ties": {
+      "relative": 1e-10,
+      "absolute": 1e-12
+    },
+    "rank_cutoff": "max(matrix.shape)*float64.eps*largest_singular_value",
+    "condition_number_limit": 100000000.0,
+    "error_evaluation": "orthonormal_SVD_projection",
+    "preprocessing": "uncapped natural logs; first when all raw >0, repeat while all current >1; no dropping or shifting terms",
+    "log_depth": "0..254 inline; 255 uses exception table uint32 depth",
+    "scaling_codes": {
+      "identity": 0,
+      "affine": 1
+    },
+    "affine_convention": "fitted_target = (log-transformed_target + offset) * multiplier",
+    "coordinate_mapping": {
+      "chebyshev_hermite_spline": "u=2*i/(N-1)-1",
+      "real_fourier": "q=i/N",
+      "dct2": "q=(i+0.5)/N",
+      "walsh_haar": "local discrete index; normalized basis",
+      "basis_design_protocol": "1.0.0-pilot"
+    },
+    "production_amplitude_scaling": "identity",
+    "exceptions": {
+      "struct": "<IBIdd",
+      "bytes": 25,
+      "fields": [
+        "sequence_id",
+        "window_index",
+        "log_depth",
+        "offset",
+        "multiplier"
+      ],
+      "policy": "one row per window needing nonidentity scaling or an escaped depth; omitted if none"
+    },
+    "source_snapshot_hash": "SHA256 of concatenated canonical JSON source records (numeric ID, first_index, consumed exact integer strings), each followed by newline, in catalog order",
+    "limits": {
+      "sequence_id": "uint32; 1..4294967295",
+      "first_index": "int32; overflow rejected"
+    },
+    "not_stored": [
+      "coefficients",
+      "all intermediate budgets",
+      "controlled-mode fits",
+      "perturbation runs",
+      "raw term arrays",
+      "repeated curves and curve summaries"
+    ]
+  },
+  "implementation_sha256": {
+    "compact": "5986210205e34779421c9499fb53131740f67b4291ee8ebdb3187814e3555f96",
+    "pilot": "e174b3f023e3ce5fe304296925e370cef58f7ae6439dd1e9851c4d957a34c655",
+    "smoke": "c06a70e1ac97a6d64002764fde61047347f44306a80d8735bc9141363ec136dc"
+  },
+  "protocol_sha256": "7ad370010f105d3ef6b947620faa21a9bcf2a0df210a0c5d391a5c13c4242ef6",
+  "source_snapshot_sha256": "6180175d3526f31194bdb216a17d7ebc5708e3e438b8b3a771a26bf3882ee79b",
+  "source_reference": "pinned main-entry-only oeis/oeisdata e62b819dcc59845376a2aa4a858040aab4da5066",
+  "record_count": 1000,
+  "record_bytes": 308,
+  "catalog_bytes": 308080,
+  "catalog_sha256": "fea7bb254e805ce395a863acbff24e38bb55411ae4f4c3ebaa90dc8353f0bcaf",
+  "exceptions_count": 0,
+  "exceptions_sha256": null,
+  "storage_policy": "compact native descriptors only; detailed calibration artifacts are separate historical fixtures",
+  "run_id": "oeis-fitting-v2-main-only",
+  "source_mode": "pinned_main_only",
+  "plan_sha256": "b160eb41033df882835833713d671ffef6f2fb09ed1462ca1ee8d82ebb90f456",
+  "execution_sha256": {
+    "compact.py": "5986210205e34779421c9499fb53131740f67b4291ee8ebdb3187814e3555f96",
+    "pilot.py": "e174b3f023e3ce5fe304296925e370cef58f7ae6439dd1e9851c4d957a34c655",
+    "smoke.py": "c06a70e1ac97a6d64002764fde61047347f44306a80d8735bc9141363ec136dc",
+    "corpus.py": "0a282fd28f218228c7fc80d89f210822826af0c818d5833d344f5cb74bda760a",
+    "batch.py": "1b1026e8dc2e7032a6b7092701b5e23bf1ee98654fd4d33c0c571a213cf0089c",
+    "bulk.py": "3ecd8a33788ff399b0f3f5c19f4f0f7c5f84a9f6ac5ce3f07bfbe311463589d2",
+    "__init__.py": "99b5b6d07a7ecd7da681a3fafe68ace69fdf6566a72469979af810429efc6e64"
+  }
+}
